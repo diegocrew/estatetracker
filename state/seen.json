@@ -758,10 +758,10 @@
     },
     "06af6e9a664aac61e8183ccc608634e50b676ca2": {
       "first_seen": "2026-09-11",
-      "id": "reality:sha1:296e8e247fafd29e8e1d66b40cc1a9c34831a5ad",
+      "id": "reality:sha1:51c638d16e312b862b648242b600cd7da2ff5f20",
       "last_seen": "2026-12-01",
       "price_eur": 229000,
-      "url": "https://www.reality.sk/byty/herrys-na-predaj-priestranny-2-izbovy-byt-v-starsej-novostavbe-na-agatovej-ulici/JusnjuTTi-5/"
+      "url": "https://www.reality.sk/byty/herrys-na-predaj-velky-2-izbovy-byt-v-bytovom-dome-s-nizkymi-nakladmi-na-agatovej-ulici/JusnjuTTi-5/"
     },
     "06c7c9d50dd153c5e7bfd8a1abe618f5b31a66f9": {
       "first_seen": "2026-09-10",
@@ -814,10 +814,10 @@
     },
     "07366030aa50779e73147dbe70a3ee8f0d8e09a8": {
       "first_seen": "2026-09-28",
-      "id": "reality:sha1:701884cd408aa0789f93692ffc11a554521476bf",
+      "id": "reality:sha1:14c90b56f96224678e675988dc2b3e06ff8676d3",
       "last_seen": "2026-12-01",
-      "price_eur": 258990,
-      "url": "https://www.reality.sk/byty/lucron-exkluzivne-ponuka-na-predaj-2i-apartman-v-projekte-matadorka/JuOBPExYiTm/"
+      "price_eur": 328016,
+      "url": "https://www.reality.sk/byty/herrys-na-predaj-2-izbovy-byt-v-novom-projekte-nox-residence-living/Ju2rbx9umyL/"
     },
     "074b32ddc559a6ffa8b7ca95d9d7176aee7832a7": {
       "first_seen": "2026-10-01",
@@ -856,10 +856,10 @@
     },
     "078c5464d0b4e9bbdb56ecabe359f2e412bc7c65": {
       "first_seen": "2026-07-05",
-      "id": "reality:sha1:aaf9514538dcc676d73e2b20825246d6b59b2676",
+      "id": "reality:sha1:aa396172348020e73e09e5b6f3d2455b068aa863",
       "last_seen": "2026-12-01",
-      "price_eur": 319000,
-      "url": "https://www.reality.sk/byty/predaj-priestranny-3-izbovy-byt-s-velkorysou-loggiou-v-srdci-ruzinova-palkovicova-ulica/Juc-gNBQ-9h/"
+      "price_eur": 314990,
+      "url": "https://www.reality.sk/byty/zlava-5000-mlynarovicova-3i-74-m2-nova-kompletna-rekonstrukcia-top-lokalita-chorvatske-rameno/Juldcelzvnm/"
     },
     "078efb3b9a2592ccda0c9fd00683d1c4e13be478": {
       "first_seen": "2026-09-04",
@@ -1078,6 +1078,13 @@
       "price_eur": 619000,
       "url": "https://www.topreality.sk/vynimocna-investicna-prilezitost-na-byvanie-podnikanie-prenajom-architektonicky-atelier-na-prestiznej-adrese-r9051095.html"
     },
+    "095283b998b00e1b3efee2d38c8d65b0f00a24f9": {
+      "first_seen": "2026-12-01",
+      "id": "topreality:sha1:82482102468dedac33be11750486c4b9106d85a4",
+      "last_seen": "2026-12-01",
+      "price_eur": 199990,
+      "url": "https://www.topreality.sk/predaj-slnecneho-pozemku-s-rodinnym-domom-povodny-stav-1200m2-vinicne-okres-pezinok-r9438820.html"
+    },
     "0967fcb3a6b307479b137aba3022bcd38ebe3656": {
       "first_seen": "2026-10-08",
       "id": "bazos:196300684",
@@ -1249,7 +1256,7 @@
     "0af37e69e77c7cab47c3b5785aad0085380b93d3": {
       "first_seen": "2026-08-17",
       "id": "reality:sha1:ce8fc0ef7700880245cbe702ef458f41746af76a",
-      "last_seen": "2026-11-04",
+      "last_seen": "2026-12-01",
       "price_eur": 187449,
       "url": "https://www.reality.sk/byty/ceresne-nova-etapa-plaza-predaj-1i-bytu-dokoncenie-2029/Ju1vQi-EMCT/"
     },
@@ -1550,8 +1557,8 @@
     "0dfbffb252254a2c94dd4c8a81958ae024246397": {
       "first_seen": "2026-11-03",
       "id": "reality:sha1:a842e88e7fdec53977dc2f348587da34ded621ec",
-      "last_seen": "2026-11-04",
-      "price_eur": 224427,
+      "last_seen": "2026-12-01",
+      "price_eur": 219458,
       "url": "https://www.reality.sk/byty/ceresne-etapa-residence-predaj-1-5i-apartmanu-s-predzahradkou-skolaudovane/JuFoSpC2BsW/"
     },
     "0dfdbeba2d369ee8aa4aab6f4e501e74ff4ad671": {
@@ -1746,7 +1753,7 @@
     "0fa227fe676ed18335b3420eccd8c29232836fbd": {
       "first_seen": "2026-07-09",
       "id": "reality:sha1:d9c865825ba2ff98b9d85cb25afe22fe77ad61d9",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-01",
       "price_eur": 190000,
       "url": "https://www.reality.sk/byty/slnecny-3-izbak-za-bomba-cenu/JuwvO4aa0QY/"
     },
@@ -2078,6 +2085,13 @@
       "last_seen": "2026-08-17",
       "price_eur": 6364,
       "url": "https://www.reality.sk/byty/6-izb-byt-v-mestskej-vile-vlastna-zahrada-a-parkovanie-moyzesova-ul/Ju9DYPXF74c/"
+    },
+    "132b48afa9c55b7f2047efb5084037edc6bd6f6a": {
+      "first_seen": "2026-12-01",
+      "id": "topreality:sha1:912414344a18ec153cb179c0a7b55205888ca657",
+      "last_seen": "2026-12-01",
+      "price_eur": 8,
+      "url": "https://www.topreality.sk/svoboda-williams-113864-moderne-kancelarie-v-westend-plazza-v-etablovanej-biznis-zone-r9363722.html"
     },
     "13336727c8a78be41fa76a43c7ea7fa23240a46b": {
       "first_seen": "2026-11-02",
@@ -3076,7 +3090,7 @@
     "1c1885ab68284b5a4f1e9725470c0abb10ad7027": {
       "first_seen": "2026-11-19",
       "id": "topreality:sha1:0ff5c9f0a7dd8ca7b489a416547ee9b7bf7ec097",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "price_eur": 145000,
       "url": "https://www.topreality.sk/vyhodna-cena-priamo-od-developera-najdite-svoj-novy-domov-v-tomasikove-r9200928.html"
     },
@@ -3107,6 +3121,13 @@
       "last_seen": "2026-11-07",
       "price_eur": 2000,
       "url": "https://www.topreality.sk/metrixreal-obchodno-skladove-priestory-672-m2-s-vlastnym-dvorom-bajkalska-bratislava-r9457311.html"
+    },
+    "1c625eec97a6e3ed351d16b2f6fdb6a45fb1d3f3": {
+      "first_seen": "2026-12-01",
+      "id": "bazos:197369585",
+      "last_seen": "2026-12-01",
+      "price_eur": 184000,
+      "url": "https://reality.bazos.sk/inzerat/197369585/na-predaj-1izb-byt-v-bratislave-kompletna-detailna-rekonstru.php"
     },
     "1c6e732bd896ba14dd3eb2f1ca781e0ff093f0e3": {
       "first_seen": "2026-09-17",
@@ -3276,12 +3297,26 @@
       "price_eur": 187000,
       "url": "https://reality.bazos.sk/inzerat/195551661/predaj-2-izbovy-byt-38-m-bakosova-ulica-bratislava-lam.php"
     },
+    "1df8b0dfb8f7432f0c98d3f96f8227685d72e75f": {
+      "first_seen": "2026-12-01",
+      "id": "topreality:sha1:44411d10d48ac9ee12e67823715428e689a85c77",
+      "last_seen": "2026-12-01",
+      "price_eur": 480000,
+      "url": "https://www.topreality.sk/jarovce-mestske-byvanie-s-atmosferou-pokojneho-vidieka-919m2-pozemok-r9465811.html"
+    },
     "1e31fa863e0b439ee16791a906ea6af0297280ea": {
       "first_seen": "2026-09-05",
       "id": "byty:6214019",
       "last_seen": "2026-09-10",
       "price_eur": 464000,
       "url": "https://www.byty.sk/6214019/vas-novy-domov-dokonaly-a-dizajnovo-zariadeny-pripraveny-k-byvaniu"
+    },
+    "1e37e936e530d7318f5d1a1960366d3e1c4a76e1": {
+      "first_seen": "2026-12-01",
+      "id": "reality:sha1:083857a03bd038499d99a45cfcc0f03010bcda01",
+      "last_seen": "2026-12-01",
+      "price_eur": 289000,
+      "url": "https://www.reality.sk/byty/utulny-zariadeny-2-izbovy-apartman-s-balkonom-v-novostavbe-pri-kuchajde-olivia-residence/Jujh5Ha3xJR/"
     },
     "1e5cf3228826656bd9ab7eb539efb7ac20195bb1": {
       "first_seen": "2026-11-03",
@@ -3482,16 +3517,16 @@
     "20556e98f996ebb2bb58bee85577706591675342": {
       "first_seen": "2026-11-23",
       "id": "topreality:sha1:c9cbac29c7e156a709cc07122d4eab9d6382d91f",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-12-01",
       "price_eur": 575000,
       "url": "https://www.topreality.sk/5-izbovy-rodinny-dom-v-bratislave-raci-s-garazou-a-zahradou-r9471145.html"
     },
     "205a7434f7002624835f7548ac3e3fbf2035d8fa": {
       "first_seen": "2026-07-09",
-      "id": "reality:sha1:7d5a819394b32b23e0dc330a535d6a78fae73d08",
-      "last_seen": "2026-11-25",
-      "price_eur": 189000,
-      "url": "https://www.reality.sk/byty/zrekonstruovany-1-5-izbovy-byt-s-klimatizaciou-petrzalka-osuskeho/JuNoH83EiPQ/"
+      "id": "reality:sha1:4123133c6985ea1eace5e08e63e122f1de333294",
+      "last_seen": "2026-12-01",
+      "price_eur": 135000,
+      "url": "https://www.reality.sk/byty/zariadena-garzonka-v-karlovej-vsi-idealna-investicia-36-m2/JuBGBC7mQe8/"
     },
     "205bcb4a345836d25c237a99f7c8c3fd72e437fd": {
       "first_seen": "2026-10-31",
@@ -3628,10 +3663,10 @@
     },
     "2170dd82ed8aba6ab30e948f7863bfb2292c1b14": {
       "first_seen": "2026-07-06",
-      "id": "reality:sha1:f8c5a333e31d63248e7367551e75dd6538d044ec",
-      "last_seen": "2026-11-29",
-      "price_eur": 304900,
-      "url": "https://www.reality.sk/byty/3-izb-byt-mesacna-ul-po-novej-rekonstrukcii/JuSQeNkBzAM/"
+      "id": "reality:sha1:e3c60ea1dbe636ac125bdaafdeb9efe433cd8358",
+      "last_seen": "2026-12-01",
+      "price_eur": 280000,
+      "url": "https://www.reality.sk/byty/atraktivny-velky-3-izbovy-byt-na-prestiznej-adrese-kosicka-76-m2/JuHfHC_90bH/"
     },
     "218111465d52d63298bd6274c06b44f416c032fb": {
       "first_seen": "2026-08-24",
@@ -3727,7 +3762,7 @@
     "223ba121f3072d92b162a11eceadb1ecdeddf121": {
       "first_seen": "2026-11-30",
       "id": "topreality:sha1:a5921485945a2fcf7656d1a3ee775b9ab4ef9a16",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "price_eur": 210000,
       "url": "https://www.topreality.sk/3-izbovy-byt-s-loggiou-a-balkonom-bratislava-ruzinov-narcisova-ulica-r9479017.html"
     },
@@ -4700,9 +4735,16 @@
     "2e3be6fd203a414bc3a76c78bda2146f7feb4378": {
       "first_seen": "2026-11-26",
       "id": "topreality:sha1:63892c3c5f11500e627ce0f39b1775c40920d98f",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-12-01",
       "price_eur": 209990,
       "url": "https://www.topreality.sk/byvajte-na-skvelej-adrese-v-ruzinove-2-izbovy-byt-dolezalova-ulica-r9462196.html"
+    },
+    "2e482674e9f019abf3c297e8a7d250d80863d601": {
+      "first_seen": "2026-12-01",
+      "id": "bazos:198087518",
+      "last_seen": "2026-12-01",
+      "price_eur": 189500,
+      "url": "https://reality.bazos.sk/inzerat/198087518/velky-investicny-2-byt-v-novemu-meste.php"
     },
     "2ea6e816623086e5201a23e7cfdfbbb51e3c6f45": {
       "first_seen": "2026-08-30",
@@ -5308,10 +5350,10 @@
     },
     "33ebfdce6025dae67669f1a385ddad7333a57f1c": {
       "first_seen": "2026-07-11",
-      "id": "reality:sha1:02a3173b2bde536a776f21cbc8d393754e84a5a2",
+      "id": "reality:sha1:b0fb76f11822742c9bb231b91e1e4ca6cce0d96c",
       "last_seen": "2026-12-01",
-      "price_eur": 306990,
-      "url": "https://www.reality.sk/byty/zlava-7000-ba-petrzalka-mamateyova-krasny-zrekonstruovany-a-zariadeny-3i-byt-s-klimatizaciou-73m2-loggia/JuRSFKn4I7o/"
+      "price_eur": 240000,
+      "url": "https://www.reality.sk/byty/kompletne-zrekonstruovany-3-izbovy-byt-s-loggiou-a-klimatizaciou-sevcenkova-5-bratislava/JuFEEz1yrGw/"
     },
     "344e2003a25aa1ada65acd005c1bf9014b97dc4d": {
       "first_seen": "2026-08-17",
@@ -5488,6 +5530,13 @@
       "price_eur": 210999,
       "url": "https://www.byty.sk/6214783/na-predaj-2i-byt-s-loggiou-po-rekonstrukcii-ba-petrzalka"
     },
+    "3606c773bf9ca77f2f4fb8868ef62946c417b98a": {
+      "first_seen": "2026-12-01",
+      "id": "topreality:sha1:5c4de429ff8754cf8ccfabc0a25b30e3bcfff213",
+      "last_seen": "2026-12-01",
+      "price_eur": 197000,
+      "url": "https://www.topreality.sk/na-predaj-3-izbovy-byt-68-m2-s-potencialom-ul-j-jonasa-bratislava-devinska-nova-ves-r9452926.html"
+    },
     "360c452abe4bf6c04c109f6ed4b5007263a59d1f": {
       "first_seen": "2026-09-17",
       "id": "byty:6221887",
@@ -5655,6 +5704,13 @@
       "last_seen": "2026-10-25",
       "price_eur": 129000,
       "url": "https://reality.bazos.sk/inzerat/195541707/predaj-2-izbovy-mezonet-s-parkovanim-bratislava.php"
+    },
+    "377750071afe24ac78495dc70cb42c11491aaf19": {
+      "first_seen": "2026-12-01",
+      "id": "bazos:198100607",
+      "last_seen": "2026-12-01",
+      "price_eur": 205000,
+      "url": "https://reality.bazos.sk/inzerat/198100607/predaj-2izboveho-bytu-hospodarska-9-trnava.php"
     },
     "377e79fb62495a74f288b77dad920846520036b6": {
       "first_seen": "2026-10-11",
@@ -6758,7 +6814,7 @@
     "41f3624755403a898f905255fd6429b7f7b1742b": {
       "first_seen": "2026-07-06",
       "id": "reality:sha1:c4a166af8840a7760e6a96acd95f60a6432ac93e",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-01",
       "price_eur": 380000,
       "url": "https://www.reality.sk/byty/novo-zrekonstruovany-4-izbovy-byt-s-krasnym-vyhladom-svetla-92-m2-garaz/JuDDc4GtdxS/"
     },
@@ -6873,6 +6929,13 @@
       "last_seen": "2026-10-01",
       "price_eur": 207900,
       "url": "https://www.byty.sk/6193577/herrys-na-predaj-1-5-kk-apartman-v-projekte-agaty-v-dubravke-s-bazenom-a-bezbarierovym-riesenim"
+    },
+    "42fd552fd55b9bf6f8ecbbcbe2faee4184abcce3": {
+      "first_seen": "2026-12-01",
+      "id": "reality:sha1:7cbe3bcdc20f4fab0785f51cfb1505c0f56d1d8a",
+      "last_seen": "2026-12-01",
+      "price_eur": 347200,
+      "url": "https://www.reality.sk/byty/top-lokalita-2-izbovy-byt-klincova-ulica-ruzinov/Ju3D9ihhN0b/"
     },
     "4309041effec1769ca714926ee8dce80dd0d5033": {
       "first_seen": "2026-08-04",
@@ -7105,6 +7168,13 @@
       "price_eur": 749000,
       "url": "https://www.byty.sk/6190373/vynimocny-3-izbovy-byt-95-m-v-historickej-budove-balkon-19-m-pivnica"
     },
+    "4578ca01729569e5dea513e45c21b4f39c67b717": {
+      "first_seen": "2026-12-01",
+      "id": "bazos:198100025",
+      "last_seen": "2026-12-01",
+      "price_eur": 234900,
+      "url": "https://reality.bazos.sk/inzerat/198100025/velkorysy-svetly-2-izbovy-byt-loggiou-v-ruzinove-cmelikova.php"
+    },
     "458e0778b797288a582c7f39eabb003f3b4c8fa1": {
       "first_seen": "2026-10-12",
       "id": "topreality:sha1:9c1ec0be6eb8a8f7752089caee5f668822d91dbd",
@@ -7125,6 +7195,13 @@
       "last_seen": "2026-08-13",
       "price_eur": 468000,
       "url": "https://www.byty.sk/6153407/rivers-staromestsky-byt-rekonstruovany-s-citom-pre-styl-a-detail"
+    },
+    "45c5d519d3622a6db085b449658b31662b8d82c3": {
+      "first_seen": "2026-12-01",
+      "id": "topreality:sha1:a2730edfa8e4a02e3f00a41f4064cae63fe7b19e",
+      "last_seen": "2026-12-01",
+      "price_eur": 259000,
+      "url": "https://www.topreality.sk/na-predaj-zrekonstruovany-2-izbovy-byt-so-satnikom-56-6-m2-zelezniciarska-bratislava-stare-mesto-r9477982.html"
     },
     "45cb44a827b6d1a68993afad24b00197a62c07c9": {
       "first_seen": "2026-11-27",
@@ -7192,7 +7269,7 @@
     "467189cd6cc4c8065063ef94a775d92e64eecbb0": {
       "first_seen": "2026-11-30",
       "id": "topreality:sha1:359d19b191505ab8403bd15386465c770168b82f",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "price_eur": 390080,
       "url": "https://www.topreality.sk/gravitas-4-izbovy-byt-apartman-v-starom-meste-na-cajakovej-ul-r9479536.html"
     },
@@ -7213,7 +7290,7 @@
     "46978fe977880dccd0b8af98b3810eaa339e0539": {
       "first_seen": "2026-07-10",
       "id": "reality:sha1:44f6402fa90194e58701c54faa3d9d4cb3bd13cf",
-      "last_seen": "2026-11-25",
+      "last_seen": "2026-12-01",
       "price_eur": 240000,
       "url": "https://www.reality.sk/byty/predaj-4-izbovy-byt-bratislava-dubravka-cabanova-ul/JudtuBYkBEB/"
     },
@@ -7591,7 +7668,7 @@
     "4a35c43160335601e7b08a85048e9066726fe8a6": {
       "first_seen": "2026-10-26",
       "id": "topreality:sha1:d339e5dd7f6d46c332329c45c0ec01563d0dd1db",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "price_eur": 340,
       "url": "https://www.topreality.sk/prenajom-klimatizovanej-kancelarie-20-m2-bratislava-ruzinov-bez-provizie-r8982921.html"
     },
@@ -7605,7 +7682,7 @@
     "4a721212d06712e4517ad1d311ac009154ac6751": {
       "first_seen": "2026-11-23",
       "id": "topreality:sha1:cd9fc924d5375a15a25d81aa36a9fd2bb03f7681",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "price_eur": 770000,
       "url": "https://www.topreality.sk/investicny-5-izbovy-byt-146-m2-trencianska-ul-bratislava-nivy-r9370461.html"
     },
@@ -7724,7 +7801,7 @@
     "4b9d53ac5ad93795c3e1791f0fa7ecab63db2c17": {
       "first_seen": "2026-11-19",
       "id": "reality:sha1:4619b28faef4df64a181c6ab5a08ee399cf5c452",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "price_eur": 238900,
       "url": "https://www.reality.sk/byty/byvanie-ktore-ma-atmosferu-kompletne-zrekonstruovany-1-5-izbovy-byt-s-vyhladom-do-parku-a-hlinku-ruzinov-astrova-ulica/JubbnwUPovb/"
     },
@@ -8648,7 +8725,7 @@
     "536a2910bfc1fc1c3c543540c4ed672783c9f042": {
       "first_seen": "2026-11-06",
       "id": "reality:sha1:006389455d4cce465774dd03d1a4b08d002a92d2",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-01",
       "price_eur": 209990,
       "url": "https://www.reality.sk/byty/byvajte-na-skvelej-adrese-v-ruzinove-2-izbovy-byt-dolezalova-ulica/JunQN4YwYzx/"
     },
@@ -9291,10 +9368,10 @@
     },
     "582bde77b84346e15c0ed5c9eb14006511198d43": {
       "first_seen": "2026-11-27",
-      "id": "bazos:197965399",
-      "last_seen": "2026-11-30",
+      "id": "bazos:198101441",
+      "last_seen": "2026-12-01",
       "price_eur": 259000,
-      "url": "https://reality.bazos.sk/inzerat/197965399/na-predaj-zrekonstruovany-2-izbovy-byt-so-satnikom-566-m2.php"
+      "url": "https://reality.bazos.sk/inzerat/198101441/na-predaj-zrekonstruovany-2-izbovy-byt-so-satnikom-566-m2.php"
     },
     "5842b66284f868444101e62ff0fee2aac311a38d": {
       "first_seen": "2026-08-06",
@@ -9610,6 +9687,13 @@
       "last_seen": "2026-10-08",
       "price_eur": 2928,
       "url": "https://www.reality.sk/byty/rezervovane-4-izbovy-byt-78-77m2-bratislava/JuDASv9IPp9/"
+    },
+    "5aa9efb26e9c81a38413bdf11aa1a5389360f6d3": {
+      "first_seen": "2026-12-01",
+      "id": "reality:sha1:d58e74afab38d8724ab241b6c16b68da8694093d",
+      "last_seen": "2026-12-01",
+      "price_eur": 369000,
+      "url": "https://www.reality.sk/byty/zrekonstruovany-3-izbovy-byt-so-vstupom-do-zahradky-groesslingova-ul-stare-mesto/JuV7kcw0MAL/"
     },
     "5aacb030f1de2df28e3ed38c3a67ce5db2c48092": {
       "first_seen": "2026-08-24",
@@ -10013,7 +10097,7 @@
     "5e1bace4e70865be4ad936c83621335291cdd6c7": {
       "first_seen": "2026-11-27",
       "id": "topreality:sha1:2fccee015b27dd0a409932bd23644c7b38b642a5",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "price_eur": null,
       "url": "https://www.topreality.sk/na-predaj-3-izbovy-byt-v-malackach-r9465043.html"
     },
@@ -11034,10 +11118,10 @@
     },
     "6767cbd2a85ed3cbc69472dd67c6206807ac45ef": {
       "first_seen": "2026-07-07",
-      "id": "reality:sha1:ea71aacf86868e98a0d14e5e034ec6381e84370b",
+      "id": "reality:sha1:0f1459130b97de8a0881b0b1ab7ea5be8e0b9894",
       "last_seen": "2026-12-01",
-      "price_eur": 359000,
-      "url": "https://www.reality.sk/byty/frank-zicher-predavame-moderny-2-izb-byt-v-3-vezi-projektu-sky-park-s-garazovym-statim/JuqW-x_N9us/"
+      "price_eur": 269990,
+      "url": "https://www.reality.sk/byty/zlava-10-000-ba-petrzalka-cernysevskeho-novo-zrekonstruovany-a-zariadeny-2i-byt-s-loggiou-a-klimatizaciou-51m2/JuQAVx6dH6c/"
     },
     "678966d58b6691ed0a4636bd48eccb4593e6b049": {
       "first_seen": "2026-09-01",
@@ -11259,7 +11343,7 @@
     "69ac60b995e098dcb00e0e256b5da4db5ec8f2fb": {
       "first_seen": "2026-11-30",
       "id": "topreality:sha1:692578c2759cc13cecb73d9d2c68676e3ba52793",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "price_eur": 238900,
       "url": "https://www.topreality.sk/byvanie-ktore-ma-atmosferu-kompletne-zrekonstruovany-1-5-izbovy-byt-s-vyhladom-do-parku-a-hlinku-ruzinov-astrova-ulica-r9469180.html"
     },
@@ -11657,10 +11741,10 @@
     },
     "6cebc6e22183af1325224f22e7c2d9c1522dffd8": {
       "first_seen": "2026-07-21",
-      "id": "reality:sha1:4b9159ad2b597ffec42d5528c4d835964a73ea3d",
-      "last_seen": "2026-11-29",
+      "id": "reality:sha1:f4140827e0a40821c9f0da83ccdfc2af82485052",
+      "last_seen": "2026-12-01",
       "price_eur": 398000,
-      "url": "https://www.reality.sk/byty/atraktivny-3-izbovy-byt-88m2-v-novostavbe-na-zaciatku-petrzalky/JutPYB7Q5xA/"
+      "url": "https://www.reality.sk/byty/atraktivny-3-izbovy-byt-v-novostavbe-v-blizkosti-centra-mesta-bratislava/JuAtx0qsLst/"
     },
     "6d09f46796bfe06c34aabbc4aa29076f448a94e1": {
       "first_seen": "2026-10-21",
@@ -11798,7 +11882,7 @@
     "6e5f2331a95ab3d8e61a5c621c4a4f620762e483": {
       "first_seen": "2026-10-24",
       "id": "topreality:sha1:a915a18828f2418644a0d04f8cceade894f8a7a5",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "price_eur": 1,
       "url": "https://www.topreality.sk/prenajom-skladovych-a-vyrobnych-priestorov-s-rozlohou-od-565-m2-do-1-206-m2-r8871720.html"
     },
@@ -12141,7 +12225,7 @@
     "71d9f90ab4112b08d186f66a07e6bd85026a2056": {
       "first_seen": "2026-07-06",
       "id": "topreality:sha1:e3b19b53559cc5ae5930d51006859d2171609649",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "price_eur": 285000,
       "url": "https://www.topreality.sk/2-izbovy-byt-s-balkonom-pivnicou-a-parkovacim-miestom-na-hrebienku-stare-mesto-r9292096.html"
     },
@@ -12197,8 +12281,8 @@
     "7254ee60f637c31d563b2570d8c088fb28e9d6e3": {
       "first_seen": "2026-11-02",
       "id": "bazos:197104621",
-      "last_seen": "2026-11-02",
-      "price_eur": 257000,
+      "last_seen": "2026-12-01",
+      "price_eur": 250000,
       "url": "https://reality.bazos.sk/inzerat/197104621/predaj-3-izb-bytu-na-kramaroch-visnova.php"
     },
     "7263195e343160f9d8144d1b2271e82aff6bc2e6": {
@@ -12218,7 +12302,7 @@
     "72caf09f293250ef31d0d63028bf2c3b25445fae": {
       "first_seen": "2026-11-30",
       "id": "topreality:sha1:6ec2c5b74d07c847ea268a125f3dc8ca153c6eee",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "price_eur": 319990,
       "url": "https://www.topreality.sk/ba-petrzalka-sustekova-krasny-zrekonstruovany-a-zariadeny-3i-byt-s-klimatizaciami-75-m2-loggia-r9477204.html"
     },
@@ -12288,7 +12372,7 @@
     "7330e514129c4d8b3581acff36578c435e0492fd": {
       "first_seen": "2026-10-24",
       "id": "topreality:sha1:4f6becaf1f87ec854cc051e9d3d7438cae7b4a17",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "price_eur": 190,
       "url": "https://www.topreality.sk/occam-viac-priestoru-pre-rodinny-zivot-5i-dom-so-zahradou-v-miloslavove-r9443051.html"
     },
@@ -12315,10 +12399,10 @@
     },
     "7356fe768884c9dba582e1de19d81bc1a1266a6b": {
       "first_seen": "2026-07-06",
-      "id": "reality:sha1:65bb2a78fe6bf9552daf4f08cd77b7e92fa1656e",
+      "id": "reality:sha1:bf383bb6f8eff3177e5fdb3f3ddf6a7f66499777",
       "last_seen": "2026-12-01",
-      "price_eur": 349990,
-      "url": "https://www.reality.sk/byty/zlava-3-000-ba-petrzalka-krasny-zrekonstruovany-a-zariadeny-4i-byt-budatinska-ul-87-m2-loggia-klimatizacia/JuLPpi2RcJy/"
+      "price_eur": 354990,
+      "url": "https://www.reality.sk/byty/ba-petrzalka-krasny-zrekonstruovany-a-zariadeny-4i-byt-svabinskeho-ul-87-m2-loggia-klimatizacia/JuxGwrVISC9/"
     },
     "73695ee403340dff4191e0af528c0cf603c1106b": {
       "first_seen": "2026-10-21",
@@ -12645,7 +12729,7 @@
     "7783721e0bdddf26f12d032208e5425555ab2d5c": {
       "first_seen": "2026-07-06",
       "id": "topreality:sha1:f39325452ef32e60e04267ff8ab5a60175ab5174",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "price_eur": 210,
       "url": "https://www.topreality.sk/predaj-stavebne-pozemky-novy-svet-senec-r9241271.html"
     },
@@ -12896,10 +12980,10 @@
     },
     "792334bc972644fc6eeb1363d2123956e2e074f9": {
       "first_seen": "2026-09-11",
-      "id": "reality:sha1:f247d90e3c3cbded1cdb7a450d9a3c284ba1d2de",
+      "id": "reality:sha1:3903bb23db705f108fc74f0d3a01466318eae254",
       "last_seen": "2026-12-01",
-      "price_eur": 260000,
-      "url": "https://www.reality.sk/byty/nobelova-stylovo-zariadeny-2-izb-byt-s-lodziou-a-garazovym-statim/Juz7Lqf2EjH/"
+      "price_eur": 258000,
+      "url": "https://www.reality.sk/byty/novostavba-klimatizovany-2-izb-byt-s-dvomi-bakonmi-a-garazovym-statim-v-novostavbe/Jum0iXwN2mI/"
     },
     "79255271b97e9879c99e217bccc31d4e20342731": {
       "first_seen": "2026-08-15",
@@ -13254,7 +13338,7 @@
     "7c325deff246115a25bed5c858fa64434727bfb8": {
       "first_seen": "2026-11-29",
       "id": "reality:sha1:3b8d7d23aad03f02913453033f07014b7b1fa5db",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "price_eur": null,
       "url": "https://www.reality.sk/byty/5-7-i-byt-pri-trhu-vo-velkosti-rd-297m2-terasa-balkony-4x-garaz-sklad/JuIw4P8AyPY/"
     },
@@ -13310,7 +13394,7 @@
     "7c952528952f30824f7359efb6691a6af95dc20f": {
       "first_seen": "2026-09-21",
       "id": "reality:sha1:82ce40d30d935fff56d53c649b77aa3e50d8df70",
-      "last_seen": "2026-11-25",
+      "last_seen": "2026-12-01",
       "price_eur": 229000,
       "url": "https://www.reality.sk/byty/slavin-skvely-2i-byt-43m2-krasny-vyhlad-pivnica-3m2-komorne-byvanie/JuvJJP8R-ub/"
     },
@@ -13674,14 +13758,14 @@
     "7f84b4b64c52839d2ac31b1bbc9c394400fd6b0a": {
       "first_seen": "2026-10-03",
       "id": "topreality:sha1:e5115d8a15f381f1883c135d18c13887523d0e30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "price_eur": 270,
       "url": "https://www.topreality.sk/lemonpie-na-predaj-5i-rd-so-zahradou-pri-jazere-velky-biel-r9424215.html"
     },
     "7f8954cf79a741b9d872d97d552ef88768d530d7": {
       "first_seen": "2026-07-24",
       "id": "reality:sha1:35034c47a2d3eafb958741db08855943410d81df",
-      "last_seen": "2026-11-25",
+      "last_seen": "2026-12-01",
       "price_eur": 1410000,
       "url": "https://www.reality.sk/byty/5i-byt-174-m2-loggia-2-x-parking-a-c-vyhlad-na-dunaj-river-park/JuwTv4G6jqZ/"
     },
@@ -13937,6 +14021,13 @@
       "price_eur": 189990,
       "url": "https://www.byty.sk/6193110/bosen-2i-byt-s-vlastnym-parkovacim-statim"
     },
+    "81fdd63506b6a551e42da152d7768d0768ac0899": {
+      "first_seen": "2026-12-01",
+      "id": "bazos:198090732",
+      "last_seen": "2026-12-01",
+      "price_eur": 145000,
+      "url": "https://reality.bazos.sk/inzerat/198090732/predam-prijemnu-garzonku-bratislava-2-ruzinov.php"
+    },
     "822f506c46bd54bd43b26d281d4231d90b93c5f9": {
       "first_seen": "2026-11-25",
       "id": "reality:sha1:231c4294f12555639bc5578794630329a7681266",
@@ -14080,16 +14171,16 @@
     "83ec5b3075e9c8c2fab86c34c20cc4198241f7c9": {
       "first_seen": "2026-07-05",
       "id": "reality:sha1:8f76006c4411a3f45ad7bf1470dd3d3608d92b2e",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-12-01",
       "price_eur": 269990,
       "url": "https://www.reality.sk/byty/slnecny-3-izbovy-byt-s-lodziou-a-peknym-vyhladom-viglasska/JuquvH65Ai0/"
     },
     "83fc67d39f380f70c1bbaac4efe12c29519f74f2": {
       "first_seen": "2026-11-27",
-      "id": "bazos:198054766",
+      "id": "bazos:198095857",
       "last_seen": "2026-12-01",
       "price_eur": 339999,
-      "url": "https://reality.bazos.sk/inzerat/198054766/predame-31-byt-bratislava-i-stare-mesto-biela-ul-r2-sk.php"
+      "url": "https://reality.bazos.sk/inzerat/198095857/predame-31-byt-bratislava-i-stare-mesto-biela-ul-r2-sk.php"
     },
     "84126f69efef76396ceb64fbf5c9ce17e250a8e1": {
       "first_seen": "2026-08-05",
@@ -14331,10 +14422,10 @@
     },
     "861d8ce4efb4c1a822e9321d19b3a33125a6c6f4": {
       "first_seen": "2026-07-17",
-      "id": "reality:sha1:474f6a1497ae890f29722971eaa1c83bbe746f52",
-      "last_seen": "2026-11-20",
-      "price_eur": 399990,
-      "url": "https://www.reality.sk/byty/3-izbovy-byt-s-balkonom-v-historickom-centre-bratislavy-medena/JuZog3XnMnL/"
+      "id": "reality:sha1:4e89af4481edf28c76c1273e8834f0a84c0e2fb8",
+      "last_seen": "2026-12-01",
+      "price_eur": 388000,
+      "url": "https://www.reality.sk/byty/priestranny-3-izbovy-byt-v-centre-mesta-medena/Ju9RjN22Qfj/"
     },
     "861f2e28a6041dfa4444fc96ea55fbef34837980": {
       "first_seen": "2026-07-15",
@@ -15540,6 +15631,13 @@
       "price_eur": 254000,
       "url": "https://reality.bazos.sk/inzerat/196994236/na-predaj-priestranny-2-izbovy-byt-vo-vyhladavanej-casti-r.php"
     },
+    "906f5ad0c287fe3b1948ebbec26c419367b0a727": {
+      "first_seen": "2026-12-01",
+      "id": "bazos:198097127",
+      "last_seen": "2026-12-01",
+      "price_eur": 195500,
+      "url": "https://reality.bazos.sk/inzerat/198097127/na-predaj-3-izbovy-byt-v-trencine-na-sihoti-s-balkonom.php"
+    },
     "9081e676bb7774bdf83f2c2689a9204307d83ecd": {
       "first_seen": "2026-09-30",
       "id": "bazos:196048777",
@@ -15651,6 +15749,13 @@
       "last_seen": "2026-08-14",
       "price_eur": 163900,
       "url": "https://www.byty.sk/6182380/klimatizovana-garsonka-s-panoramatickym-vyhladom-a-velkou-lodziou-sustekova-zaciatok-petrzalky"
+    },
+    "9162aa1c9f6cf89faf1432ad0efd59b6d05d70a2": {
+      "first_seen": "2026-12-01",
+      "id": "topreality:sha1:0e5bf71697bb4ea1f074a8f60f033902a942fc06",
+      "last_seen": "2026-12-01",
+      "price_eur": 239990,
+      "url": "https://www.topreality.sk/priestranny-4-izbovy-rodinny-dom-s-garazou-dielnou-na-800-m2-pozemku-centrum-jelky-r9479750.html"
     },
     "9169305c650376b91a0b8ee0eb9e54f2274ee83e": {
       "first_seen": "2026-08-25",
@@ -15809,7 +15914,7 @@
     "92cef438b7192f03e798b3bb06d7e1121f28d0c0": {
       "first_seen": "2026-07-06",
       "id": "reality:sha1:c5a9dc8e3f80c96becd888c226dc898b3bb5b302",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-12-01",
       "price_eur": 238700,
       "url": "https://www.reality.sk/byty/atraktivny-2-izb-byt-po-kompletnej-rekonstrukcii-kramare-bratislava-iii/JuVFhD--_Ja/"
     },
@@ -15990,10 +16095,10 @@
     },
     "9425c2eb254f4d6ce3fdeee1f4eb7aef2a60090f": {
       "first_seen": "2026-07-10",
-      "id": "reality:sha1:889fdcb13e181c13b76553d6cee07d47253854bc",
-      "last_seen": "2026-11-24",
-      "price_eur": 229990,
-      "url": "https://www.reality.sk/byty/l-e-v-e-l-r-e-a-l-velkorysy-2-izbovy-byt-v-novostavbe-predmestie-58-m2-loggia-kolaudacia-jar-2027/JursX3On1GK/"
+      "id": "reality:sha1:30e88a1be2ce09971acf1c4535db4560bdee5a24",
+      "last_seen": "2026-12-01",
+      "price_eur": 245000,
+      "url": "https://www.reality.sk/byty/byt-ktory-moze-zarabat-najmae-na-svojej-polohe-stare-mesto-hlavna-stanica-na-skok-a-samostatny-vstup-z-vnutrobloku/Ju50u_edhVQ/"
     },
     "94269855436573061144dc59b0f5a958faaf1aaf": {
       "first_seen": "2026-08-05",
@@ -16218,6 +16323,13 @@
       "last_seen": "2026-09-30",
       "price_eur": 223000,
       "url": "https://reality.bazos.sk/inzerat/196058802/predaj-2izboveho-bytu-karlova-vesbratislava.php"
+    },
+    "96020162ab01c45075e891df405c0f23f8d6104a": {
+      "first_seen": "2026-12-01",
+      "id": "reality:sha1:d317dc92e2e33036b0811a8695d65d82b815ca8a",
+      "last_seen": "2026-12-01",
+      "price_eur": 329000,
+      "url": "https://www.reality.sk/byty/priestranny-zrekonstruovany-4-izbovy-byt-90-5-m2-loggia-sevcenkova-ul-bratislava-petrzalka/JuxO8xEdjXD/"
     },
     "960a5d2e3b86b479ace277b51123a3a7bbd424c4": {
       "first_seen": "2026-08-20",
@@ -16627,10 +16739,10 @@
     },
     "98788a20504059894eaec0e08ec48e6a517770bf": {
       "first_seen": "2026-07-10",
-      "id": "reality:sha1:09c78b0a23ad17d5e37d2b96b13c07351e2812d8",
+      "id": "reality:sha1:1309639806f97253b6a04f2e4fabe3ca2cdf90fb",
       "last_seen": "2026-12-01",
-      "price_eur": 234900,
-      "url": "https://www.reality.sk/byty/predaj-priestranny-a-slnecny-3-izbovy-byt-s-krasnym-vyhladom-na-baltskej-ulici/JuNZstdpw_k/"
+      "price_eur": 304990,
+      "url": "https://www.reality.sk/byty/ba-petrzalka-rovniankova-krasny-zrekonstruovany-a-zariadeny-3i-byt-s-klimatizaciou-72m2-loggia/Juj5lbv8rem/"
     },
     "9892e94c3013722894d1e5bce31edb15ad0a28f9": {
       "first_seen": "2026-08-30",
@@ -16775,8 +16887,8 @@
     "99827dbe3fe78868113ef096d8a59eb106ce9aa0": {
       "first_seen": "2026-08-17",
       "id": "reality:sha1:0be08c7dab1d28781f4814c46b6313e0d7820fb4",
-      "last_seen": "2026-11-04",
-      "price_eur": 236944,
+      "last_seen": "2026-12-01",
+      "price_eur": 229746,
       "url": "https://www.reality.sk/byty/ceresne-residence-velky-1-5-izbovy-apartman-s-predzahradkou-spolu-85-m2-skolaudovany/Ju1rdWbNoFW/"
     },
     "9993cf86d8e9b764aedc1cc403afe470f0174f64": {
@@ -17335,7 +17447,7 @@
     "9f403b6ce7f4d816eb745158ed3d6fb047ae9b25": {
       "first_seen": "2026-11-19",
       "id": "topreality:sha1:adf45f686ac7cda36a4c19617c687546a95f78a8",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "price_eur": 268000,
       "url": "https://www.topreality.sk/exkluzivne-na-predaj-2-izbovy-byt-s-loggiou-v-novostavbe-urban-residence-r9464662.html"
     },
@@ -17544,10 +17656,10 @@
     },
     "a0a77928da435eb1e504ff14652ae53076d9cfac": {
       "first_seen": "2026-07-05",
-      "id": "reality:sha1:b2230568a696e8769c655abb0ee204f89b77a0f4",
-      "last_seen": "2026-10-29",
-      "price_eur": 234900,
-      "url": "https://www.reality.sk/byty/krasny-zrekonstruovany-2-izbovy-na-ulici-hubeneho-krasnany-raca-bratislava/JufyuEjPTHt/"
+      "id": "reality:sha1:df07032092ff08059c7b13de694c97bf5119d63b",
+      "last_seen": "2026-12-01",
+      "price_eur": 228000,
+      "url": "https://www.reality.sk/byty/znizena-cena-zrekonstruovany-a-zariadeny-2-izbovy-byt-s-moznostou-2-samostatnych-izieb-krasnany-raca/JufyuEjPTHt/"
     },
     "a0b2bdbef80600ffb19fe79b04560beb08b787ba": {
       "first_seen": "2026-08-07",
@@ -17804,8 +17916,8 @@
     "a2c15b39d8cfbba88285bfa00ad8fdb46ef15ef5": {
       "first_seen": "2026-09-07",
       "id": "topreality:sha1:c973f8385001d6c282d70fbe434e5b4b4e353bd6",
-      "last_seen": "2026-11-03",
-      "price_eur": 107000,
+      "last_seen": "2026-12-01",
+      "price_eur": 100500,
       "url": "https://www.topreality.sk/na-predaj-2-izbovy-byt-v-bratislave-vrakuna-r9250077.html"
     },
     "a2eb1b048b8c455ebeb8133409812de7c6751843": {
@@ -18909,10 +19021,10 @@
     },
     "ad38f45cd4d8daa6ec08a77d4d986aa8e26e034b": {
       "first_seen": "2026-07-05",
-      "id": "reality:sha1:e7a58440e7a2848a444eb17a0ee0ec1685f27237",
-      "last_seen": "2026-11-24",
-      "price_eur": 235000,
-      "url": "https://www.reality.sk/byty/priestranny-3-izbovy-byt-po-kompletnej-rekonstrukcii-68-m2-markova-ulica-bratislava-petrzalka/Ju4NNZHeEvl/"
+      "id": "reality:sha1:4fd67cbff9d157dfe6b176ccaadaddc71dd43288",
+      "last_seen": "2026-12-01",
+      "price_eur": 197000,
+      "url": "https://www.reality.sk/byty/na-predaj-3-izbovy-byt-68-m2-s-potencialom-ul-j-jonasa-bratislava-devinska-nova-ves/JunlgavWPGm/"
     },
     "ad3ed59d68788c168caccaea9430f08c7d2d3233": {
       "first_seen": "2026-07-15",
@@ -19672,10 +19784,10 @@
     },
     "b4ec82692573008228c45e4115d3f5947834ac69": {
       "first_seen": "2026-11-19",
-      "id": "reality:sha1:2f6123c59a332b1f0d2e3d36c780f2ebc228081f",
-      "last_seen": "2026-11-30",
-      "price_eur": 238900,
-      "url": "https://www.reality.sk/byty/stylovy-2-izbovy-byt-po-kompletnej-rekonstrukcii-44-m2-astrova-ulica-bratislava-ruzinov/JutN2ByUTJR/"
+      "id": "reality:sha1:23130e7cf333380fd1e7d5e49714e420698717be",
+      "last_seen": "2026-12-01",
+      "price_eur": 244000,
+      "url": "https://www.reality.sk/byty/matadorka-nie-slnecnice-nic-blizsie-k-centru-uz-nebude-2-izbovy-byt-s-garazou-petrzalka/JuCyiYMH1gE/"
     },
     "b4f4581be30547632059aa3766a4ab1597310385": {
       "first_seen": "2026-08-14",
@@ -20513,7 +20625,7 @@
     "bbcdbc3f2dcce5cc0197f108222804fd5fb1b01e": {
       "first_seen": "2026-10-25",
       "id": "topreality:sha1:6b04110c3643f8ba8194e3e8e8165fdd1f6aecb8",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-12-01",
       "price_eur": 220,
       "url": "https://www.topreality.sk/bosen-nezariadeny-2i-byt-florian-residence-stare-mesto-bratislava-r9464814.html"
     },
@@ -21003,7 +21115,7 @@
     "c08d6ad4bd0fdcb06953bf65c002c0eb5cce8aca": {
       "first_seen": "2026-11-19",
       "id": "reality:sha1:7869f70448c9ffb73a7bd263374414f97adbe658",
-      "last_seen": "2026-11-19",
+      "last_seen": "2026-12-01",
       "price_eur": 169859,
       "url": "https://www.reality.sk/byty/ceresne-etapa-up-predaj-1i-apartmanu-dokoncenie-2027/JuO4OkWO66G/"
     },
@@ -21024,7 +21136,7 @@
     "c0a84208508fb2d8aa8c6a334409f7b5a63161b3": {
       "first_seen": "2026-07-09",
       "id": "topreality:sha1:c64d3477d214e373f0bec94f0d6a95a0ce975bdd",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "price_eur": 250,
       "url": "https://www.topreality.sk/exkluzivne-na-predaj-moderna-vila-pri-vinohradoch-v-pezinku-r9356998.html"
     },
@@ -21261,10 +21373,10 @@
     },
     "c2aafca0f7e327d434eb57f38edd04818a69b874": {
       "first_seen": "2026-07-14",
-      "id": "reality:sha1:04c9a4d8f3e2a616c13c34f05796ea7b9a6bbd80",
-      "last_seen": "2026-11-23",
-      "price_eur": 205900,
-      "url": "https://www.reality.sk/byty/skolaudovane-prakticky-1-izb-byt-s-balkonom-v-top-lokalite/Ju5STJt-TgU/"
+      "id": "reality:sha1:2302025ed0ab752d8cb93a02d4ab539f7b468b80",
+      "last_seen": "2026-12-01",
+      "price_eur": 169859,
+      "url": "https://www.reality.sk/byty/slnecny-1-izbovy-apartman-s610-s-vyhladom-na-lesopark-sitina/JupetH3uSJj/"
     },
     "c2b995d6e88f3421a99e669ef062766bcf1db17b": {
       "first_seen": "2026-10-14",
@@ -21324,10 +21436,10 @@
     },
     "c32a1c35f168e020a7063a888fa9519942971160": {
       "first_seen": "2026-07-09",
-      "id": "reality:sha1:3d17698a8497240b31e6a2029f6a434e26cf4bd3",
+      "id": "reality:sha1:89cba5ef5507c39957711ed843ce457a59c45721",
       "last_seen": "2026-12-01",
-      "price_eur": 235000,
-      "url": "https://www.reality.sk/byty/na-predaj-krasny-3-izbovy-byt-v-bratislave-petrzalka-v-blizkosti-jazera-drazdiak/JujYlF_z_9R/"
+      "price_eur": 254800,
+      "url": "https://www.reality.sk/byty/black-friday-v-raci-usetrite-5-000-pri-kupe-3-izboveho-bytu/JuwnZcqHBdG/"
     },
     "c32d3072d4506c11e60aaa818c9ef2345fad1049": {
       "first_seen": "2026-07-29",
@@ -21353,7 +21465,7 @@
     "c36dec0888d756833a2f69796ea34150569290b5": {
       "first_seen": "2026-11-19",
       "id": "topreality:sha1:0daf1ea910e3444437f4df6e1e6c722604e4720a",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "price_eur": 433000,
       "url": "https://www.topreality.sk/krasny-4izb-byt-s-balkonom-a-priamym-pristupom-k-jazeru-94m2-parking-r9203120.html"
     },
@@ -21434,6 +21546,13 @@
       "price_eur": 3814,
       "url": "https://www.reality.sk/byty/novy-a-este-neobyvany-5-izbovy-byt-s-velkou-loggiou-v-tehlovom-dome-ul-novackeho/JuPiV2XVKz7/"
     },
+    "c452a57d12004722f679be67d17f98e467ab2968": {
+      "first_seen": "2026-12-01",
+      "id": "bazos:198090386",
+      "last_seen": "2026-12-01",
+      "price_eur": 370000,
+      "url": "https://reality.bazos.sk/inzerat/198090386/predaj-3-izb-byt-82-m-bratislava-stare-mesto-gajova.php"
+    },
     "c48f2c735ddf3d42c6188f317a1f5efbaf2e19f2": {
       "first_seen": "2026-09-29",
       "id": "byty:6230897",
@@ -21450,10 +21569,10 @@
     },
     "c4a79084775173fe40dc3291a19fb16e6e87bc6c": {
       "first_seen": "2026-11-07",
-      "id": "bazos:197263801",
-      "last_seen": "2026-11-07",
-      "price_eur": 223900,
-      "url": "https://reality.bazos.sk/inzerat/197263801/svetly-2-izbovy-byt-s-vynikajucim-potencialom-na-osuskeho-ul.php"
+      "id": "bazos:198084485",
+      "last_seen": "2026-12-01",
+      "price_eur": 202000,
+      "url": "https://reality.bazos.sk/inzerat/198084485/svetly-2-izbovy-byt-s-vynikajucim-potencialom-na-osuskeho-ul.php"
     },
     "c4b2bfe88a991734b62af800c79bdce3005ba4f9": {
       "first_seen": "2026-09-20",
@@ -22151,7 +22270,7 @@
     "caa38e5150876653bdf5bb707ea272bc2b2750e4": {
       "first_seen": "2026-08-24",
       "id": "reality:sha1:9cfb50fdb82f34e7ceb1e9b9326d249bf5761cb3",
-      "last_seen": "2026-11-25",
+      "last_seen": "2026-12-01",
       "price_eur": null,
       "url": "https://www.reality.sk/byty/prijemny-svetly-3izb-byt-81m2-s-dvomi-balkonmi-pivnica-velka-garaz/JuQYrsPggnh/"
     },
@@ -22522,7 +22641,7 @@
     "ce534564eb45623e07cfca65521ae655b80912dd": {
       "first_seen": "2026-11-19",
       "id": "reality:sha1:5b13c285abea8b568da209c7dffd8e443ede71f7",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-12-01",
       "price_eur": 217000,
       "url": "https://www.reality.sk/byty/3-izbovy-byt-s-praktickou-dispoziciou-na-karloveskej-ulici/JuhFtGcWGPq/"
     },
@@ -22795,7 +22914,7 @@
     "d1558f3dc8f5b9c3c19828df1759433fdcb60aaa": {
       "first_seen": "2026-10-08",
       "id": "reality:sha1:01d35d522f2df7960882aa724bf48bd70af0f128",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-01",
       "price_eur": 789000,
       "url": "https://www.reality.sk/byty/papcun-reality-velky-4izbovy-dizajnovy-byt-v-starom-meste/JuvZPmhekdT/"
     },
@@ -23613,10 +23732,10 @@
     },
     "d91cff65c85c20d0cef40020d2fb832553676745": {
       "first_seen": "2026-07-09",
-      "id": "reality:sha1:7fe235e013316ac8f5837a9e77ad9ea4499c86a4",
-      "last_seen": "2026-11-30",
-      "price_eur": 235000,
-      "url": "https://www.reality.sk/byty/2-izbovy-byt-s-velkym-slnecnym-balkonom-a-garazou/JubAgCRFodf/"
+      "id": "reality:sha1:414360a83846a02724113baa7ad22a8e83ec9cf1",
+      "last_seen": "2026-12-01",
+      "price_eur": 299000,
+      "url": "https://www.reality.sk/byty/nadherny-priestranny-2i-byt-57m2-tichy-dvor-top-lokalita-medena-ul/JuOI-EphCxD/"
     },
     "d9240b51c27b30188d1ae82e5e073bc0486b7ae8": {
       "first_seen": "2026-11-23",
@@ -23851,10 +23970,10 @@
     },
     "db1f84e06d4d55b7ccfeebe3828c27d275f215e0": {
       "first_seen": "2026-07-20",
-      "id": "reality:sha1:1ed695c3fdef80482f5249622c65f53c74dc721c",
-      "last_seen": "2026-11-30",
-      "price_eur": 294900,
-      "url": "https://www.reality.sk/byty/metropilis-2-izb-kompletne-zariadeny-byt-s-balkonom-pivnicou-a-garazovym-statim/Juwzw8ADrGJ/"
+      "id": "reality:sha1:1a2a3f3c1664af5b0b66710cc6ab44eedc03f4d4",
+      "last_seen": "2026-12-01",
+      "price_eur": 100500,
+      "url": "https://www.reality.sk/byty/na-predaj-2-izbovy-byt-v-bratislave-vrakuna/JujU-r7mWTk/"
     },
     "db46ce4262905abd96b5302e975fac95d8e075f5": {
       "first_seen": "2026-09-07",
@@ -24037,6 +24156,13 @@
       "last_seen": "2026-09-11",
       "price_eur": 180000,
       "url": "https://reality.bazos.sk/inzerat/195393492/predam-1-izbovy-tehlovy-byt.php"
+    },
+    "dcee92436d5dbc06fdf67d1e964ed6b6155f56e8": {
+      "first_seen": "2026-12-01",
+      "id": "reality:sha1:c28e74ea1dbdd887aec3845ae5fabac30ebb0f96",
+      "last_seen": "2026-12-01",
+      "price_eur": 260000,
+      "url": "https://www.reality.sk/byty/na-predaj-kompletne-zrekonstruovany-3-5-izbovy-byt-s-loggiou-gabcikova-karlova-ves-bratislava/JuV63PNnG3z/"
     },
     "dd14f7eeb2b4bd28d31f553b6b033fb69f92ab0f": {
       "first_seen": "2026-08-25",
@@ -25153,10 +25279,10 @@
     },
     "e6b75d15a36a31f9e1a325efcef7cae5bdf15d3f": {
       "first_seen": "2026-11-30",
-      "id": "bazos:198054710",
+      "id": "bazos:198095809",
       "last_seen": "2026-12-01",
       "price_eur": 339999,
-      "url": "https://reality.bazos.sk/inzerat/198054710/predame-21-upraveny-na-31-byt-bratislava-i-r2-sk.php"
+      "url": "https://reality.bazos.sk/inzerat/198095809/predame-21-upraveny-na-31-byt-bratislava-i-r2-sk.php"
     },
     "e6d7f0ee26fcc986107098fac83b07ea6228a254": {
       "first_seen": "2026-11-03",
@@ -25357,7 +25483,7 @@
     "e8ce02251363fb0e5abc6e28d3739ea02cea62ec": {
       "first_seen": "2026-11-19",
       "id": "topreality:sha1:eb467cda5f6a7051c1f7e961526a2a31ae8de52e",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "price_eur": 178,
       "url": "https://www.topreality.sk/moderny-2-izbovy-byt-s-loggiou-a-samostatnou-kuchynou-dubravka-pri-krizi-r9470765.html"
     },
@@ -25721,7 +25847,7 @@
     "ebd023e89454768c78298b940acba95200e4e63c": {
       "first_seen": "2026-07-05",
       "id": "reality:sha1:924be0b37f38b622a598fd4243b90d0ef8b44d01",
-      "last_seen": "2026-11-25",
+      "last_seen": "2026-12-01",
       "price_eur": 95000,
       "url": "https://www.reality.sk/byty/na-predaj-byt-2-garsonka-investicna-prilezitost/JupQ_Gb55nI/"
     },
@@ -26120,7 +26246,7 @@
     "ef7396e0394d328ec3abcf9e1c13ae89f5197ac5": {
       "first_seen": "2026-11-20",
       "id": "topreality:sha1:392c0b38e7f5e62ba85f587d6ddff0d56a6980ad",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "price_eur": 163,
       "url": "https://www.topreality.sk/black-friday-v-raci-usetrite-5-000-pri-kupe-3-izboveho-bytu-r9456472.html"
     },
@@ -26175,10 +26301,10 @@
     },
     "eff4dc08f6822182c26a4ea8061403f72501d115": {
       "first_seen": "2026-07-06",
-      "id": "topreality:sha1:12de96761beda93f1c984f750f4afcc6b6bdeae6",
-      "last_seen": "2026-09-09",
-      "price_eur": 282500,
-      "url": "https://www.topreality.sk/gravitas-na-predaj-4-izb-mezonet-cementarenska-ul-stupava-r9393424.html"
+      "id": "topreality:sha1:adf026e1da824b78209466921429ee86e990e99e",
+      "last_seen": "2026-12-01",
+      "price_eur": 277500,
+      "url": "https://www.topreality.sk/gravitas-na-predaj-4-izb-mezonet-cementarenska-ul-stupava-r9474089.html"
     },
     "effd54722230eb0f83fcf29b2773b7fe9c4c0963": {
       "first_seen": "2026-08-29",
@@ -26256,6 +26382,13 @@
       "last_seen": "2026-08-31",
       "price_eur": 1488,
       "url": "https://www.topreality.sk/obchodne-priestory-na-prenajom-bratislava-stare-mesto-r9407166.html"
+    },
+    "f076cd6bc0e3530bf14fb66fa822631cfe1e53b3": {
+      "first_seen": "2026-12-01",
+      "id": "reality:sha1:57f26d05707e69ee2c5a981a6bb8c2ac67d5ead6",
+      "last_seen": "2026-12-01",
+      "price_eur": 284900,
+      "url": "https://www.reality.sk/byty/svetly-3-izbovy-byt-s-rohovou-lodziou-v-novom-ruzinove-vila-elisabeth/JuXFXgOZ3DV/"
     },
     "f08839e5485ad922ff50a3172fd35355c85fcf99": {
       "first_seen": "2026-10-11",
@@ -26463,7 +26596,7 @@
     "f1ed8a816c57b9e045e772923ac31933f03ede0d": {
       "first_seen": "2026-11-03",
       "id": "reality:sha1:46a002a151a90bc653bf110628d0963d31507a32",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "price_eur": 215000,
       "url": "https://www.reality.sk/byty/tehlovy-byt-priamo-pri-oc-central-moznost-2-izieb-velka-kuchyna/JuwbCcfzrmK/"
     },
@@ -26784,10 +26917,10 @@
     },
     "f51084173f8a92c2b8b8796401b13004c7ba846c": {
       "first_seen": "2026-07-05",
-      "id": "reality:sha1:80916169dbdefd9b8a96cf36b0258d391dcfddb5",
-      "last_seen": "2026-11-30",
-      "price_eur": 249900,
-      "url": "https://www.reality.sk/byty/vymen-suseda-vynimocny-3-izb-kompletne-zrekonstruovany-este-neobyvany-byt-s-uzasnym-vyhladom-loggia-cilizska-ul-ba-ii/Juc5Sq0fEud/"
+      "id": "reality:sha1:2e0adaa4a8a88be8b98c9e9ec9cd4c4f9d5b61e2",
+      "last_seen": "2026-12-01",
+      "price_eur": 253000,
+      "url": "https://www.reality.sk/byty/slnecny-2i-3-byt-pri-drazdiaku-70-m2-lodzia-pivnica-klimatizacia/Ju0RuOsqtVO/"
     },
     "f525a18d41f13a8b973ce443d4be9f659229a3ff": {
       "first_seen": "2026-09-16",
@@ -27313,6 +27446,13 @@
       "last_seen": "2026-11-02",
       "price_eur": 333843,
       "url": "https://reality.bazos.sk/inzerat/197085334/moderny-2-izbovy-byt-v-ruzinove-novostavba.php"
+    },
+    "fada37a0766c16e2b0c917a7a409a084d2076cea": {
+      "first_seen": "2026-12-01",
+      "id": "reality:sha1:6c5524946d89e8caced33aec9df50900c0ea4bd7",
+      "last_seen": "2026-12-01",
+      "price_eur": 259000,
+      "url": "https://www.reality.sk/byty/na-predaj-zrekonstruovany-2-izbovy-byt-so-satnikom-56-6-m2-zelezniciarska-bratislava-stare-mesto/JuUtuuKz6FQ/"
     },
     "fadb7cec8c37ab301bda284fdca387c4e7775a2a": {
       "first_seen": "2026-11-23",
@@ -44777,8 +44917,8 @@
     "bazos:197104621": {
       "first_seen": "2026-11-02",
       "hash": "fe0ca743cb5af92a491cb8bbe103131fc8a54988",
-      "last_seen": "2026-11-02",
-      "price_eur": 257000,
+      "last_seen": "2026-12-01",
+      "price_eur": 250000,
       "url": "https://reality.bazos.sk/inzerat/197104621/predaj-3-izb-bytu-na-kramaroch-visnova.php"
     },
     "bazos:197105159": {
@@ -46110,6 +46250,13 @@
       "last_seen": "2026-11-19",
       "price_eur": 268999,
       "url": "https://reality.bazos.sk/inzerat/197366390/ubytovna-najomne-byty.php"
+    },
+    "bazos:197369585": {
+      "first_seen": "2026-12-01",
+      "hash": "83efaefba5ae0f3076fe874983e575cc11676521",
+      "last_seen": "2026-12-01",
+      "price_eur": 184000,
+      "url": "https://reality.bazos.sk/inzerat/197369585/na-predaj-1izb-byt-v-bratislave-kompletna-detailna-rekonstru.php"
     },
     "bazos:197381807": {
       "first_seen": "2026-11-18",
@@ -49253,6 +49400,174 @@
       "last_seen": "2026-12-01",
       "price_eur": 144900,
       "url": "https://reality.bazos.sk/inzerat/198077295/moderny-apartman-s-parkovanim-bratislava-iii-jaskovy-rad.php"
+    },
+    "bazos:198084485": {
+      "first_seen": "2026-11-07",
+      "hash": "21acb9be70da8f6a7d24b75fa421f731d4a35937",
+      "last_seen": "2026-12-01",
+      "price_eur": 202000,
+      "url": "https://reality.bazos.sk/inzerat/198084485/svetly-2-izbovy-byt-s-vynikajucim-potencialom-na-osuskeho-ul.php"
+    },
+    "bazos:198084890": {
+      "first_seen": "2026-12-01",
+      "hash": "b5d235b361443b3eab299e4db6a78eda3cf0925e",
+      "last_seen": "2026-12-01",
+      "price_eur": 225000,
+      "url": "https://reality.bazos.sk/inzerat/198084890/athena-real-predaj-4-izbovy-byt-dnv-i-bukovcana.php"
+    },
+    "bazos:198086216": {
+      "first_seen": "2026-12-01",
+      "hash": "8b511be36f16bda1c2d5a19eba05fd4e79c62a6c",
+      "last_seen": "2026-12-01",
+      "price_eur": 309000,
+      "url": "https://reality.bazos.sk/inzerat/198086216/svetly-3-izbovy-byt-v-raci-vinohrady-za-domom-centrum-na.php"
+    },
+    "bazos:198086562": {
+      "first_seen": "2026-12-01",
+      "hash": "2cddbb22718116fc17036be93b59add66b6d2687",
+      "last_seen": "2026-12-01",
+      "price_eur": 208000,
+      "url": "https://reality.bazos.sk/inzerat/198086562/na-predaj-krasny-2-izbovy-byt-s-vlastnou-predzahradkou-a.php"
+    },
+    "bazos:198087518": {
+      "first_seen": "2026-12-01",
+      "hash": "36ebf408d15c9183cd4ed1eb64beaadb013b868f",
+      "last_seen": "2026-12-01",
+      "price_eur": 189500,
+      "url": "https://reality.bazos.sk/inzerat/198087518/velky-investicny-2-byt-v-novemu-meste.php"
+    },
+    "bazos:198087586": {
+      "first_seen": "2026-12-01",
+      "hash": "54da920e7cdd2d739fb8f6f2652e7b8667c72ad8",
+      "last_seen": "2026-12-01",
+      "price_eur": 225000,
+      "url": "https://reality.bazos.sk/inzerat/198087586/dnv-predaj-velkeho-4-izboveho-bytu.php"
+    },
+    "bazos:198087596": {
+      "first_seen": "2026-12-01",
+      "hash": "6de25e59704144a51b5ed8e93ce5a65a045ad883",
+      "last_seen": "2026-12-01",
+      "price_eur": 297500,
+      "url": "https://reality.bazos.sk/inzerat/198087596/bosen-moderny-3-izbovy-byt-s-velkou-terasou-v-novostavbe-a.php"
+    },
+    "bazos:198089182": {
+      "first_seen": "2026-12-01",
+      "hash": "a75b364f5d201e02404935e707cc559cab7ac2c1",
+      "last_seen": "2026-12-01",
+      "price_eur": 159900,
+      "url": "https://reality.bazos.sk/inzerat/198089182/axis-real-priestranny-slnecny-1i-byt-lodzia-pivnica-pes.php"
+    },
+    "bazos:198090083": {
+      "first_seen": "2026-12-01",
+      "hash": "36e069226a77708774a409dc1f2f95f6e3e7e227",
+      "last_seen": "2026-12-01",
+      "price_eur": 680,
+      "url": "https://reality.bazos.sk/inzerat/198090083/novostavba-2-izbovy-tehlovy-byt-s-balkonom-a-parkovacim-mi.php"
+    },
+    "bazos:198090386": {
+      "first_seen": "2026-12-01",
+      "hash": "6935e698b38a1d1bb9e172d8ab74c2f31512d73f",
+      "last_seen": "2026-12-01",
+      "price_eur": 370000,
+      "url": "https://reality.bazos.sk/inzerat/198090386/predaj-3-izb-byt-82-m-bratislava-stare-mesto-gajova.php"
+    },
+    "bazos:198090420": {
+      "first_seen": "2026-12-01",
+      "hash": "9e7a1ff69a50bd0aef678e22185246e8cd0da011",
+      "last_seen": "2026-12-01",
+      "price_eur": 185000,
+      "url": "https://reality.bazos.sk/inzerat/198090420/na-predaj-kompletne-zariadeny-1-izbovy-byt-slnecnice-vil.php"
+    },
+    "bazos:198090732": {
+      "first_seen": "2026-12-01",
+      "hash": "abbd4cca3480df8adba18d20eff3c42ff693308a",
+      "last_seen": "2026-12-01",
+      "price_eur": 145000,
+      "url": "https://reality.bazos.sk/inzerat/198090732/predam-prijemnu-garzonku-bratislava-2-ruzinov.php"
+    },
+    "bazos:198090835": {
+      "first_seen": "2026-12-01",
+      "hash": "049637a8dcc59f956c0bdf9dec0d45a193457726",
+      "last_seen": "2026-12-01",
+      "price_eur": 449000,
+      "url": "https://reality.bazos.sk/inzerat/198090835/predaj-4-izbovaho-bytu-v-bratislave-kramare.php"
+    },
+    "bazos:198093243": {
+      "first_seen": "2026-12-01",
+      "hash": "3c526c206925ea896e4be1d59cdadc9f5a910dcd",
+      "last_seen": "2026-12-01",
+      "price_eur": 259000,
+      "url": "https://reality.bazos.sk/inzerat/198093243/predaj-2i-byt-stare-mesto-bratislava.php"
+    },
+    "bazos:198095809": {
+      "first_seen": "2026-11-30",
+      "hash": "162f36af67f7dd9cef1f538c192023e217244aa8",
+      "last_seen": "2026-12-01",
+      "price_eur": 339999,
+      "url": "https://reality.bazos.sk/inzerat/198095809/predame-21-upraveny-na-31-byt-bratislava-i-r2-sk.php"
+    },
+    "bazos:198095857": {
+      "first_seen": "2026-11-27",
+      "hash": "e176c0a29a29492d4258079cde3cfeb5258a5bba",
+      "last_seen": "2026-12-01",
+      "price_eur": 339999,
+      "url": "https://reality.bazos.sk/inzerat/198095857/predame-31-byt-bratislava-i-stare-mesto-biela-ul-r2-sk.php"
+    },
+    "bazos:198097127": {
+      "first_seen": "2026-12-01",
+      "hash": "ebc7dfdfb07d39320303d90869771780e44d2263",
+      "last_seen": "2026-12-01",
+      "price_eur": 195500,
+      "url": "https://reality.bazos.sk/inzerat/198097127/na-predaj-3-izbovy-byt-v-trencine-na-sihoti-s-balkonom.php"
+    },
+    "bazos:198097138": {
+      "first_seen": "2026-12-01",
+      "hash": "0cc14c5581bb01afe5e2d5c396b193f57cfabfec",
+      "last_seen": "2026-12-01",
+      "price_eur": 295000,
+      "url": "https://reality.bazos.sk/inzerat/198097138/axis-real-kompletne-zrekonstruovany-3-izb-byt-s-lodziou.php"
+    },
+    "bazos:198097315": {
+      "first_seen": "2026-12-01",
+      "hash": "7b8760720a97fdc8e7c9327582916d4169236a41",
+      "last_seen": "2026-12-01",
+      "price_eur": 205000,
+      "url": "https://reality.bazos.sk/inzerat/198097315/all-inclusive-na-predaj-2-iz-byt-s-pivnicou-bratislava.php"
+    },
+    "bazos:198100025": {
+      "first_seen": "2026-12-01",
+      "hash": "cfa07c9654c09e80dd4f7c9d53c95f0d8f2ed1f0",
+      "last_seen": "2026-12-01",
+      "price_eur": 234900,
+      "url": "https://reality.bazos.sk/inzerat/198100025/velkorysy-svetly-2-izbovy-byt-loggiou-v-ruzinove-cmelikova.php"
+    },
+    "bazos:198100607": {
+      "first_seen": "2026-12-01",
+      "hash": "d373d929d63f19846f5519b5ca9ef7741f6672bd",
+      "last_seen": "2026-12-01",
+      "price_eur": 205000,
+      "url": "https://reality.bazos.sk/inzerat/198100607/predaj-2izboveho-bytu-hospodarska-9-trnava.php"
+    },
+    "bazos:198101441": {
+      "first_seen": "2026-11-27",
+      "hash": "9311ba04f4293cc10343da0130f312aea5cd5598",
+      "last_seen": "2026-12-01",
+      "price_eur": 259000,
+      "url": "https://reality.bazos.sk/inzerat/198101441/na-predaj-zrekonstruovany-2-izbovy-byt-so-satnikom-566-m2.php"
+    },
+    "bazos:198101932": {
+      "first_seen": "2026-12-01",
+      "hash": "a211c2b8f23f50d5d0c0348af4a5fd10adb33295",
+      "last_seen": "2026-12-01",
+      "price_eur": 144900,
+      "url": "https://reality.bazos.sk/inzerat/198101932/moderny-apartman-s-parkovanim-bratislava-iii-jaskovy-rad.php"
+    },
+    "bazos:198102210": {
+      "first_seen": "2026-12-01",
+      "hash": "b0639b2e995c19b36d228ec1cc84558b72f80646",
+      "last_seen": "2026-12-01",
+      "price_eur": 199000,
+      "url": "https://reality.bazos.sk/inzerat/198102210/jedinecny-1-izbovy-byt-pri-horskom-parku-v-starom-meste-s-po.php"
     },
     "byty:4774580": {
       "first_seen": "2026-07-18",
@@ -55809,7 +56124,7 @@
     "reality:sha1:006389455d4cce465774dd03d1a4b08d002a92d2": {
       "first_seen": "2026-11-06",
       "hash": "006389455d4cce465774dd03d1a4b08d002a92d2",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-01",
       "price_eur": 209990,
       "url": "https://www.reality.sk/byty/byvajte-na-skvelej-adrese-v-ruzinove-2-izbovy-byt-dolezalova-ulica/JunQN4YwYzx/"
     },
@@ -55907,7 +56222,7 @@
     "reality:sha1:01d35d522f2df7960882aa724bf48bd70af0f128": {
       "first_seen": "2026-10-08",
       "hash": "01d35d522f2df7960882aa724bf48bd70af0f128",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-01",
       "price_eur": 789000,
       "url": "https://www.reality.sk/byty/papcun-reality-velky-4izbovy-dizajnovy-byt-v-starom-meste/JuvZPmhekdT/"
     },
@@ -56156,6 +56471,13 @@
       "price_eur": null,
       "url": "https://www.reality.sk/byty/rivers-inteligentny-dom-v-centre-mesta-villa-b/Ju71kOhVcNK/"
     },
+    "reality:sha1:083857a03bd038499d99a45cfcc0f03010bcda01": {
+      "first_seen": "2026-12-01",
+      "hash": "083857a03bd038499d99a45cfcc0f03010bcda01",
+      "last_seen": "2026-12-01",
+      "price_eur": 289000,
+      "url": "https://www.reality.sk/byty/utulny-zariadeny-2-izbovy-apartman-s-balkonom-v-novostavbe-pri-kuchajde-olivia-residence/Jujh5Ha3xJR/"
+    },
     "reality:sha1:08427afb2443efee66a45ec7067fddd42b51507d": {
       "first_seen": "2026-10-15",
       "hash": "08427afb2443efee66a45ec7067fddd42b51507d",
@@ -56271,8 +56593,8 @@
     "reality:sha1:0be08c7dab1d28781f4814c46b6313e0d7820fb4": {
       "first_seen": "2026-08-17",
       "hash": "0be08c7dab1d28781f4814c46b6313e0d7820fb4",
-      "last_seen": "2026-11-04",
-      "price_eur": 236944,
+      "last_seen": "2026-12-01",
+      "price_eur": 229746,
       "url": "https://www.reality.sk/byty/ceresne-residence-velky-1-5-izbovy-apartman-s-predzahradkou-spolu-85-m2-skolaudovany/Ju1rdWbNoFW/"
     },
     "reality:sha1:0be7204a539d3ae5d1ad731716ae42e6ac44f73a": {
@@ -56474,7 +56796,7 @@
     "reality:sha1:120f341eb90e9ee668ed634ec07dfca87205562d": {
       "first_seen": "2026-07-09",
       "hash": "120f341eb90e9ee668ed634ec07dfca87205562d",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-12-01",
       "price_eur": 254800,
       "url": "https://www.reality.sk/byty/black-friday-3-izbovy-byt-so-zlavou-5000-eur-kompletna-rekonstrukcia-parkovanie-vyhlad/JuPdBgQNtmZ/"
     },
@@ -56887,8 +57209,8 @@
     "reality:sha1:1a2a3f3c1664af5b0b66710cc6ab44eedc03f4d4": {
       "first_seen": "2026-07-20",
       "hash": "1a2a3f3c1664af5b0b66710cc6ab44eedc03f4d4",
-      "last_seen": "2026-11-04",
-      "price_eur": 107000,
+      "last_seen": "2026-12-01",
+      "price_eur": 100500,
       "url": "https://www.reality.sk/byty/na-predaj-2-izbovy-byt-v-bratislave-vrakuna/JujU-r7mWTk/"
     },
     "reality:sha1:1a362b821d26f48395754eab77f87085c7e9854e": {
@@ -57395,6 +57717,20 @@
       "price_eur": 429000,
       "url": "https://www.reality.sk/byty/frank-zicher-predavame-2i-byt-s-podkrovim-for-sale-2-room-apartment-with-an-attic-and-a-valid-permit/Ju7-tEiriKy/"
     },
+    "reality:sha1:2302025ed0ab752d8cb93a02d4ab539f7b468b80": {
+      "first_seen": "2026-07-14",
+      "hash": "2302025ed0ab752d8cb93a02d4ab539f7b468b80",
+      "last_seen": "2026-12-01",
+      "price_eur": 169859,
+      "url": "https://www.reality.sk/byty/slnecny-1-izbovy-apartman-s610-s-vyhladom-na-lesopark-sitina/JupetH3uSJj/"
+    },
+    "reality:sha1:23130e7cf333380fd1e7d5e49714e420698717be": {
+      "first_seen": "2026-11-19",
+      "hash": "23130e7cf333380fd1e7d5e49714e420698717be",
+      "last_seen": "2026-12-01",
+      "price_eur": 244000,
+      "url": "https://www.reality.sk/byty/matadorka-nie-slnecnice-nic-blizsie-k-centru-uz-nebude-2-izbovy-byt-s-garazou-petrzalka/JuCyiYMH1gE/"
+    },
     "reality:sha1:231c4294f12555639bc5578794630329a7681266": {
       "first_seen": "2026-11-25",
       "hash": "231c4294f12555639bc5578794630329a7681266",
@@ -57832,7 +58168,7 @@
     "reality:sha1:2e0adaa4a8a88be8b98c9e9ec9cd4c4f9d5b61e2": {
       "first_seen": "2026-07-05",
       "hash": "2e0adaa4a8a88be8b98c9e9ec9cd4c4f9d5b61e2",
-      "last_seen": "2026-11-25",
+      "last_seen": "2026-12-01",
       "price_eur": 253000,
       "url": "https://www.reality.sk/byty/slnecny-2i-3-byt-pri-drazdiaku-70-m2-lodzia-pivnica-klimatizacia/Ju0RuOsqtVO/"
     },
@@ -57965,7 +58301,7 @@
     "reality:sha1:30e88a1be2ce09971acf1c4535db4560bdee5a24": {
       "first_seen": "2026-07-10",
       "hash": "30e88a1be2ce09971acf1c4535db4560bdee5a24",
-      "last_seen": "2026-11-19",
+      "last_seen": "2026-12-01",
       "price_eur": 245000,
       "url": "https://www.reality.sk/byty/byt-ktory-moze-zarabat-najmae-na-svojej-polohe-stare-mesto-hlavna-stanica-na-skok-a-samostatny-vstup-z-vnutrobloku/Ju50u_edhVQ/"
     },
@@ -58140,7 +58476,7 @@
     "reality:sha1:35034c47a2d3eafb958741db08855943410d81df": {
       "first_seen": "2026-07-24",
       "hash": "35034c47a2d3eafb958741db08855943410d81df",
-      "last_seen": "2026-11-25",
+      "last_seen": "2026-12-01",
       "price_eur": 1410000,
       "url": "https://www.reality.sk/byty/5i-byt-174-m2-loggia-2-x-parking-a-c-vyhlad-na-dunaj-river-park/JuwTv4G6jqZ/"
     },
@@ -58392,7 +58728,7 @@
     "reality:sha1:3903bb23db705f108fc74f0d3a01466318eae254": {
       "first_seen": "2026-09-11",
       "hash": "3903bb23db705f108fc74f0d3a01466318eae254",
-      "last_seen": "2026-11-25",
+      "last_seen": "2026-12-01",
       "price_eur": 258000,
       "url": "https://www.reality.sk/byty/novostavba-klimatizovany-2-izb-byt-s-dvomi-bakonmi-a-garazovym-statim-v-novostavbe/Jum0iXwN2mI/"
     },
@@ -58525,7 +58861,7 @@
     "reality:sha1:3b8d7d23aad03f02913453033f07014b7b1fa5db": {
       "first_seen": "2026-11-29",
       "hash": "3b8d7d23aad03f02913453033f07014b7b1fa5db",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "price_eur": null,
       "url": "https://www.reality.sk/byty/5-7-i-byt-pri-trhu-vo-velkosti-rd-297m2-terasa-balkony-4x-garaz-sklad/JuIw4P8AyPY/"
     },
@@ -58812,7 +59148,7 @@
     "reality:sha1:4123133c6985ea1eace5e08e63e122f1de333294": {
       "first_seen": "2026-07-09",
       "hash": "4123133c6985ea1eace5e08e63e122f1de333294",
-      "last_seen": "2026-11-03",
+      "last_seen": "2026-12-01",
       "price_eur": 135000,
       "url": "https://www.reality.sk/byty/zariadena-garzonka-v-karlovej-vsi-idealna-investicia-36-m2/JuBGBC7mQe8/"
     },
@@ -58826,7 +59162,7 @@
     "reality:sha1:414360a83846a02724113baa7ad22a8e83ec9cf1": {
       "first_seen": "2026-07-09",
       "hash": "414360a83846a02724113baa7ad22a8e83ec9cf1",
-      "last_seen": "2026-11-25",
+      "last_seen": "2026-12-01",
       "price_eur": 299000,
       "url": "https://www.reality.sk/byty/nadherny-priestranny-2i-byt-57m2-tichy-dvor-top-lokalita-medena-ul/JuOI-EphCxD/"
     },
@@ -58987,7 +59323,7 @@
     "reality:sha1:44f6402fa90194e58701c54faa3d9d4cb3bd13cf": {
       "first_seen": "2026-07-10",
       "hash": "44f6402fa90194e58701c54faa3d9d4cb3bd13cf",
-      "last_seen": "2026-11-25",
+      "last_seen": "2026-12-01",
       "price_eur": 240000,
       "url": "https://www.reality.sk/byty/predaj-4-izbovy-byt-bratislava-dubravka-cabanova-ul/JudtuBYkBEB/"
     },
@@ -59050,7 +59386,7 @@
     "reality:sha1:4619b28faef4df64a181c6ab5a08ee399cf5c452": {
       "first_seen": "2026-11-19",
       "hash": "4619b28faef4df64a181c6ab5a08ee399cf5c452",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "price_eur": 238900,
       "url": "https://www.reality.sk/byty/byvanie-ktore-ma-atmosferu-kompletne-zrekonstruovany-1-5-izbovy-byt-s-vyhladom-do-parku-a-hlinku-ruzinov-astrova-ulica/JubbnwUPovb/"
     },
@@ -59078,7 +59414,7 @@
     "reality:sha1:46a002a151a90bc653bf110628d0963d31507a32": {
       "first_seen": "2026-11-03",
       "hash": "46a002a151a90bc653bf110628d0963d31507a32",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "price_eur": 215000,
       "url": "https://www.reality.sk/byty/tehlovy-byt-priamo-pri-oc-central-moznost-2-izieb-velka-kuchyna/JuwbCcfzrmK/"
     },
@@ -59523,6 +59859,13 @@
       "price_eur": 5373,
       "url": "https://www.reality.sk/byty/zrekonstruovany-3-izb-byt-medena-ul/JuM8TdHo1wV/"
     },
+    "reality:sha1:4e89af4481edf28c76c1273e8834f0a84c0e2fb8": {
+      "first_seen": "2026-07-17",
+      "hash": "4e89af4481edf28c76c1273e8834f0a84c0e2fb8",
+      "last_seen": "2026-12-01",
+      "price_eur": 388000,
+      "url": "https://www.reality.sk/byty/priestranny-3-izbovy-byt-v-centre-mesta-medena/Ju9RjN22Qfj/"
+    },
     "reality:sha1:4eef85d791881aacd3625f11446068ef38c5271a": {
       "first_seen": "2026-07-06",
       "hash": "4eef85d791881aacd3625f11446068ef38c5271a",
@@ -59543,6 +59886,13 @@
       "last_seen": "2026-10-05",
       "price_eur": null,
       "url": "https://www.reality.sk/byty/predaj-svetly-nadstandardne-rieseny-3-izbovy-mezonetovy-byt-v-mimoriadne-oblubenej-novostavbe-koloseo-na-tomasikovej-ulici-v-bratislave-novom-meste/Ju2Tz9A5pkv/"
+    },
+    "reality:sha1:4fd67cbff9d157dfe6b176ccaadaddc71dd43288": {
+      "first_seen": "2026-07-05",
+      "hash": "4fd67cbff9d157dfe6b176ccaadaddc71dd43288",
+      "last_seen": "2026-12-01",
+      "price_eur": 197000,
+      "url": "https://www.reality.sk/byty/na-predaj-3-izbovy-byt-68-m2-s-potencialom-ul-j-jonasa-bratislava-devinska-nova-ves/JunlgavWPGm/"
     },
     "reality:sha1:4ff62d97def917414dcbf10fc058bf9b49f343f7": {
       "first_seen": "2026-09-28",
@@ -59613,6 +59963,13 @@
       "last_seen": "2026-11-23",
       "price_eur": 297000,
       "url": "https://www.reality.sk/byty/nestandardny-atraktivny-byt-v-octopuse-70m2-na-skvelej-adrese/Ju8kK19wqUt/"
+    },
+    "reality:sha1:51c638d16e312b862b648242b600cd7da2ff5f20": {
+      "first_seen": "2026-09-11",
+      "hash": "51c638d16e312b862b648242b600cd7da2ff5f20",
+      "last_seen": "2026-12-01",
+      "price_eur": 229000,
+      "url": "https://www.reality.sk/byty/herrys-na-predaj-velky-2-izbovy-byt-v-bytovom-dome-s-nizkymi-nakladmi-na-agatovej-ulici/JusnjuTTi-5/"
     },
     "reality:sha1:520c77e246646779d160c89a37e9bfad24a39cbb": {
       "first_seen": "2026-08-05",
@@ -59894,6 +60251,13 @@
       "price_eur": 4055,
       "url": "https://www.reality.sk/byty/len-u-nas-v-ponuke-predaj-5-izboveho-bytu-na-jakubovom-namesti-priamo-v-centre/JuN12P3Ymlo/"
     },
+    "reality:sha1:57f26d05707e69ee2c5a981a6bb8c2ac67d5ead6": {
+      "first_seen": "2026-12-01",
+      "hash": "57f26d05707e69ee2c5a981a6bb8c2ac67d5ead6",
+      "last_seen": "2026-12-01",
+      "price_eur": 284900,
+      "url": "https://www.reality.sk/byty/svetly-3-izbovy-byt-s-rohovou-lodziou-v-novom-ruzinove-vila-elisabeth/JuXFXgOZ3DV/"
+    },
     "reality:sha1:580ee07839a1436a23c638fa02cfbf541e9300e7": {
       "first_seen": "2026-09-12",
       "hash": "580ee07839a1436a23c638fa02cfbf541e9300e7",
@@ -60072,7 +60436,7 @@
     "reality:sha1:5b13c285abea8b568da209c7dffd8e443ede71f7": {
       "first_seen": "2026-11-19",
       "hash": "5b13c285abea8b568da209c7dffd8e443ede71f7",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-12-01",
       "price_eur": 217000,
       "url": "https://www.reality.sk/byty/3-izbovy-byt-s-praktickou-dispoziciou-na-karloveskej-ulici/JuhFtGcWGPq/"
     },
@@ -60916,6 +61280,13 @@
       "price_eur": 3890,
       "url": "https://www.reality.sk/byty/priestranny-rodinny-5-izbovy-byt-s-velkou-loggiou-satnikom-a-2x-toaleta-ul-novackeho/Ju5ZyreOGfO/"
     },
+    "reality:sha1:6c5524946d89e8caced33aec9df50900c0ea4bd7": {
+      "first_seen": "2026-12-01",
+      "hash": "6c5524946d89e8caced33aec9df50900c0ea4bd7",
+      "last_seen": "2026-12-01",
+      "price_eur": 259000,
+      "url": "https://www.reality.sk/byty/na-predaj-zrekonstruovany-2-izbovy-byt-so-satnikom-56-6-m2-zelezniciarska-bratislava-stare-mesto/JuUtuuKz6FQ/"
+    },
     "reality:sha1:6c8f714c8bb2984ff158da4dac08861753e722d9": {
       "first_seen": "2026-07-06",
       "hash": "6c8f714c8bb2984ff158da4dac08861753e722d9",
@@ -61192,7 +61563,7 @@
     "reality:sha1:723c0087a3c5f2a09ccc82d10f994f36c5d669cf": {
       "first_seen": "2026-07-06",
       "hash": "723c0087a3c5f2a09ccc82d10f994f36c5d669cf",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-01",
       "price_eur": 319000,
       "url": "https://www.reality.sk/byty/3i-byt-vhodny-na-rekonstrukciu-76-m2-vysoke-stropy-parkety-1-6posch/JumRqlP4mNt/"
     },
@@ -61458,7 +61829,7 @@
     "reality:sha1:7869f70448c9ffb73a7bd263374414f97adbe658": {
       "first_seen": "2026-11-19",
       "hash": "7869f70448c9ffb73a7bd263374414f97adbe658",
-      "last_seen": "2026-11-19",
+      "last_seen": "2026-12-01",
       "price_eur": 169859,
       "url": "https://www.reality.sk/byty/ceresne-etapa-up-predaj-1i-apartmanu-dokoncenie-2027/JuO4OkWO66G/"
     },
@@ -61741,6 +62112,13 @@
       "last_seen": "2026-10-12",
       "price_eur": 3902,
       "url": "https://www.reality.sk/byty/ihned-volny-2izb-byt-v-novostavbe/JuRuhG9lJq8/"
+    },
+    "reality:sha1:7cbe3bcdc20f4fab0785f51cfb1505c0f56d1d8a": {
+      "first_seen": "2026-12-01",
+      "hash": "7cbe3bcdc20f4fab0785f51cfb1505c0f56d1d8a",
+      "last_seen": "2026-12-01",
+      "price_eur": 347200,
+      "url": "https://www.reality.sk/byty/top-lokalita-2-izbovy-byt-klincova-ulica-ruzinov/Ju3D9ihhN0b/"
     },
     "reality:sha1:7d0296563ba587483a90cfea59b626f8f018d663": {
       "first_seen": "2026-11-28",
@@ -62067,7 +62445,7 @@
     "reality:sha1:82ce40d30d935fff56d53c649b77aa3e50d8df70": {
       "first_seen": "2026-09-21",
       "hash": "82ce40d30d935fff56d53c649b77aa3e50d8df70",
-      "last_seen": "2026-11-25",
+      "last_seen": "2026-12-01",
       "price_eur": 229000,
       "url": "https://www.reality.sk/byty/slavin-skvely-2i-byt-43m2-krasny-vyhlad-pivnica-3m2-komorne-byvanie/JuvJJP8R-ub/"
     },
@@ -62389,7 +62767,7 @@
     "reality:sha1:89cba5ef5507c39957711ed843ce457a59c45721": {
       "first_seen": "2026-07-09",
       "hash": "89cba5ef5507c39957711ed843ce457a59c45721",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-12-01",
       "price_eur": 254800,
       "url": "https://www.reality.sk/byty/black-friday-v-raci-usetrite-5-000-pri-kupe-3-izboveho-bytu/JuwnZcqHBdG/"
     },
@@ -62690,7 +63068,7 @@
     "reality:sha1:8f76006c4411a3f45ad7bf1470dd3d3608d92b2e": {
       "first_seen": "2026-07-05",
       "hash": "8f76006c4411a3f45ad7bf1470dd3d3608d92b2e",
-      "last_seen": "2026-11-29",
+      "last_seen": "2026-12-01",
       "price_eur": 269990,
       "url": "https://www.reality.sk/byty/slnecny-3-izbovy-byt-s-lodziou-a-peknym-vyhladom-viglasska/JuquvH65Ai0/"
     },
@@ -62809,7 +63187,7 @@
     "reality:sha1:924be0b37f38b622a598fd4243b90d0ef8b44d01": {
       "first_seen": "2026-07-05",
       "hash": "924be0b37f38b622a598fd4243b90d0ef8b44d01",
-      "last_seen": "2026-11-25",
+      "last_seen": "2026-12-01",
       "price_eur": 95000,
       "url": "https://www.reality.sk/byty/na-predaj-byt-2-garsonka-investicna-prilezitost/JupQ_Gb55nI/"
     },
@@ -63201,7 +63579,7 @@
     "reality:sha1:9cfb50fdb82f34e7ceb1e9b9326d249bf5761cb3": {
       "first_seen": "2026-08-24",
       "hash": "9cfb50fdb82f34e7ceb1e9b9326d249bf5761cb3",
-      "last_seen": "2026-11-25",
+      "last_seen": "2026-12-01",
       "price_eur": null,
       "url": "https://www.reality.sk/byty/prijemny-svetly-3izb-byt-81m2-s-dvomi-balkonmi-pivnica-velka-garaz/JuQYrsPggnh/"
     },
@@ -63635,8 +64013,8 @@
     "reality:sha1:a842e88e7fdec53977dc2f348587da34ded621ec": {
       "first_seen": "2026-11-03",
       "hash": "a842e88e7fdec53977dc2f348587da34ded621ec",
-      "last_seen": "2026-11-04",
-      "price_eur": 224427,
+      "last_seen": "2026-12-01",
+      "price_eur": 219458,
       "url": "https://www.reality.sk/byty/ceresne-etapa-residence-predaj-1-5i-apartmanu-s-predzahradkou-skolaudovane/JuFoSpC2BsW/"
     },
     "reality:sha1:a85a75f3720832b10aaf2120ab023203e4bb1179": {
@@ -64076,7 +64454,7 @@
     "reality:sha1:b0fb76f11822742c9bb231b91e1e4ca6cce0d96c": {
       "first_seen": "2026-07-11",
       "hash": "b0fb76f11822742c9bb231b91e1e4ca6cce0d96c",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-12-01",
       "price_eur": 240000,
       "url": "https://www.reality.sk/byty/kompletne-zrekonstruovany-3-izbovy-byt-s-loggiou-a-klimatizaciou-sevcenkova-5-bratislava/JuFEEz1yrGw/"
     },
@@ -64913,6 +65291,13 @@
       "price_eur": 279990,
       "url": "https://www.reality.sk/byty/2-izbovy-byt-zlta-slnecnice/JuqcVnIERcZ/"
     },
+    "reality:sha1:c28e74ea1dbdd887aec3845ae5fabac30ebb0f96": {
+      "first_seen": "2026-12-01",
+      "hash": "c28e74ea1dbdd887aec3845ae5fabac30ebb0f96",
+      "last_seen": "2026-12-01",
+      "price_eur": 260000,
+      "url": "https://www.reality.sk/byty/na-predaj-kompletne-zrekonstruovany-3-5-izbovy-byt-s-loggiou-gabcikova-karlova-ves-bratislava/JuV63PNnG3z/"
+    },
     "reality:sha1:c36aef402c3ef1ff5de8cc4d6e9babd56a166d8c": {
       "first_seen": "2026-09-21",
       "hash": "c36aef402c3ef1ff5de8cc4d6e9babd56a166d8c",
@@ -64993,7 +65378,7 @@
     "reality:sha1:c4a166af8840a7760e6a96acd95f60a6432ac93e": {
       "first_seen": "2026-07-06",
       "hash": "c4a166af8840a7760e6a96acd95f60a6432ac93e",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-01",
       "price_eur": 380000,
       "url": "https://www.reality.sk/byty/novo-zrekonstruovany-4-izbovy-byt-s-krasnym-vyhladom-svetla-92-m2-garaz/JuDDc4GtdxS/"
     },
@@ -65028,7 +65413,7 @@
     "reality:sha1:c5a9dc8e3f80c96becd888c226dc898b3bb5b302": {
       "first_seen": "2026-07-06",
       "hash": "c5a9dc8e3f80c96becd888c226dc898b3bb5b302",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-12-01",
       "price_eur": 238700,
       "url": "https://www.reality.sk/byty/atraktivny-2-izb-byt-po-kompletnej-rekonstrukcii-kramare-bratislava-iii/JuVFhD--_Ja/"
     },
@@ -65448,7 +65833,7 @@
     "reality:sha1:ce8fc0ef7700880245cbe702ef458f41746af76a": {
       "first_seen": "2026-08-17",
       "hash": "ce8fc0ef7700880245cbe702ef458f41746af76a",
-      "last_seen": "2026-11-04",
+      "last_seen": "2026-12-01",
       "price_eur": 187449,
       "url": "https://www.reality.sk/byty/ceresne-nova-etapa-plaza-predaj-1i-bytu-dokoncenie-2029/Ju1vQi-EMCT/"
     },
@@ -65620,6 +66005,13 @@
       "price_eur": 6364,
       "url": "https://www.reality.sk/byty/6-izb-byt-v-mestskej-vile-vlastna-zahrada-a-parkovanie-moyzesova-ul/Ju9DYPXF74c/"
     },
+    "reality:sha1:d317dc92e2e33036b0811a8695d65d82b815ca8a": {
+      "first_seen": "2026-12-01",
+      "hash": "d317dc92e2e33036b0811a8695d65d82b815ca8a",
+      "last_seen": "2026-12-01",
+      "price_eur": 329000,
+      "url": "https://www.reality.sk/byty/priestranny-zrekonstruovany-4-izbovy-byt-90-5-m2-loggia-sevcenkova-ul-bratislava-petrzalka/JuxO8xEdjXD/"
+    },
     "reality:sha1:d39921d45760ed247b1f82749a2fd178f1987a13": {
       "first_seen": "2026-07-09",
       "hash": "d39921d45760ed247b1f82749a2fd178f1987a13",
@@ -65644,7 +66036,7 @@
     "reality:sha1:d407f97c5f329de229a41a4c343fd185f52ddce2": {
       "first_seen": "2026-07-09",
       "hash": "d407f97c5f329de229a41a4c343fd185f52ddce2",
-      "last_seen": "2026-11-26",
+      "last_seen": "2026-12-01",
       "price_eur": 249900,
       "url": "https://www.reality.sk/byty/2-izbovy-byt-s-balkonom-ba-ruzinov-astrova-ulica-1-7-posch-57m2-vynikajuca-poloha-ciastocna-rekonstrukcia-zariadeny/JuRKG6ahD8n/"
     },
@@ -65696,6 +66088,13 @@
       "last_seen": "2026-09-08",
       "price_eur": 4781,
       "url": "https://www.reality.sk/byty/priestranny-3izbovy-byt-v-uzavretom-komplexe-dubravy/JuWoF1x9Lez/"
+    },
+    "reality:sha1:d58e74afab38d8724ab241b6c16b68da8694093d": {
+      "first_seen": "2026-12-01",
+      "hash": "d58e74afab38d8724ab241b6c16b68da8694093d",
+      "last_seen": "2026-12-01",
+      "price_eur": 369000,
+      "url": "https://www.reality.sk/byty/zrekonstruovany-3-izbovy-byt-so-vstupom-do-zahradky-groesslingova-ul-stare-mesto/JuV7kcw0MAL/"
     },
     "reality:sha1:d590b0aa0f4624bf706842f2ca3c86d25f5e6775": {
       "first_seen": "2026-10-11",
@@ -65924,7 +66323,7 @@
     "reality:sha1:d9c865825ba2ff98b9d85cb25afe22fe77ad61d9": {
       "first_seen": "2026-07-09",
       "hash": "d9c865825ba2ff98b9d85cb25afe22fe77ad61d9",
-      "last_seen": "2026-11-24",
+      "last_seen": "2026-12-01",
       "price_eur": 190000,
       "url": "https://www.reality.sk/byty/slnecny-3-izbak-za-bomba-cenu/JuwvO4aa0QY/"
     },
@@ -66201,6 +66600,13 @@
       "price_eur": 256990,
       "url": "https://www.reality.sk/byty/ruzinov-travniky-priestranny-2-izbovy-byt-s-balkonom-na-nezabudkovej-ulici/JuaKr8et8sO/"
     },
+    "reality:sha1:df07032092ff08059c7b13de694c97bf5119d63b": {
+      "first_seen": "2026-07-05",
+      "hash": "df07032092ff08059c7b13de694c97bf5119d63b",
+      "last_seen": "2026-12-01",
+      "price_eur": 228000,
+      "url": "https://www.reality.sk/byty/znizena-cena-zrekonstruovany-a-zariadeny-2-izbovy-byt-s-moznostou-2-samostatnych-izieb-krasnany-raca/JufyuEjPTHt/"
+    },
     "reality:sha1:df19f70860a86b499207c8571c894205119b98dd": {
       "first_seen": "2026-07-05",
       "hash": "df19f70860a86b499207c8571c894205119b98dd",
@@ -66428,7 +66834,7 @@
     "reality:sha1:e3c60ea1dbe636ac125bdaafdeb9efe433cd8358": {
       "first_seen": "2026-07-06",
       "hash": "e3c60ea1dbe636ac125bdaafdeb9efe433cd8358",
-      "last_seen": "2026-11-27",
+      "last_seen": "2026-12-01",
       "price_eur": 280000,
       "url": "https://www.reality.sk/byty/atraktivny-velky-3-izbovy-byt-na-prestiznej-adrese-kosicka-76-m2/JuHfHC_90bH/"
     },
@@ -67320,6 +67726,13 @@
       "last_seen": "2026-09-18",
       "price_eur": 3754,
       "url": "https://www.reality.sk/byty/top-makler-ponuka-3-izbovy-byt-po-kompletnej-rekonstrukcii-na-lietavskej-10-v-petrzalke/Ju0dNOt5opXF/"
+    },
+    "reality:sha1:f4140827e0a40821c9f0da83ccdfc2af82485052": {
+      "first_seen": "2026-07-21",
+      "hash": "f4140827e0a40821c9f0da83ccdfc2af82485052",
+      "last_seen": "2026-12-01",
+      "price_eur": 398000,
+      "url": "https://www.reality.sk/byty/atraktivny-3-izbovy-byt-v-novostavbe-v-blizkosti-centra-mesta-bratislava/JuAtx0qsLst/"
     },
     "reality:sha1:f4170212ec0d854f96c8f6ac4c880358d7ff70a8": {
       "first_seen": "2026-07-08",
@@ -68227,7 +68640,7 @@
     "topreality:sha1:0daf1ea910e3444437f4df6e1e6c722604e4720a": {
       "first_seen": "2026-11-19",
       "hash": "0daf1ea910e3444437f4df6e1e6c722604e4720a",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "price_eur": 433000,
       "url": "https://www.topreality.sk/krasny-4izb-byt-s-balkonom-a-priamym-pristupom-k-jazeru-94m2-parking-r9203120.html"
     },
@@ -68251,6 +68664,13 @@
       "last_seen": "2026-10-13",
       "price_eur": 270,
       "url": "https://www.topreality.sk/predaj-3-5-izbovy-mezonetovy-byt-s-3-loggiami-a-2-garazovymi-statiami-v-koloseu-bratislava-nove-mesto-r9384797.html"
+    },
+    "topreality:sha1:0e5bf71697bb4ea1f074a8f60f033902a942fc06": {
+      "first_seen": "2026-12-01",
+      "hash": "0e5bf71697bb4ea1f074a8f60f033902a942fc06",
+      "last_seen": "2026-12-01",
+      "price_eur": 239990,
+      "url": "https://www.topreality.sk/priestranny-4-izbovy-rodinny-dom-s-garazou-dielnou-na-800-m2-pozemku-centrum-jelky-r9479750.html"
     },
     "topreality:sha1:0e78df81ae93f92e801ba35cc6f9999bdb5926a2": {
       "first_seen": "2026-09-18",
@@ -68339,7 +68759,7 @@
     "topreality:sha1:0ff5c9f0a7dd8ca7b489a416547ee9b7bf7ec097": {
       "first_seen": "2026-11-19",
       "hash": "0ff5c9f0a7dd8ca7b489a416547ee9b7bf7ec097",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "price_eur": 145000,
       "url": "https://www.topreality.sk/vyhodna-cena-priamo-od-developera-najdite-svoj-novy-domov-v-tomasikove-r9200928.html"
     },
@@ -69424,7 +69844,7 @@
     "topreality:sha1:2fccee015b27dd0a409932bd23644c7b38b642a5": {
       "first_seen": "2026-11-27",
       "hash": "2fccee015b27dd0a409932bd23644c7b38b642a5",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "price_eur": null,
       "url": "https://www.topreality.sk/na-predaj-3-izbovy-byt-v-malackach-r9465043.html"
     },
@@ -69599,7 +70019,7 @@
     "topreality:sha1:359d19b191505ab8403bd15386465c770168b82f": {
       "first_seen": "2026-11-30",
       "hash": "359d19b191505ab8403bd15386465c770168b82f",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "price_eur": 390080,
       "url": "https://www.topreality.sk/gravitas-4-izbovy-byt-apartman-v-starom-meste-na-cajakovej-ul-r9479536.html"
     },
@@ -69697,7 +70117,7 @@
     "topreality:sha1:392c0b38e7f5e62ba85f587d6ddff0d56a6980ad": {
       "first_seen": "2026-11-20",
       "hash": "392c0b38e7f5e62ba85f587d6ddff0d56a6980ad",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "price_eur": 163,
       "url": "https://www.topreality.sk/black-friday-v-raci-usetrite-5-000-pri-kupe-3-izboveho-bytu-r9456472.html"
     },
@@ -70022,6 +70442,13 @@
       "last_seen": "2026-11-04",
       "price_eur": 276000,
       "url": "https://www.topreality.sk/3-izbovy-byt-mamapapa-bratislava-dubravka-r9426573.html"
+    },
+    "topreality:sha1:44411d10d48ac9ee12e67823715428e689a85c77": {
+      "first_seen": "2026-12-01",
+      "hash": "44411d10d48ac9ee12e67823715428e689a85c77",
+      "last_seen": "2026-12-01",
+      "price_eur": 480000,
+      "url": "https://www.topreality.sk/jarovce-mestske-byvanie-s-atmosferou-pokojneho-vidieka-919m2-pozemok-r9465811.html"
     },
     "topreality:sha1:44a94caf6ba53c416f66f87c3b73cfad7f1ca82a": {
       "first_seen": "2026-08-04",
@@ -70481,7 +70908,7 @@
     "topreality:sha1:4f6becaf1f87ec854cc051e9d3d7438cae7b4a17": {
       "first_seen": "2026-10-24",
       "hash": "4f6becaf1f87ec854cc051e9d3d7438cae7b4a17",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "price_eur": 190,
       "url": "https://www.topreality.sk/occam-viac-priestoru-pre-rodinny-zivot-5i-dom-so-zahradou-v-miloslavove-r9443051.html"
     },
@@ -70933,6 +71360,13 @@
       "price_eur": 260,
       "url": "https://www.topreality.sk/na-prenajom-zrekonstruovany-a-zariadeny-1-izbovy-byt-bratislava-hnilecka-r9445602.html"
     },
+    "topreality:sha1:5c4de429ff8754cf8ccfabc0a25b30e3bcfff213": {
+      "first_seen": "2026-12-01",
+      "hash": "5c4de429ff8754cf8ccfabc0a25b30e3bcfff213",
+      "last_seen": "2026-12-01",
+      "price_eur": 197000,
+      "url": "https://www.topreality.sk/na-predaj-3-izbovy-byt-68-m2-s-potencialom-ul-j-jonasa-bratislava-devinska-nova-ves-r9452926.html"
+    },
     "topreality:sha1:5c647612efa704b213ca12d4b2f6ee61c7ea4162": {
       "first_seen": "2026-09-13",
       "hash": "5c647612efa704b213ca12d4b2f6ee61c7ea4162",
@@ -71209,7 +71643,7 @@
     "topreality:sha1:63892c3c5f11500e627ce0f39b1775c40920d98f": {
       "first_seen": "2026-11-26",
       "hash": "63892c3c5f11500e627ce0f39b1775c40920d98f",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-12-01",
       "price_eur": 209990,
       "url": "https://www.topreality.sk/byvajte-na-skvelej-adrese-v-ruzinove-2-izbovy-byt-dolezalova-ulica-r9462196.html"
     },
@@ -71391,7 +71825,7 @@
     "topreality:sha1:692578c2759cc13cecb73d9d2c68676e3ba52793": {
       "first_seen": "2026-11-30",
       "hash": "692578c2759cc13cecb73d9d2c68676e3ba52793",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "price_eur": 238900,
       "url": "https://www.topreality.sk/byvanie-ktore-ma-atmosferu-kompletne-zrekonstruovany-1-5-izbovy-byt-s-vyhladom-do-parku-a-hlinku-ruzinov-astrova-ulica-r9469180.html"
     },
@@ -71468,7 +71902,7 @@
     "topreality:sha1:6b04110c3643f8ba8194e3e8e8165fdd1f6aecb8": {
       "first_seen": "2026-10-25",
       "hash": "6b04110c3643f8ba8194e3e8e8165fdd1f6aecb8",
-      "last_seen": "2026-11-23",
+      "last_seen": "2026-12-01",
       "price_eur": 220,
       "url": "https://www.topreality.sk/bosen-nezariadeny-2i-byt-florian-residence-stare-mesto-bratislava-r9464814.html"
     },
@@ -71545,7 +71979,7 @@
     "topreality:sha1:6ec2c5b74d07c847ea268a125f3dc8ca153c6eee": {
       "first_seen": "2026-11-30",
       "hash": "6ec2c5b74d07c847ea268a125f3dc8ca153c6eee",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "price_eur": 319990,
       "url": "https://www.topreality.sk/ba-petrzalka-sustekova-krasny-zrekonstruovany-a-zariadeny-3i-byt-s-klimatizaciami-75-m2-loggia-r9477204.html"
     },
@@ -72137,6 +72571,13 @@
       "price_eur": 9,
       "url": "https://www.topreality.sk/prenajom-kancelarsky-priestor-pripadne-zubna-ambulancia-na-stromovej-ul-kramare-bratislava-nove-mesto-r9303108.html"
     },
+    "topreality:sha1:82482102468dedac33be11750486c4b9106d85a4": {
+      "first_seen": "2026-12-01",
+      "hash": "82482102468dedac33be11750486c4b9106d85a4",
+      "last_seen": "2026-12-01",
+      "price_eur": 199990,
+      "url": "https://www.topreality.sk/predaj-slnecneho-pozemku-s-rodinnym-domom-povodny-stav-1200m2-vinicne-okres-pezinok-r9438820.html"
+    },
     "topreality:sha1:8252fd38668fdb6a9491e2c0c6b0bd5d39e71003": {
       "first_seen": "2026-08-10",
       "hash": "8252fd38668fdb6a9491e2c0c6b0bd5d39e71003",
@@ -72669,6 +73110,13 @@
       "price_eur": 270,
       "url": "https://www.topreality.sk/zrekonstruovana-3-podlazna-mestska-vila-na-hradnom-kopci-r9117885.html"
     },
+    "topreality:sha1:912414344a18ec153cb179c0a7b55205888ca657": {
+      "first_seen": "2026-12-01",
+      "hash": "912414344a18ec153cb179c0a7b55205888ca657",
+      "last_seen": "2026-12-01",
+      "price_eur": 8,
+      "url": "https://www.topreality.sk/svoboda-williams-113864-moderne-kancelarie-v-westend-plazza-v-etablovanej-biznis-zone-r9363722.html"
+    },
     "topreality:sha1:912ec19951f6973fdfd0d8c18f0120ed8200480c": {
       "first_seen": "2026-09-29",
       "hash": "912ec19951f6973fdfd0d8c18f0120ed8200480c",
@@ -73040,6 +73488,13 @@
       "price_eur": 4,
       "url": "https://www.topreality.sk/prenajom-novozrekonstruovanej-haly-od-1200-do-3800-m2-pri-sajbach-1-r8193024.html"
     },
+    "topreality:sha1:a2730edfa8e4a02e3f00a41f4064cae63fe7b19e": {
+      "first_seen": "2026-12-01",
+      "hash": "a2730edfa8e4a02e3f00a41f4064cae63fe7b19e",
+      "last_seen": "2026-12-01",
+      "price_eur": 259000,
+      "url": "https://www.topreality.sk/na-predaj-zrekonstruovany-2-izbovy-byt-so-satnikom-56-6-m2-zelezniciarska-bratislava-stare-mesto-r9477982.html"
+    },
     "topreality:sha1:a275831c10ffdf1431b83ca3730c36ca1c736ddf": {
       "first_seen": "2026-10-01",
       "hash": "a275831c10ffdf1431b83ca3730c36ca1c736ddf",
@@ -73232,7 +73687,7 @@
     "topreality:sha1:a5921485945a2fcf7656d1a3ee775b9ab4ef9a16": {
       "first_seen": "2026-11-30",
       "hash": "a5921485945a2fcf7656d1a3ee775b9ab4ef9a16",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "price_eur": 210000,
       "url": "https://www.topreality.sk/3-izbovy-byt-s-loggiou-a-balkonom-bratislava-ruzinov-narcisova-ulica-r9479017.html"
     },
@@ -73323,7 +73778,7 @@
     "topreality:sha1:a915a18828f2418644a0d04f8cceade894f8a7a5": {
       "first_seen": "2026-10-24",
       "hash": "a915a18828f2418644a0d04f8cceade894f8a7a5",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "price_eur": 1,
       "url": "https://www.topreality.sk/prenajom-skladovych-a-vyrobnych-priestorov-s-rozlohou-od-565-m2-do-1-206-m2-r8871720.html"
     },
@@ -73488,10 +73943,17 @@
       "price_eur": 270000,
       "url": "https://www.topreality.sk/dahleh-vzacna-investicna-prilezitost-na-dunajskej-ulici-v-starom-meste-r9304843.html"
     },
+    "topreality:sha1:adf026e1da824b78209466921429ee86e990e99e": {
+      "first_seen": "2026-07-06",
+      "hash": "adf026e1da824b78209466921429ee86e990e99e",
+      "last_seen": "2026-12-01",
+      "price_eur": 277500,
+      "url": "https://www.topreality.sk/gravitas-na-predaj-4-izb-mezonet-cementarenska-ul-stupava-r9474089.html"
+    },
     "topreality:sha1:adf45f686ac7cda36a4c19617c687546a95f78a8": {
       "first_seen": "2026-11-19",
       "hash": "adf45f686ac7cda36a4c19617c687546a95f78a8",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "price_eur": 268000,
       "url": "https://www.topreality.sk/exkluzivne-na-predaj-2-izbovy-byt-s-loggiou-v-novostavbe-urban-residence-r9464662.html"
     },
@@ -74233,7 +74695,7 @@
     "topreality:sha1:c64d3477d214e373f0bec94f0d6a95a0ce975bdd": {
       "first_seen": "2026-07-09",
       "hash": "c64d3477d214e373f0bec94f0d6a95a0ce975bdd",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "price_eur": 250,
       "url": "https://www.topreality.sk/exkluzivne-na-predaj-moderna-vila-pri-vinohradoch-v-pezinku-r9356998.html"
     },
@@ -74331,8 +74793,8 @@
     "topreality:sha1:c973f8385001d6c282d70fbe434e5b4b4e353bd6": {
       "first_seen": "2026-09-07",
       "hash": "c973f8385001d6c282d70fbe434e5b4b4e353bd6",
-      "last_seen": "2026-11-03",
-      "price_eur": 107000,
+      "last_seen": "2026-12-01",
+      "price_eur": 100500,
       "url": "https://www.topreality.sk/na-predaj-2-izbovy-byt-v-bratislave-vrakuna-r9250077.html"
     },
     "topreality:sha1:c975bea8b462cbe51b11f5980721eb9b07bb17a0": {
@@ -74359,7 +74821,7 @@
     "topreality:sha1:c9cbac29c7e156a709cc07122d4eab9d6382d91f": {
       "first_seen": "2026-11-23",
       "hash": "c9cbac29c7e156a709cc07122d4eab9d6382d91f",
-      "last_seen": "2026-11-28",
+      "last_seen": "2026-12-01",
       "price_eur": 575000,
       "url": "https://www.topreality.sk/5-izbovy-rodinny-dom-v-bratislave-raci-s-garazou-a-zahradou-r9471145.html"
     },
@@ -74464,7 +74926,7 @@
     "topreality:sha1:cd9fc924d5375a15a25d81aa36a9fd2bb03f7681": {
       "first_seen": "2026-11-23",
       "hash": "cd9fc924d5375a15a25d81aa36a9fd2bb03f7681",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "price_eur": 770000,
       "url": "https://www.topreality.sk/investicny-5-izbovy-byt-146-m2-trencianska-ul-bratislava-nivy-r9370461.html"
     },
@@ -74681,7 +75143,7 @@
     "topreality:sha1:d339e5dd7f6d46c332329c45c0ec01563d0dd1db": {
       "first_seen": "2026-10-26",
       "hash": "d339e5dd7f6d46c332329c45c0ec01563d0dd1db",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "price_eur": 340,
       "url": "https://www.topreality.sk/prenajom-klimatizovanej-kancelarie-20-m2-bratislava-ruzinov-bez-provizie-r8982921.html"
     },
@@ -75220,7 +75682,7 @@
     "topreality:sha1:e3b19b53559cc5ae5930d51006859d2171609649": {
       "first_seen": "2026-07-06",
       "hash": "e3b19b53559cc5ae5930d51006859d2171609649",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "price_eur": 285000,
       "url": "https://www.topreality.sk/2-izbovy-byt-s-balkonom-pivnicou-a-parkovacim-miestom-na-hrebienku-stare-mesto-r9292096.html"
     },
@@ -75304,7 +75766,7 @@
     "topreality:sha1:e5115d8a15f381f1883c135d18c13887523d0e30": {
       "first_seen": "2026-10-03",
       "hash": "e5115d8a15f381f1883c135d18c13887523d0e30",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "price_eur": 270,
       "url": "https://www.topreality.sk/lemonpie-na-predaj-5i-rd-so-zahradou-pri-jazere-velky-biel-r9424215.html"
     },
@@ -75521,7 +75983,7 @@
     "topreality:sha1:eb467cda5f6a7051c1f7e961526a2a31ae8de52e": {
       "first_seen": "2026-11-19",
       "hash": "eb467cda5f6a7051c1f7e961526a2a31ae8de52e",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "price_eur": 178,
       "url": "https://www.topreality.sk/moderny-2-izbovy-byt-s-loggiou-a-samostatnou-kuchynou-dubravka-pri-krizi-r9470765.html"
     },
@@ -75759,7 +76221,7 @@
     "topreality:sha1:f39325452ef32e60e04267ff8ab5a60175ab5174": {
       "first_seen": "2026-07-06",
       "hash": "f39325452ef32e60e04267ff8ab5a60175ab5174",
-      "last_seen": "2026-11-30",
+      "last_seen": "2026-12-01",
       "price_eur": 210,
       "url": "https://www.topreality.sk/predaj-stavebne-pozemky-novy-svet-senec-r9241271.html"
     },
@@ -76174,31 +76636,31 @@
     "bazos": {
       "last_count": 80,
       "last_error": null,
-      "last_run": "2026-12-01T05:29:37+00:00",
+      "last_run": "2026-12-01T16:29:54+00:00",
       "zero_streak": 0
     },
     "byty": {
       "last_count": 0,
       "last_error": null,
-      "last_run": "2026-12-01T05:30:06+00:00",
-      "zero_streak": 80
+      "last_run": "2026-12-01T16:31:55+00:00",
+      "zero_streak": 81
     },
     "nehnutelnosti": {
       "last_count": 0,
       "last_error": "request to https://www.nehnutelnosti.sk/bratislava/byty/predaj/ failed: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))",
-      "last_run": "2026-12-01T05:27:43+00:00",
-      "zero_streak": 273
+      "last_run": "2026-12-01T16:27:21+00:00",
+      "zero_streak": 274
     },
     "reality": {
       "last_count": 72,
       "last_error": null,
-      "last_run": "2026-12-01T05:28:56+00:00",
+      "last_run": "2026-12-01T16:28:41+00:00",
       "zero_streak": 0
     },
     "topreality": {
       "last_count": 48,
       "last_error": null,
-      "last_run": "2026-12-01T05:27:54+00:00",
+      "last_run": "2026-12-01T16:27:33+00:00",
       "zero_streak": 0
     }
   },
