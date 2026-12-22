@@ -189,6 +189,13 @@ def run(args: argparse.Namespace) -> int:
                 LOG.debug("dropped %s: score %d below min_score_for_issue %d",
                           listing.id, score, min_score)
                 continue
+            twin = state_mod.find_reported_twin(state, listing)
+            if twin:
+                dropped += 1
+                drop_reasons["already reported from another ad"] += 1
+                LOG.info("skipped %s: same flat already reported as %s", listing.id, twin)
+                continue
+            state_mod.mark_reported(state, listing)
             labels = rules_mod.labels_for_score(score, rules)
             price_change = None
             if status == "price_change" and previous_price and listing.price_eur:

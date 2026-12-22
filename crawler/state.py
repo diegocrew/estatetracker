@@ -7,7 +7,8 @@ the only "database" this project has. Structure:
       "listings": {
         "<portal:listing_id>": {
           "first_seen": "2026-07-05", "last_seen": "2026-07-05",
-          "url": "...", "hash": "<sha1 of url>", "price_eur": 185000
+          "url": "...", "hash": "<sha1 of url>", "price_eur": 185000,
+          "reported_price": 185000  # only once sent to the user; may be null
         }
       },
       "content_seen": {
@@ -33,6 +34,7 @@ from __future__ import annotations
 import hashlib
 import json
 import os
+import re
 from datetime import UTC, date, datetime, timedelta
 from typing import Any
 
@@ -138,6 +140,79 @@ def classify_listing(state: State, listing: Listing) -> tuple[str, dict[str, Any
     return "new", None
 
 
+# nehnutelnosti.sk and reality.sk share one ad database: the same "Ju..." code
+# appears in both portals' URLs.
+_SHARED_CODE_RE = re.compile(r"/(Ju[\w-]{6,})(?:[/?#]|$)")
+_SLUG_SUFFIX_RE = re.compile(r"(?:-r\d+)?\.(?:html|php)$")
+MIN_SLUG_CHARS = 25  # shorter titles ("4-izbovy-byt") are too generic to match on
+MIN_TRUNCATED_SLUG_CHARS = 45  # bazos cuts titles off at roughly 60 characters
+
+
+def _shared_code(url: str) -> str | None:
+    match = _SHARED_CODE_RE.search(url)
+    return match.group(1) if match else None
+
+
+def _title_slug(url: str) -> str | None:
+    """The title part of a listing URL, comparable across portals."""
+    segments = [seg for seg in url.split("?")[0].split("/")[3:] if seg]
+    slug = _SLUG_SUFFIX_RE.sub("", max(segments, key=len, default=""))
+    return slug if len(slug) >= MIN_SLUG_CHARS else None
+
+
+def _same_title(slug: str, portal: str, other_slug: str | None, other_portal: str) -> bool:
+    if other_slug is None:
+        return False
+    if slug == other_slug:
+        return True
+    # Agencies reuse long title openings for different flats, so a prefix is
+    # accepted only where the shorter one really is a truncated bazos title.
+    shorter, longer, short_portal = (
+        (slug, other_slug, portal)
+        if len(slug) < len(other_slug)
+        else (other_slug, slug, other_portal)
+    )
+    return (
+        short_portal == "bazos"
+        and len(shorter) >= MIN_TRUNCATED_SLUG_CHARS
+        and longer.startswith(shorter)
+    )
+
+
+def find_reported_twin(state: State, listing: Listing) -> str | None:
+    """ID of another ad for the same flat already reported at this price.
+
+    Two ads are the same flat when they share an ad code, or when they sit on
+    different portals with the same URL title and exactly the same price. Only
+    *reported* ads count: a twin that was merely seen or filtered out must not
+    hide this one.
+    """
+    code, slug = _shared_code(listing.url), _title_slug(listing.url)
+    for other_id, entry in state["listings"].items():
+        if other_id == listing.id or "reported_price" not in entry:
+            continue
+        price = entry["reported_price"]
+        if _price_changed(price, listing.price_eur):
+            continue
+        if code and code == _shared_code(entry["url"]):
+            return other_id
+        other_portal = other_id.split(":")[0]
+        if (
+            slug
+            and price
+            and price == listing.price_eur
+            and other_portal != listing.portal
+            and _same_title(slug, listing.portal, _title_slug(entry["url"]), other_portal)
+        ):
+            return other_id
+    return None
+
+
+def mark_reported(state: State, listing: Listing) -> None:
+    """Record that an already remembered listing is being sent to the user."""
+    state["listings"][listing.id]["reported_price"] = listing.price_eur
+
+
 def remember_listing(state: State, listing: Listing, today: date | None = None) -> None:
     """Insert or refresh the state entry and stamp listing.first_seen."""
     today_iso = (today or _today()).isoformat()
@@ -157,6 +232,8 @@ def remember_listing(state: State, listing: Listing, today: date | None = None) 
         "hash": hashlib.sha1(listing.url.encode("utf-8")).hexdigest(),
         "price_eur": listing.price_eur,
     }
+    if entry and "reported_price" in entry:
+        state["listings"][listing.id]["reported_price"] = entry["reported_price"]
     if fp:
         state["content_seen"][fp] = {
             "first_seen": first_seen,

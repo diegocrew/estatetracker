@@ -101,11 +101,11 @@ scoring:                      # soft preferences - affect score, not inclusion
 
 output:
   mode: digest                # digest = one issue per run; issue_per_listing = one each
-  min_score_for_issue: 0      # create issue for anything passing hard filters
+  min_score_for_issue: -30    # below the lowest possible score: report anything passing hard filters
   labels_by_score:            # applied to the GitHub Issue (highest matching min wins)
     - {min: 40, label: "hot"}
     - {min: 20, label: "interesting"}
-    - {min: 0,  label: "match"}
+    - {min: -30, label: "match"}
 
 projects:                     # YIM.BA development watch - upcoming projects, not flats
   enabled: true               # false = skip the extra request entirely

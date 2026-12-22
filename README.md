@@ -180,8 +180,10 @@ EOF
   listings past page 3 between runs.
 - **byty.sk was retired** in December 2026: its results now link straight to
   nehnutelnosti.sk listings, which are crawled directly.
-- **Cross-portal duplicates**: dedupe is per portal, so a flat advertised on
-  both reality.sk and nehnutelnosti.sk is reported once for each.
+- **Cross-portal duplicates**: a flat already reported from one portal is not
+  reported again from another at the same price. Ads are matched by the ad code
+  reality.sk and nehnutelnosti.sk share, or by an identical title plus price, so
+  the same flat advertised under a different title is still reported twice.
 
 ## AI enrichment (optional)
 

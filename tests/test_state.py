@@ -11,8 +11,10 @@ from crawler.state import (
     classify_listing,
     content_fingerprint,
     empty_state,
+    find_reported_twin,
     forget_retired_portals,
     load_state,
+    mark_reported,
     portals_needing_canary,
     prune_state,
     record_portal_run,
@@ -198,3 +200,62 @@ def test_retired_portal_health_is_forgotten() -> None:
     forget_retired_portals(state, {"bazos"})
     assert set(state["portal_health"]) == {"bazos"}
     assert portals_needing_canary(state) == []
+
+
+class TestCrossPortalTwins:
+    REALITY = "https://www.reality.sk/byty/zlava-krasny-4i-byt-budatinska-ul-87-m2/JuLPpi2RcJy/"
+    NEHN = "https://www.nehnutelnosti.sk/detail/JuLPpi2RcJy/iny-nazov-inzeratu"
+    TOPREALITY = "https://www.topreality.sk/zlava-krasny-4i-byt-budatinska-ul-87-m2-r9401734.html"
+
+    @staticmethod
+    def ad(url: str, price: int | None = 346990) -> Listing:
+        portal = url.split(".")[1]
+        return Listing(id=f"{portal}:{url}", portal=portal, url=url, title="t", price_eur=price)
+
+    def reported(self, url: str, price: int | None = 346990):
+        state = empty_state()
+        listing = self.ad(url, price)
+        remember_listing(state, listing)
+        mark_reported(state, listing)
+        return state
+
+    def test_shared_code_matches_despite_other_title(self) -> None:
+        assert find_reported_twin(self.reported(self.REALITY), self.ad(self.NEHN))
+        assert find_reported_twin(self.reported(self.REALITY), self.ad(self.NEHN, None))
+
+    def test_same_title_and_price_matches(self) -> None:
+        assert find_reported_twin(self.reported(self.REALITY), self.ad(self.TOPREALITY))
+
+    def test_same_title_without_price_does_not_match(self) -> None:
+        state = self.reported(self.REALITY)
+        assert find_reported_twin(state, self.ad(self.TOPREALITY, None)) is None
+
+    def test_changed_price_is_reported_again(self) -> None:
+        state = self.reported(self.REALITY)
+        assert find_reported_twin(state, self.ad(self.NEHN, 320000)) is None
+
+    def test_twin_that_was_only_seen_does_not_hide_the_flat(self) -> None:
+        state = empty_state()
+        remember_listing(state, self.ad(self.REALITY))
+        assert find_reported_twin(state, self.ad(self.NEHN)) is None
+
+    def test_listing_is_not_its_own_twin(self) -> None:
+        assert find_reported_twin(self.reported(self.REALITY), self.ad(self.REALITY)) is None
+
+    def test_reported_mark_survives_later_runs(self) -> None:
+        state = self.reported(self.REALITY)
+        remember_listing(state, self.ad(self.REALITY, 320000))
+        entry = next(iter(state["listings"].values()))
+        assert (entry["price_eur"], entry["reported_price"]) == (320000, 346990)
+
+    def test_different_flats_with_same_title_opening_are_kept_apart(self) -> None:
+        base = "krasny-zrekonstruovany-a-zariadeny-4i-byt-v-petrzalke-"
+        state = self.reported(f"https://www.topreality.sk/{base}budatinska-r9401734.html")
+        other = self.ad(f"https://www.nehnutelnosti.sk/detail/JuxGwrVISC9/{base}svabinskeho")
+        assert find_reported_twin(state, other) is None
+
+    def test_truncated_bazos_title_matches(self) -> None:
+        title = "exkluzivne-na-predaj-priestranny-4-izbovy-byt-s-loggiou-ruzinov"
+        state = self.reported(f"https://www.topreality.sk/{title}-r9401734.html")
+        bazos = self.ad(f"https://reality.bazos.sk/inzerat/198/{title[:55]}.php")
+        assert find_reported_twin(state, bazos)
