@@ -3129,6 +3129,13 @@
       "price_eur": 235000,
       "url": "https://www.byty.sk/6231466/nava-investicny-2-izbovy-byt-orientovany-do-ticha-zahrebska"
     },
+    "1dc70b8e772e8690990c1638128b1809dacd58f7": {
+      "first_seen": "2026-12-22",
+      "id": "nehnutelnosti:JuGAZCOCVxi",
+      "last_seen": "2026-12-22",
+      "price_eur": 499999,
+      "url": "https://www.nehnutelnosti.sk/detail/JuGAZCOCVxi/nadstandardny-4-izbovy-byt-96-m2-po-kompletnej-rekonstrukcii-bratislava-stare-mesto-povraznicka"
+    },
     "1dc74837c5d2f630401ac0086a4fac1af7bef918": {
       "first_seen": "2026-10-17",
       "id": "bazos:196836288",
@@ -8190,6 +8197,13 @@
       "price_eur": 229000,
       "url": "https://www.byty.sk/6201627/2-izbovy-byt-s-priestrannou-loggiou-v-novostavbe-uzbecka-ulica"
     },
+    "4fa988db6ecbe9903efc6e5c9015e3d740a73744": {
+      "first_seen": "2026-12-22",
+      "id": "nehnutelnosti:JunElBsi-Ry",
+      "last_seen": "2026-12-22",
+      "price_eur": 319000,
+      "url": "https://www.nehnutelnosti.sk/detail/JunElBsi-Ry/nadstandardny-3-izbovy-byt-s-bazenom-v-novostavbe-agaty-83-m2-dubravka"
+    },
     "4fd27ba7517eb57d5deefd9805c3edffc475f168": {
       "first_seen": "2026-12-22",
       "id": "nehnutelnosti:JuLUJTGbS9v",
@@ -12270,6 +12284,13 @@
       "last_seen": "2026-12-22",
       "price_eur": 190,
       "url": "https://www.topreality.sk/occam-viac-priestoru-pre-rodinny-zivot-5i-dom-so-zahradou-v-miloslavove-r9443051.html"
+    },
+    "7342dc962bbae5a40902517a3b0fbc618821d4e1": {
+      "first_seen": "2026-12-22",
+      "id": "nehnutelnosti:JuInc-eL_WW",
+      "last_seen": "2026-12-22",
+      "price_eur": 485000,
+      "url": "https://www.nehnutelnosti.sk/detail/JuInc-eL_WW/bosen-3-izbovy-byt-s-charakterom-a-loggiou-mlynske-nivy-bratislava-99-m2"
     },
     "73442ca8b0798d4b953116c767d65a6f6379dc08": {
       "first_seen": "2026-11-18",
@@ -22680,6 +22701,13 @@
       "price_eur": 264000,
       "url": "https://reality.bazos.sk/inzerat/198642407/4-izbovy-byt-kalistna-uldevinska-nova-ves-ticha-lokalita.php"
     },
+    "d1f95c5df9ee640d8eac78c29b9ac34fa705d841": {
+      "first_seen": "2026-12-22",
+      "id": "nehnutelnosti:Jue-LC_kpYs",
+      "last_seen": "2026-12-22",
+      "price_eur": 580000,
+      "url": "https://www.nehnutelnosti.sk/detail/Jue-LC_kpYs/nadstandardny-3-izbovy-byt-s-terasou-v-premiovej-novostavbe-rezidencia-blumental-v-starom-meste"
+    },
     "d1faf34f7150b971d2ca45c1b78514b3343a33c5": {
       "first_seen": "2026-10-14",
       "id": "bazos:196497872",
@@ -25661,6 +25689,13 @@
       "last_seen": "2026-12-22",
       "price_eur": 225000,
       "url": "https://reality.bazos.sk/inzerat/198688661/rado-2-izbovy-byt-50m2-plne-zariadeny-bratislava-raca.php"
+    },
+    "ed7f5169841ccfc586011df62dc55f6956a9713c": {
+      "first_seen": "2026-12-22",
+      "id": "nehnutelnosti:JuIw4P8AyPY",
+      "last_seen": "2026-12-22",
+      "price_eur": null,
+      "url": "https://www.nehnutelnosti.sk/detail/JuIw4P8AyPY/57i-byt-pri-trhu-vo-velkosti-rd-297m2-terasabalkony-4x-garazsklad"
     },
     "ed826ac96d2797be71959452fe5efb777b78a6f6": {
       "first_seen": "2026-07-05",
@@ -55671,6 +55706,14 @@
       "price_eur": 258900,
       "url": "https://www.nehnutelnosti.sk/detail/JuFm43s2u-T/3-izbovy-byt-s-loggiou-jungmannova-ulica-zaciatok-petrzalky"
     },
+    "nehnutelnosti:JuGAZCOCVxi": {
+      "first_seen": "2026-12-22",
+      "hash": "3accc6243b1a7b291e7496d8b426d5489ca4a91d",
+      "last_seen": "2026-12-22",
+      "price_eur": 499999,
+      "reported_price": 499999,
+      "url": "https://www.nehnutelnosti.sk/detail/JuGAZCOCVxi/nadstandardny-4-izbovy-byt-96-m2-po-kompletnej-rekonstrukcii-bratislava-stare-mesto-povraznicka"
+    },
     "nehnutelnosti:JuG_nXnt4S0": {
       "first_seen": "2026-12-22",
       "hash": "66b5a9f8e00d9ad4254f461a96ad7f79bfe6867d",
@@ -55698,6 +55741,13 @@
       "last_seen": "2026-12-22",
       "price_eur": 169900,
       "url": "https://www.nehnutelnosti.sk/detail/JuINx2QgRAU/pokojne-byvanie-utulny-2-izbovy-byt-s-balkonom-parkovanim-a-vyhladom-do-zelene"
+    },
+    "nehnutelnosti:JuInc-eL_WW": {
+      "first_seen": "2026-12-22",
+      "hash": "8b484e03e2c1b4255d221c53b4b94add3e6d5034",
+      "last_seen": "2026-12-22",
+      "price_eur": 485000,
+      "url": "https://www.nehnutelnosti.sk/detail/JuInc-eL_WW/bosen-3-izbovy-byt-s-charakterom-a-loggiou-mlynske-nivy-bratislava-99-m2"
     },
     "nehnutelnosti:JuIw4P8AyPY": {
       "first_seen": "2026-12-22",
@@ -55914,6 +55964,13 @@
       "price_eur": 620000,
       "url": "https://www.nehnutelnosti.sk/detail/JudWl5c6YpD/rivers-kvalitny-4-izbovy-byt-s-autorskym-interierom-na-kolibe"
     },
+    "nehnutelnosti:Jue-LC_kpYs": {
+      "first_seen": "2026-12-22",
+      "hash": "18f67de6d1c3eabcfecdb4d84565f7891015e880",
+      "last_seen": "2026-12-22",
+      "price_eur": 580000,
+      "url": "https://www.nehnutelnosti.sk/detail/Jue-LC_kpYs/nadstandardny-3-izbovy-byt-s-terasou-v-premiovej-novostavbe-rezidencia-blumental-v-starom-meste"
+    },
     "nehnutelnosti:Jugh9sYnh7w": {
       "first_seen": "2026-12-22",
       "hash": "314a014b5934058c3e1fda55eebe23a1eba6053f",
@@ -56004,6 +56061,13 @@
       "last_seen": "2026-12-22",
       "price_eur": 309900,
       "url": "https://www.nehnutelnosti.sk/detail/JumRqlP4mNt/3i-byt-vhodny-na-rekonstrukciu-76-m2-vysoke-stropy-parkety-16posch"
+    },
+    "nehnutelnosti:JunElBsi-Ry": {
+      "first_seen": "2026-12-22",
+      "hash": "8b560fe6d359f5ed2f36018105c362d32fe66484",
+      "last_seen": "2026-12-22",
+      "price_eur": 319000,
+      "url": "https://www.nehnutelnosti.sk/detail/JunElBsi-Ry/nadstandardny-3-izbovy-byt-s-bazenom-v-novostavbe-agaty-83-m2-dubravka"
     },
     "nehnutelnosti:JunbCm8KGOK": {
       "first_seen": "2026-12-22",
@@ -77225,25 +77289,25 @@
     "bazos": {
       "last_count": 80,
       "last_error": null,
-      "last_run": "2026-12-22T09:34:20+00:00",
+      "last_run": "2026-12-22T09:39:35+00:00",
       "zero_streak": 0
     },
     "nehnutelnosti": {
       "last_count": 90,
       "last_error": null,
-      "last_run": "2026-12-22T09:27:15+00:00",
+      "last_run": "2026-12-22T09:38:41+00:00",
       "zero_streak": 0
     },
     "reality": {
       "last_count": 72,
       "last_error": null,
-      "last_run": "2026-12-22T09:34:10+00:00",
+      "last_run": "2026-12-22T09:39:26+00:00",
       "zero_streak": 0
     },
     "topreality": {
       "last_count": 48,
       "last_error": null,
-      "last_run": "2026-12-22T09:33:32+00:00",
+      "last_run": "2026-12-22T09:39:08+00:00",
       "zero_streak": 0
     }
   },
