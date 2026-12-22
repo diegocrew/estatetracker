@@ -14,7 +14,7 @@ import pathlib
 import pytest
 
 from crawler.models import Condition, guess_locality
-from crawler.portals import bazos, byty, nehnutelnosti, reality, topreality
+from crawler.portals import bazos, nehnutelnosti, reality, topreality
 from crawler.portals.base import split_locality
 
 FIXTURES = pathlib.Path(__file__).parent / "fixtures"
@@ -109,8 +109,8 @@ class TestNehnutelnosti:
 
     def test_search_url(self) -> None:
         rules = {"search": {"city": "Bratislava"}}
-        assert nehnutelnosti.build_search_url(rules, 1).endswith("/bratislava/byty/predaj/")
-        assert "p[page]=2" in nehnutelnosti.build_search_url(rules, 2)
+        assert nehnutelnosti.build_search_url(rules, 1).endswith("/vysledky/byty/bratislava/predaj")
+        assert "?page=2" in nehnutelnosti.build_search_url(rules, 2)
 
 
 class TestTopReality:
@@ -192,56 +192,40 @@ class TestBazos:
         )
 
 
-class TestByty:
-    """Speculative parser built with zero reference HTML (byty.sk was
-    unreachable from the dev environment) - see crawler/portals/byty.py's
-    module docstring. Harvests any link with a 5+ digit ID in its path and
-    mines the surrounding text, mirroring nehnutelnosti's fallback strategy."""
+class TestNehnutelnostiHeadingCards:
+    """Current frontend: generated classes, alphanumeric IDs, several links per card."""
 
-    def test_ignores_nav_links(self) -> None:
-        listings = byty.parse_search_page(load_fixture("byty_search.html"))
-        assert all("/kontakt" not in ls.url and "tel:" not in ls.url for ls in listings)
+    def listings(self):
+        return nehnutelnosti.parse_search_page(load_fixture("nehnutelnosti_cards.html"))
 
-    def test_parses_all_cards(self) -> None:
-        listings = byty.parse_search_page(load_fixture("byty_search.html"))
-        assert len(listings) == 3
+    def test_one_listing_per_card(self) -> None:
+        assert [ls.id for ls in self.listings()] == [
+            "nehnutelnosti:JuAAAAaaaa1",
+            "nehnutelnosti:Ju-bbb__B2b",
+        ]
 
     def test_full_card(self) -> None:
-        listing = byty.parse_search_page(load_fixture("byty_search.html"))[0]
-        assert listing.id == "byty:145678"
-        assert listing.url == "https://www.byty.sk/byty/145678-3-izbovy-byt-ruzinov"
-        assert listing.price_eur == 189000
-        assert listing.area_m2 == 68
-        assert listing.rooms == "3"
-        assert listing.district == "Bratislava - Ružinov"
-        assert listing.floor == 2
-        assert listing.condition is Condition.REKONSTRUKCIA
+        listing = self.listings()[0]
+        assert listing.title == "Slnečný 4i byt s loggiou"  # not the PREMIUM badge
+        assert listing.url == "https://www.nehnutelnosti.sk/detail/JuAAAAaaaa1/slnecny-4i-byt"
+        assert listing.price_eur == 349900  # not the price per m2
+        assert listing.area_m2 == 87.5  # not the balcony area from the description
+        assert listing.rooms == "4+"
+        assert listing.street == "Budatínska"
+        assert listing.district == "Bratislava-Petržalka"
+        assert listing.floor == 5
         assert listing.balcony is True
 
-    def test_novostavba_card(self) -> None:
-        listing = byty.parse_search_page(load_fixture("byty_search.html"))[1]
-        assert listing.price_eur == 315000
-        assert listing.rooms == "4+"
-        assert listing.district == "Bratislava - Nové Mesto"
-        assert listing.condition is Condition.NOVOSTAVBA
-        assert listing.balcony is False
-
-    def test_no_price_does_not_steal_a_neighboring_cards_price(self) -> None:
-        """Regression: walking up from the title link must never cross into a
-        shared ancestor that also holds other cards' prices."""
-        listing = byty.parse_search_page(load_fixture("byty_search.html"))[2]
+    def test_price_on_request_stays_unknown(self) -> None:
+        listing = self.listings()[1]
         assert listing.price_eur is None
-        assert listing.district == "Bratislava - Petržalka"
-
-    def test_search_url(self) -> None:
-        rules = {"search": {"city": "Bratislava"}}
-        assert byty.build_search_url(rules, 1) == "https://www.byty.sk/byty/predaj/bratislava"
-        assert "strana=2" in byty.build_search_url(rules, 2)
+        assert listing.rooms == "3"
+        assert listing.area_m2 == 95
 
 
 class TestNehnutelnostiFallback:
-    """The 2024+ redesign uses generated CSS classes; the fallback harvests
-    /detail/ links and mines the surrounding card text."""
+    """Last resort when no card structure is recognized: harvest
+    /detail/ links and mine the surrounding card text."""
 
     MODERN_HTML = """
     <html><body><div class="css-x1y2z3">
@@ -282,6 +266,6 @@ def test_phantom_listing_detection() -> None:
 
 
 def test_parsers_survive_garbage_html() -> None:
-    for module in (nehnutelnosti, topreality, reality, bazos, byty):
+    for module in (nehnutelnosti, topreality, reality, bazos):
         assert module.parse_search_page("<html><body><p>upgrade your browser") == []
         assert module.parse_search_page("") == []

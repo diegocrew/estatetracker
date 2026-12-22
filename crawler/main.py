@@ -143,7 +143,9 @@ def run(args: argparse.Namespace) -> int:
     items: list[ReportItem] = []
     dropped = 0
     drop_reasons: Counter[str] = Counter()
-    for portal in all_portals():
+    portals = all_portals()
+    state_mod.forget_retired_portals(state, {portal.name for portal in portals})
+    for portal in portals:
         try:
             listings = portal.fetch(rules)
             error = None
@@ -236,6 +238,10 @@ def run(args: argparse.Namespace) -> int:
     notifier = TelegramNotifier()
     notifier.notify_digest(items, today)
     notifier.notify_projects(project_updates, today)
+    notifier.notify_broken_portals(
+        [(name, streak) for name, streak in canaries if state_mod.canary_alert_due(streak)],
+        today,
+    )
     for portal_name, streak in canaries:
         reporter.report_scraper_broken(portal_name, streak)
 

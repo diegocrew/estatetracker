@@ -79,6 +79,14 @@ def telegram_projects_message(updates: list[ProjectUpdate], date_str: str) -> st
     return _truncate("\n".join(lines))
 
 
+def telegram_broken_portals_message(broken: list[tuple[str, int]], date_str: str) -> str:
+    """Plain-text warning that some portals have stopped returning listings."""
+    lines = [f"WARNING: {len(broken)} portal(s) not returning listings - {date_str}"]
+    lines += [f"{portal}: 0 listings for {streak} runs in a row" for portal, streak in broken]
+    lines.append("You may be missing flats until the scraper is fixed.")
+    return _truncate("\n".join(lines))
+
+
 @dataclass
 class TelegramNotifier:
     """Thin Telegram Bot API client; a no-op when unconfigured."""
@@ -127,3 +135,8 @@ class TelegramNotifier:
         if not updates:
             return False
         return self.send(telegram_projects_message(updates, date_str))
+
+    def notify_broken_portals(self, broken: list[tuple[str, int]], date_str: str) -> bool:
+        if not broken:
+            return False
+        return self.send(telegram_broken_portals_message(broken, date_str))

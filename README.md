@@ -7,7 +7,7 @@ opens **one GitHub Issue per new matching listing**.
 
 Portals: [nehnutelnosti.sk](https://www.nehnutelnosti.sk),
 [topreality.sk](https://www.topreality.sk), [reality.sk](https://www.reality.sk),
-[reality.bazos.sk](https://reality.bazos.sk), [byty.sk](https://www.byty.sk).
+[reality.bazos.sk](https://reality.bazos.sk).
 
 It also runs a second, separate feed: a **development watch** over
 [YIM.BA](https://www.yimba.sk/zoznam-projektov) that reports newly announced
@@ -169,7 +169,8 @@ EOF
   (Cloudflare challenges, HTTP 403/429). A blocked portal never fails the run;
   it's recorded in `state/seen.json` under `portal_health`, and after **3
   consecutive zero-listing runs** a single `scraper-broken` maintenance Issue
-  is opened per portal (deduplicated while one is already open).
+  is opened per portal (deduplicated while one is already open) and a Telegram
+  warning is sent, repeated about weekly while the portal stays broken.
 - **HTML drift**: the portals change markup regularly. Parsers are written
   against saved fixtures in `tests/fixtures/` - those fixtures are currently
   *synthetic* (the portals were unreachable from the development environment),
@@ -177,18 +178,10 @@ EOF
   README explains how.
 - Only ~3 pages per portal per run are fetched; a very fast market could push
   listings past page 3 between runs.
-- **byty.sk has no reference HTML at all** (unreachable from the dev
-  environment, same as the others). Its parser harvests any link with a 5+
-  digit ID in its path and mines price/area/rooms from the surrounding text -
-  no CSS selectors were guessed, since there was nothing to base them on. It
-  will very likely need correction once the first live run's portal-health
-  and drop-reason logs show what it actually got.
-- **nehnutelnosti.sk** intermittently returns very few listings. This has not
-  been root-caused: it may be genuinely JS-rendered (would need a headless
-  browser, deliberately out of scope for this version - see the project's
-  original constraints), or it may be the same kind of markup drift that
-  affected reality.sk/topreality.sk and got fixed without one. A real saved
-  page would settle it.
+- **byty.sk was retired** in December 2026: its results now link straight to
+  nehnutelnosti.sk listings, which are crawled directly.
+- **Cross-portal duplicates**: dedupe is per portal, so a flat advertised on
+  both reality.sk and nehnutelnosti.sk is reported once for each.
 
 ## AI enrichment (optional)
 
@@ -226,7 +219,3 @@ finishes on deterministic data):
   above (or enable the Generative Language API on the key).
 - **HTTP 400 "Please use a valid role"**: older payloads only; the request now
   sends `role: user`, which both endpoints accept.
-
-Note: AI does **not** revive `nehnutelnosti.sk` - that portal renders listings
-with JavaScript, so the fetched HTML has nothing to extract; that needs a
-headless browser, which this version deliberately avoids.

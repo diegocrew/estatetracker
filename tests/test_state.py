@@ -7,9 +7,11 @@ from datetime import date
 
 from crawler.models import Listing
 from crawler.state import (
+    canary_alert_due,
     classify_listing,
     content_fingerprint,
     empty_state,
+    forget_retired_portals,
     load_state,
     portals_needing_canary,
     prune_state,
@@ -182,3 +184,17 @@ class TestPersistence:
         loaded = load_state(str(path))
         assert "x:1" in loaded["listings"]
         assert loaded["portal_health"] == {}
+
+
+def test_canary_alert_fires_at_threshold_then_weekly() -> None:
+    assert [n for n in range(40) if canary_alert_due(n)] == [3, 17, 31]
+
+
+def test_retired_portal_health_is_forgotten() -> None:
+    state = empty_state()
+    for _ in range(3):
+        record_portal_run(state, "retired", 0)
+        record_portal_run(state, "bazos", 5)
+    forget_retired_portals(state, {"bazos"})
+    assert set(state["portal_health"]) == {"bazos"}
+    assert portals_needing_canary(state) == []

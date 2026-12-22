@@ -43,6 +43,7 @@ DEFAULT_STATE_PATH = os.path.join("state", "seen.json")
 PRICE_CHANGE_THRESHOLD = 0.02  # >2% moves re-report the listing
 PRUNE_AFTER_DAYS = 120
 CANARY_STREAK = 3  # consecutive zero-listing runs before a maintenance Issue
+CANARY_REMIND_RUNS = 14  # re-alert on Telegram about weekly while still broken
 
 State = dict[str, Any]
 
@@ -209,6 +210,22 @@ def portals_needing_canary(state: State) -> list[tuple[str, int]]:
         for portal, health in sorted(state["portal_health"].items())
         if health.get("zero_streak", 0) >= CANARY_STREAK
     ]
+
+
+def canary_alert_due(streak: int) -> bool:
+    """True when a broken portal should be (re-)announced on Telegram.
+
+    Fires on the run that reaches CANARY_STREAK, then every CANARY_REMIND_RUNS
+    runs, so an outage is neither silent for months nor reported twice a day.
+    """
+    return streak >= CANARY_STREAK and (streak - CANARY_STREAK) % CANARY_REMIND_RUNS == 0
+
+
+def forget_retired_portals(state: State, active: set[str]) -> None:
+    """Drop health records of portals no longer crawled, so their frozen
+    zero-streak can't keep raising alerts."""
+    for portal in set(state["portal_health"]) - active:
+        del state["portal_health"][portal]
 
 
 def classify_project(state: State, project: Project) -> tuple[str, str | None]:

@@ -9,12 +9,8 @@ results page for each portal in a browser, save the HTML over the fixture file,
 and adjust selectors in `crawler/portals/<portal>.py` until `pytest` is green
 again.
 
-`byty_search.html` goes a step further: unlike the other four, no real markup
-for byty.sk was ever seen (not even historically), so its fixture is a
-best-guess generic card structure, not a reproduction of anything observed.
-Its parser (`crawler/portals/byty.py`) doesn't rely on specific CSS selectors
-at all for exactly this reason - it harvests any link with a 5+ digit ID in
-its path instead.
+`nehnutelnosti_cards.html` mirrors the structure of the live site as seen in
+December 2026, with invented listing content.
 
 `yimba_projects.html` is the exception: it **is** a real capture, trimmed to one
 card per project status, taken from

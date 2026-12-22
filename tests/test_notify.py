@@ -6,6 +6,7 @@ from crawler.models import Condition, Listing
 from crawler.notify import (
     MAX_LISTINGS_IN_MESSAGE,
     TelegramNotifier,
+    telegram_broken_portals_message,
     telegram_message,
     telegram_projects_message,
 )
@@ -85,3 +86,14 @@ def test_projects_message_marks_new_and_transitions() -> None:
 def test_notify_projects_empty_is_noop() -> None:
     notifier = TelegramNotifier(token="t", chat_id="c")
     assert notifier.notify_projects([], "2026-08-10") is False
+
+
+def test_broken_portals_message_names_portal_and_streak() -> None:
+    msg = telegram_broken_portals_message([("bazos", 3)], "2026-12-22")
+    assert "WARNING" in msg
+    assert "bazos: 0 listings for 3 runs" in msg
+
+
+def test_notify_broken_portals_empty_is_noop() -> None:
+    notifier = TelegramNotifier(token="t", chat_id="c")
+    assert notifier.notify_broken_portals([], "2026-12-22") is False
