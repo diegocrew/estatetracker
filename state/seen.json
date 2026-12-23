@@ -191,10 +191,10 @@
     },
     "016851c16a2c21c082c957b78ff63b3c0f4fd50d": {
       "first_seen": "2026-12-11",
-      "id": "bazos:198390871",
-      "last_seen": "2026-12-11",
+      "id": "bazos:198779960",
+      "last_seen": "2026-12-23",
       "price_eur": 232000,
-      "url": "https://reality.bazos.sk/inzerat/198390871/rado-2i-byt-s-balkonom-45-m-septimo-petrzalka.php"
+      "url": "https://reality.bazos.sk/inzerat/198779960/rado-2i-byt-s-balkonom-45-m-septimo-petrzalka.php"
     },
     "016e79211f5527cd6d7a8f0fe228e1bf7d83e006": {
       "first_seen": "2026-07-12",
@@ -223,6 +223,13 @@
       "last_seen": "2026-10-11",
       "price_eur": null,
       "url": "https://www.topreality.sk/reprezentativny-rodinny-dom-s-bazenom-a-wellness-stare-grunty-karlova-ves-r9437720.html"
+    },
+    "01c472de7e37c4a3263a07331d954cfce242f6b9": {
+      "first_seen": "2026-12-23",
+      "id": "nehnutelnosti:JubLOCULVgy",
+      "last_seen": "2026-12-23",
+      "price_eur": 468000,
+      "url": "https://www.nehnutelnosti.sk/detail/JubLOCULVgy/arvin-and-benet-staromestsky-3-izbovy-byt-na-palisadach-v-novom-dizajne-od-architekta"
     },
     "01f6996cd89ef9cfb97847ba6ccf02deb81c5b21": {
       "first_seen": "2026-09-17",
@@ -588,6 +595,13 @@
       "price_eur": 115000,
       "url": "https://reality.bazos.sk/inzerat/195626141/bosen-zariadeny-1-izbovy-byt-s-parkovanim-a-pivnicou-novo.php"
     },
+    "04fca39ab3ab308a42257c0fd56b61111b3662e4": {
+      "first_seen": "2026-12-23",
+      "id": "nehnutelnosti:JuHzRb4dV-p",
+      "last_seen": "2026-12-23",
+      "price_eur": 790000,
+      "url": "https://www.nehnutelnosti.sk/detail/JuHzRb4dV-p/exkluzivny-5-izb-byt-s-rooftop-terasou-a801-or-zelene-zaluhy"
+    },
     "05283ac31136ea71b6ceccaf8557fdc9b9c43dc3": {
       "first_seen": "2026-07-20",
       "id": "byty:6179881",
@@ -647,7 +661,7 @@
     "061300aecd4e957cee60868ef3acc08f1f47cbea": {
       "first_seen": "2026-11-22",
       "id": "topreality:sha1:452aeeec8c0b04cdf13f4a676090e741f125bfb7",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "price_eur": 498000,
       "url": "https://www.topreality.sk/predaj-vynimocne-priestrany-3-izbovy-byt-na-kalinciakovej-ulici-v-bratislave-v-atraktivnej-lokalite-na-rozhrani-stareho-a-noveho-mesta-r9473650.html"
     },
@@ -1165,7 +1179,7 @@
     "0af37e69e77c7cab47c3b5785aad0085380b93d3": {
       "first_seen": "2026-08-17",
       "id": "reality:sha1:ce8fc0ef7700880245cbe702ef458f41746af76a",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-23",
       "price_eur": 187449,
       "url": "https://www.reality.sk/byty/ceresne-nova-etapa-plaza-predaj-1i-bytu-dokoncenie-2029/Ju1vQi-EMCT/"
     },
@@ -1186,7 +1200,7 @@
     "0b58de87e1480daa7c2f71e49b80ebc1b316a22e": {
       "first_seen": "2026-12-10",
       "id": "topreality:sha1:2315ede636e0b289d70e65be9eebeae0e0220063",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "price_eur": 1750,
       "url": "https://www.topreality.sk/krasny-5-izb-byt-novostavba-ba-ii-kopernikova-ul-r9487945.html"
     },
@@ -1487,7 +1501,7 @@
     "0dfbffb252254a2c94dd4c8a81958ae024246397": {
       "first_seen": "2026-11-03",
       "id": "reality:sha1:a842e88e7fdec53977dc2f348587da34ded621ec",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-23",
       "price_eur": 219458,
       "url": "https://www.reality.sk/byty/ceresne-etapa-residence-predaj-1-5i-apartmanu-s-predzahradkou-skolaudovane/JuFoSpC2BsW/"
     },
@@ -1683,7 +1697,7 @@
     "0f9274c1e2806256e89671a33ddfbe0e193819b5": {
       "first_seen": "2026-12-03",
       "id": "topreality:sha1:63083ba0a431205dd2e624ef01a01e55a12f76e4",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-23",
       "price_eur": 143000,
       "url": "https://www.topreality.sk/predaj-1-izbovy-byt-bratislava-iv-devinska-nova-ves-r9481886.html"
     },
@@ -1893,7 +1907,7 @@
     "114db7b7dff76120705009196ab97d0cdcde363b": {
       "first_seen": "2026-09-15",
       "id": "reality:sha1:8187966f562f772d0cdbadd42913520072d8bdc0",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-23",
       "price_eur": 259400,
       "url": "https://www.reality.sk/byty/2-izb-byt-s-lodziou-b302-zelene-zaluhy-2-vo-vystavbe/JuFnGP2h0gZ/"
     },
@@ -2183,6 +2197,13 @@
       "last_seen": "2026-10-24",
       "price_eur": 200,
       "url": "https://www.topreality.sk/prenajom-2-izboveho-bytu-novy-nepouzity-nabytok-ul-rajcianska-vrakuna-r9437692.html"
+    },
+    "149c3ed8ff297fa76d4213a2adc67508bd7e420c": {
+      "first_seen": "2026-12-23",
+      "id": "nehnutelnosti:JucABxVtCsH",
+      "last_seen": "2026-12-23",
+      "price_eur": 315000,
+      "url": "https://www.nehnutelnosti.sk/detail/JucABxVtCsH/arvin-and-benet-velkorysy-staromestsky-byt-s-vynimocnym-potencialom-na-zochovej"
     },
     "14cc37f57c85217ede54d77061c61a0e42cc1101": {
       "first_seen": "2026-10-24",
@@ -2635,8 +2656,8 @@
     "18d04a962ccac6861313e7d45e987288fe0109d5": {
       "first_seen": "2026-11-21",
       "id": "topreality:sha1:e637a2ec64c78b9a92107383a6f2b877cb90c1e3",
-      "last_seen": "2026-11-21",
-      "price_eur": 699990,
+      "last_seen": "2026-12-23",
+      "price_eur": 679990,
       "url": "https://www.topreality.sk/zaujimavy-5-izbovy-rodinny-dom-gt-dve-bytove-jednotky-alebo-5-izbovy-dom-so-zahradou-ba-nove-mesto-169-m2-r9457339.html"
     },
     "18e09c2208ef16f453b6893a0a9fa465abb25704": {
@@ -3006,7 +3027,7 @@
     "1c1885ab68284b5a4f1e9725470c0abb10ad7027": {
       "first_seen": "2026-11-19",
       "id": "topreality:sha1:0ff5c9f0a7dd8ca7b489a416547ee9b7bf7ec097",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "price_eur": 145000,
       "url": "https://www.topreality.sk/vyhodna-cena-priamo-od-developera-najdite-svoj-novy-domov-v-tomasikove-r9200928.html"
     },
@@ -3090,7 +3111,7 @@
     "1cc4582ae16eb4a69dc827d617be22e51701aed8": {
       "first_seen": "2026-09-15",
       "id": "reality:sha1:f69993fbd01c047bfad231d4409b6e924167d7e3",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-23",
       "price_eur": 439000,
       "url": "https://www.reality.sk/byty/4-izb-byt-s-lodziou-a205-zelene-zaluhy-2-vo-vystavbe/JuyqYDhyAvc/"
     },
@@ -3579,10 +3600,10 @@
     },
     "2170dd82ed8aba6ab30e948f7863bfb2292c1b14": {
       "first_seen": "2026-07-06",
-      "id": "reality:sha1:e3c60ea1dbe636ac125bdaafdeb9efe433cd8358",
+      "id": "reality:sha1:723c0087a3c5f2a09ccc82d10f994f36c5d669cf",
       "last_seen": "2026-12-23",
-      "price_eur": 280000,
-      "url": "https://www.reality.sk/byty/atraktivny-velky-3-izbovy-byt-na-prestiznej-adrese-kosicka-76-m2/JuHfHC_90bH/"
+      "price_eur": 309900,
+      "url": "https://www.reality.sk/byty/3i-byt-vhodny-na-rekonstrukciu-76-m2-vysoke-stropy-parkety-1-6posch/JumRqlP4mNt/"
     },
     "218111465d52d63298bd6274c06b44f416c032fb": {
       "first_seen": "2026-08-24",
@@ -3773,6 +3794,13 @@
       "price_eur": 489000,
       "url": "https://www.byty.sk/5782305/predaj-4i-dizajnovy-byt-s-priestorom-na-byvanie-aj-home-office-baiii"
     },
+    "2357638c85533ce287db390412c3ea6e10488e55": {
+      "first_seen": "2026-12-23",
+      "id": "nehnutelnosti:JuyqYDhyAvc",
+      "last_seen": "2026-12-23",
+      "price_eur": 439000,
+      "url": "https://www.nehnutelnosti.sk/detail/JuyqYDhyAvc/4-izb-byt-s-lodziou-a205-or-zelene-zaluhy"
+    },
     "2358a445fc289105cc371d52caa19c751d48e366": {
       "first_seen": "2026-09-06",
       "id": "topreality:sha1:555aa430f2f0705e7ebb2bf2e8fbdbcbd7b51524",
@@ -3790,7 +3818,7 @@
     "238288fb1f5299a1ff819722fbdbbe89242b9214": {
       "first_seen": "2026-12-10",
       "id": "topreality:sha1:56b32808b51285ae1a9cf948ab126e6fea85d5e1",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "price_eur": 695000,
       "url": "https://www.topreality.sk/agaty-novy-5-izbovy-rodinny-dom-s-velkou-zahradou-bratislava-dubravka-r9450170.html"
     },
@@ -3976,6 +4004,13 @@
       "price_eur": 160000,
       "url": "https://reality.bazos.sk/inzerat/197134168/predaj-1-izbbyt-34m2-ulplanet-ba-ruzinov.php"
     },
+    "25c85ca85034d562d6431e7e72e823bd8d6e2e47": {
+      "first_seen": "2026-12-23",
+      "id": "nehnutelnosti:JuC8qtIrNxB",
+      "last_seen": "2026-12-23",
+      "price_eur": 179900,
+      "url": "https://www.nehnutelnosti.sk/detail/JuC8qtIrNxB/arvin-and-benet-sarmantny-byt-na-hradnom-kopci-v-blizkosti-horskeho-parku"
+    },
     "25e62997e464c90cc82591830d8fa7ce1de4e688": {
       "first_seen": "2026-08-04",
       "id": "byty:6238266",
@@ -4024,6 +4059,13 @@
       "last_seen": "2026-10-28",
       "price_eur": 219000,
       "url": "https://www.reality.sk/byty/exkluzivne-na-predaj-multifunkcny-nebytovy-priestor-128-m2-v-prievoze/JubULVmh3-4/"
+    },
+    "266751f881b9cf783eb655f2b07bae5b22913123": {
+      "first_seen": "2026-12-23",
+      "id": "nehnutelnosti:JuE4_UrX_kH",
+      "last_seen": "2026-12-23",
+      "price_eur": 363000,
+      "url": "https://www.nehnutelnosti.sk/detail/JuE4_UrX_kH/arvin-and-benet-velkorysy-byt-s-krbom-a-parkovanim-v-sukromnom-dvore"
     },
     "26b3ed50910679d205e3d49597d189ec65ee8e8f": {
       "first_seen": "2026-07-29",
@@ -4140,7 +4182,7 @@
     "27bc7e66f75195754b22b47e666bfd184976040b": {
       "first_seen": "2026-12-22",
       "id": "topreality:sha1:892f7581b3b20562bafb489b228dbbe989ec674b",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "price_eur": 190000,
       "url": "https://www.topreality.sk/predmetom-predaja-je-2-izbovy-byt-dispozicne-zmeneny-na-2-5-izbovy-na-ulici-karola-adlera-bratislava-4-dubravka-r9486607.html"
     },
@@ -4532,7 +4574,7 @@
     "2c1920c0a0d8a7e0fbab36458b5c0e881c1980d8": {
       "first_seen": "2026-12-17",
       "id": "topreality:sha1:9995dd73b4261561c621c68e08b25b5d6b1952bb",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "price_eur": 975,
       "url": "https://www.topreality.sk/obchodny-kancelarsky-priestor-107-m2-na-prizemi-namestie-biely-kriz-bratislava-nove-mesto-r9491683.html"
     },
@@ -4598,6 +4640,13 @@
       "last_seen": "2026-12-22",
       "price_eur": 425000,
       "url": "https://www.nehnutelnosti.sk/detail/JuNKOBFxff4/velkorysy-3-izbovy-byt-s-balkonom-v-projekte-pont"
+    },
+    "2cbb1067bf75eb695c950efeee498ea92c899981": {
+      "first_seen": "2026-12-23",
+      "id": "nehnutelnosti:Jufrf80be-z",
+      "last_seen": "2026-12-23",
+      "price_eur": 159900,
+      "url": "https://www.nehnutelnosti.sk/detail/Jufrf80be-z/2-izbovy-byt-35-m2-s-vyhladom-zariadeny-2-sklady-na-poschodi-podunajske-biskupice"
     },
     "2cbf9ff28a1d44e6abc7a1c73480eca80866c4ab": {
       "first_seen": "2026-09-16",
@@ -4924,7 +4973,7 @@
     "30148b568b4afd9b46a68006e8554736213c8331": {
       "first_seen": "2026-09-15",
       "id": "reality:sha1:7f444648523feff1be70cf1bf09ef99ac36578af",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-23",
       "price_eur": 251000,
       "url": "https://www.reality.sk/byty/2-izb-byt-s-lodziou-a302-zelene-zaluhy-2-vo-vystavbe/Ju3eGxmuzTQ/"
     },
@@ -4983,6 +5032,13 @@
       "last_seen": "2026-11-06",
       "price_eur": 229000,
       "url": "https://reality.bazos.sk/inzerat/197194263/halo-reality-predaj-dvojizbovy-byt-bratislava-nove-mesto.php"
+    },
+    "30c4cb49775b51c69e0ed117acf5beee975a2662": {
+      "first_seen": "2026-12-23",
+      "id": "nehnutelnosti:JuBTflFZ3AT",
+      "last_seen": "2026-12-23",
+      "price_eur": 229000,
+      "url": "https://www.nehnutelnosti.sk/detail/JuBTflFZ3AT/arvin-and-benet-svetly-byt-v-povodnom-stave-v-oblubenej-casti-petrzalky"
     },
     "30cacef52dd51d4809dcb0c057f7dd3d70a3eb7c": {
       "first_seen": "2026-10-09",
@@ -5299,6 +5355,13 @@
       "price_eur": 4916,
       "url": "https://www.reality.sk/byty/valen-jedinecny-4-izbovy-byt-v-projekte-cubicon-s-parkingom/JuV09behM2h/"
     },
+    "33341e29f10c24f862ca0af0a5a9da8b46b51699": {
+      "first_seen": "2026-12-23",
+      "id": "topreality:sha1:861d3c2ce3964e76661ae77ce77ddb1fcfea0be7",
+      "last_seen": "2026-12-23",
+      "price_eur": 234900,
+      "url": "https://www.topreality.sk/vianocna-akcia-zariadeny-2-izbovy-byt-s-loggiou-a-pivnicou-murgasova-ulica-bratislava-stare-mesto-r9465764.html"
+    },
     "335b16ae5fc297d4c6fcc5797679d838de9ed181": {
       "first_seen": "2026-07-16",
       "id": "byty:6179602",
@@ -5375,6 +5438,13 @@
       "last_seen": "2026-12-22",
       "price_eur": 499000,
       "url": "https://www.nehnutelnosti.sk/detail/JuVWqzF5w0Z/art-byt-historicke-centrum-vyhlad-na-hrad"
+    },
+    "3443bf91a9781c1c2dcd1a097a0044f782b25b60": {
+      "first_seen": "2026-12-23",
+      "id": "nehnutelnosti:JuOLAAMwehz",
+      "last_seen": "2026-12-23",
+      "price_eur": 284900,
+      "url": "https://www.nehnutelnosti.sk/detail/JuOLAAMwehz/arvin-and-benet-prijemny-25i-byt-v-oblubenom-projekte-jegeho-alej"
     },
     "344e2003a25aa1ada65acd005c1bf9014b97dc4d": {
       "first_seen": "2026-08-17",
@@ -5887,6 +5957,13 @@
       "price_eur": 312990,
       "url": "https://www.nehnutelnosti.sk/detail/Juldcelzvnm/bav-mlynarovicova-3i-74-m2-nova-kompletna-rekonstrukcia-top-lokalita-chorvatske-rameno"
     },
+    "39311ae0f9f8cb1a859990544b005d762e2ff491": {
+      "first_seen": "2026-12-23",
+      "id": "reality:sha1:ea95e359ff262979a9e26570ab5c14090606b2de",
+      "last_seen": "2026-12-23",
+      "price_eur": 234900,
+      "url": "https://www.reality.sk/byty/velkorysy-svetly-2-izbovy-byt-loggiou-v-ruzinove-cmelikova/JulE2h9q62R/"
+    },
     "393af55402a41c47af5261e4f7fe9d0585a36946": {
       "first_seen": "2026-11-26",
       "id": "topreality:sha1:7e7ba557c76f37056774eebbf097fef51ffa0fb5",
@@ -6155,10 +6232,10 @@
     },
     "3bc10e604d80e9e1898b72699646eaefae93ecb9": {
       "first_seen": "2026-08-26",
-      "id": "bazos:196682349",
-      "last_seen": "2026-10-20",
-      "price_eur": 259900,
-      "url": "https://reality.bazos.sk/inzerat/196682349/rado-4-izb-byt-78-m2-vytah-bodrocka-ul-podunajske-bi.php"
+      "id": "bazos:198780094",
+      "last_seen": "2026-12-23",
+      "price_eur": 244900,
+      "url": "https://reality.bazos.sk/inzerat/198780094/rado-4-izb-byt-78-m2-vytah-bodrocka-ul-podunajske-bi.php"
     },
     "3bf6c96ce250a4d82b6582b9eb26e3062ac7808e": {
       "first_seen": "2026-12-22",
@@ -7101,7 +7178,7 @@
     "44ae0ef117509b03b11f2d9283abf1449fea3dac": {
       "first_seen": "2026-12-10",
       "id": "topreality:sha1:54303e986e73cc2465a37555437f22c4aec6389f",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "price_eur": 374000,
       "url": "https://www.topreality.sk/nidal-predaj-exkluzivny-2-izbovy-byt-v-ikonickom-sky-parku-s-vyhladom-na-bratislavsky-hrad-tovarenska-12-veza-2-r9481036.html"
     },
@@ -7279,6 +7356,13 @@
       "last_seen": "2026-11-25",
       "price_eur": 235000,
       "url": "https://www.reality.sk/byty/priestranny-3-izbovy-byt-s-loggiou-idealny-na-rekonstrukciu-sumracna-ul-ruzinov/JukPZ8j4Bpz/"
+    },
+    "46bbce3ee380e2a29c29bb4c08b82c40e6117ef0": {
+      "first_seen": "2026-12-23",
+      "id": "nehnutelnosti:Ju5S9csxFn_",
+      "last_seen": "2026-12-23",
+      "price_eur": 554000,
+      "url": "https://www.nehnutelnosti.sk/detail/Ju5S9csxFn_/arvin-and-benet-premiovy-dvojpodlazny-byt-na-lukrativnej-adrese-v-starom-meste"
     },
     "46be5ec964c94a46905d502e1e179c481398fe28": {
       "first_seen": "2026-11-19",
@@ -7539,6 +7623,13 @@
       "price_eur": 369196,
       "url": "https://www.byty.sk/6216543/herrys-na-predaj-moderny-1-5-izbovy-apartman-s-vyhladom-na-mesto-v-projekte-metropolis"
     },
+    "494e616f49cf09e13a775cf9731770d544534f06": {
+      "first_seen": "2026-12-23",
+      "id": "nehnutelnosti:JutxgmJVmDR",
+      "last_seen": "2026-12-23",
+      "price_eur": 209000,
+      "url": "https://www.nehnutelnosti.sk/detail/JutxgmJVmDR/15-izbovy-byt-po-rekonstrukcii-so-samostatnou-spalnou-a-balkonom-nove-mesto"
+    },
     "4954dea66bbf5fc17cfbc85651a7b6c6b141d95b": {
       "first_seen": "2026-07-30",
       "id": "byty:6061042",
@@ -7692,6 +7783,13 @@
       "last_seen": "2026-09-20",
       "price_eur": 310000,
       "url": "https://www.topreality.sk/predaj-nebytovy-priestor-87-32m2-rozdeleny-na-byt-a-beauty-salon-na-ruzinovskej-ulici-r9403714.html"
+    },
+    "4b04d18ccb437a08298ebdb83159505d65c5b1b3": {
+      "first_seen": "2026-12-23",
+      "id": "nehnutelnosti:JutRUK5PMji",
+      "last_seen": "2026-12-23",
+      "price_eur": 749000,
+      "url": "https://www.nehnutelnosti.sk/detail/JutRUK5PMji/neibrs-zwirn-1-vynimocny-4-izb-byt-s-dvomi-terasami-kobka-2x-parking-v-garazi"
     },
     "4b08070960a1c87320a34ecfcc2c810b7c5da009": {
       "first_seen": "2026-09-08",
@@ -8340,7 +8438,7 @@
     "4fa988db6ecbe9903efc6e5c9015e3d740a73744": {
       "first_seen": "2026-12-22",
       "id": "nehnutelnosti:JunElBsi-Ry",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "price_eur": 319000,
       "url": "https://www.nehnutelnosti.sk/detail/JunElBsi-Ry/nadstandardny-3-izbovy-byt-s-bazenom-v-novostavbe-agaty-83-m2-dubravka"
     },
@@ -8644,6 +8742,13 @@
       "last_seen": "2026-08-28",
       "price_eur": null,
       "url": "https://www.byty.sk/6069212/rezervovany-ciastocne-zrekonstruovany-a-zariadeny-2i-byt-s-rozlahlou-terasou-a-pivnicou"
+    },
+    "525adac4814e01a7a0821a12dbe6aecf90efa241": {
+      "first_seen": "2026-12-23",
+      "id": "nehnutelnosti:Ju8bukYupMq",
+      "last_seen": "2026-12-23",
+      "price_eur": 249000,
+      "url": "https://www.nehnutelnosti.sk/detail/Ju8bukYupMq/todati-2-izbovy-byt-s-velkorysou-vymerou-a-predzahradkou"
     },
     "525da76d1da34682a14abb207f7f4270264d5d09": {
       "first_seen": "2026-10-27",
@@ -9152,7 +9257,7 @@
     "56292efd1f42d742be08c12035dccb42bac51c86": {
       "first_seen": "2026-11-23",
       "id": "topreality:sha1:5ebf508e4010d20b140ac3efc54d0e25a4d0c3dd",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "price_eur": 955000,
       "url": "https://www.topreality.sk/gravitas-posledna-ponuka-predaj-vily-v-projekte-racianska-perla-1-r9474107.html"
     },
@@ -9663,7 +9768,7 @@
     "5a46b12f63031e70cbd2661792612f2b773ca5e1": {
       "first_seen": "2026-09-15",
       "id": "reality:sha1:ecb270be58a11d1dfd55a107733546edc614bb4e",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-23",
       "price_eur": 790000,
       "url": "https://www.reality.sk/byty/exkluzivny-5-izb-byt-s-rooftop-terasou-a801-zelene-zaluhy-2-vo-vystavbe/JuHzRb4dV-p/"
     },
@@ -9764,6 +9869,13 @@
       "last_seen": "2026-12-23",
       "price_eur": 339000,
       "url": "https://www.nehnutelnosti.sk/detail/JuAhtm3XE0M/4i-zrekonstruovany-byt-na-ulici-farskeho-v-petrzalke"
+    },
+    "5affbb244acbfbd2a46c63815f72bf20eaa7fd50": {
+      "first_seen": "2026-12-23",
+      "id": "nehnutelnosti:JuFnGP2h0gZ",
+      "last_seen": "2026-12-23",
+      "price_eur": 259400,
+      "url": "https://www.nehnutelnosti.sk/detail/JuFnGP2h0gZ/2-izb-byt-s-lodziou-b302-or-zelene-zaluhy"
     },
     "5b13649683c381a0c1c2566a6965f036b7b03e7a": {
       "first_seen": "2026-08-25",
@@ -9940,6 +10052,13 @@
       "price_eur": 395000,
       "url": "https://reality.bazos.sk/inzerat/195618878/predaj-2i-byt-v-developerskom-projekte-zwirn.php"
     },
+    "5ccfce28c425fdc46fa2837f15ab4ff30219052b": {
+      "first_seen": "2026-12-23",
+      "id": "nehnutelnosti:JuI3ypLBjNI",
+      "last_seen": "2026-12-23",
+      "price_eur": 308700,
+      "url": "https://www.nehnutelnosti.sk/detail/JuI3ypLBjNI/kompletne-zrekonstruovany-3i-byt-s-loggiou-na-ostredkoch"
+    },
     "5cd2a31dce0426e9dacafe3c45a53c9df9b3c8b1": {
       "first_seen": "2026-11-02",
       "id": "topreality:sha1:b6fdf52d4f3f935ed8765c1c140df69279a2f3d4",
@@ -9974,6 +10093,13 @@
       "last_seen": "2026-10-04",
       "price_eur": 4711,
       "url": "https://www.reality.sk/byty/herrys-na-predaj-priestranny-2-izbovy-byt-s-loggiou-blizko-auparku/JuxJEKmActv/"
+    },
+    "5d250f180823cf830cc45c0d770df49203df41f2": {
+      "first_seen": "2026-12-23",
+      "id": "nehnutelnosti:JuqXx0gTMkB",
+      "last_seen": "2026-12-23",
+      "price_eur": 249000,
+      "url": "https://www.nehnutelnosti.sk/detail/JuqXx0gTMkB/arvin-and-benet-svetla-vkusne-zariadena-novostavba-s-pivnicou"
     },
     "5d2fecde4d504b4881ec79b86e96a82813e84a0e": {
       "first_seen": "2026-07-14",
@@ -10255,6 +10381,13 @@
       "price_eur": 610,
       "url": "https://www.topreality.sk/svetly-zariadeny-2i-byt-s-lodziou-s-vyhladom-na-hrad-nivy-r9427736.html"
     },
+    "5f7d7591342dac51663cc0e21a2367d4542a3869": {
+      "first_seen": "2026-12-23",
+      "id": "nehnutelnosti:JuoLB5ZOoih",
+      "last_seen": "2026-12-23",
+      "price_eur": 319900,
+      "url": "https://www.nehnutelnosti.sk/detail/JuoLB5ZOoih/bosen-nadstandardny-35-izb-byt-s-potencialom-4-izieb-na-predaj-vrutocka-trnavka-100m2"
+    },
     "5f831e7a9f4207d79b2b397f6d8b03caa821d6c3": {
       "first_seen": "2026-09-06",
       "id": "byty:6186377",
@@ -10510,7 +10643,7 @@
     "6172fc75624a79ad34e8ba1edb645963f15412bb": {
       "first_seen": "2026-12-10",
       "id": "topreality:sha1:02d2a1254300acfa2fee2117643ac78f5fc77e74",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "price_eur": 250,
       "url": "https://www.topreality.sk/4-izb-rodinny-dom-s-prijemnou-atmosferou-na-prenajom-v-senci-r9471520.html"
     },
@@ -10804,7 +10937,7 @@
     "644b6a62abd2c75d4250bb134f95f890547890bc": {
       "first_seen": "2026-12-16",
       "id": "topreality:sha1:3ffb59e897a69dafc470da6fd4a70b11f18835be",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "price_eur": 1560000,
       "url": "https://www.topreality.sk/jedinecny-penthouse-s-panoramatickou-terasou-v-srdci-bratislavy-r9459445.html"
     },
@@ -10884,6 +11017,13 @@
       "last_seen": "2026-11-01",
       "price_eur": 274990,
       "url": "https://reality.bazos.sk/inzerat/197026720/predaj-2-izb-byt-na-ulici-stare-grunty-bratislava.php"
+    },
+    "64e052d999d557c570910ad34b9cb5999149d93d": {
+      "first_seen": "2026-12-23",
+      "id": "nehnutelnosti:JutPYB7Q5xA",
+      "last_seen": "2026-12-23",
+      "price_eur": 387000,
+      "url": "https://www.nehnutelnosti.sk/detail/JutPYB7Q5xA/elegantny-3-izbovy-byt-88m2-v-nadstandardnej-novostavbe-luzna-14-petrzalka"
     },
     "64e2cfd9f3bff3ae815ef1649ccf617ee0a43cbd": {
       "first_seen": "2026-10-09",
@@ -11063,7 +11203,7 @@
     "66aff583402bdc00c31d918a45ca616897086224": {
       "first_seen": "2026-12-10",
       "id": "topreality:sha1:ea103530268b63d7adbbbe45156e2b375dff47f1",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-23",
       "price_eur": 530000,
       "url": "https://www.topreality.sk/nidal-predaj-4-izbovy-rodinny-dom-v-zahorskej-bystrici-r9420058.html"
     },
@@ -11833,7 +11973,7 @@
     "6d3e887d41ab510221e532e10c016245547ce5a4": {
       "first_seen": "2026-10-12",
       "id": "topreality:sha1:6eed4412dbc3be7e21c0291752ebb9fa8343cac0",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-23",
       "price_eur": 287000,
       "url": "https://www.topreality.sk/occam-3-izbovy-byt-po-kompletnej-rekonstrukcii-s-vyhladom-na-kamzik-bratislava-nobelova-r9439187.html"
     },
@@ -11952,7 +12092,7 @@
     "6e5f2331a95ab3d8e61a5c621c4a4f620762e483": {
       "first_seen": "2026-10-24",
       "id": "topreality:sha1:a915a18828f2418644a0d04f8cceade894f8a7a5",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-23",
       "price_eur": 1,
       "url": "https://www.topreality.sk/prenajom-skladovych-a-vyrobnych-priestorov-s-rozlohou-od-565-m2-do-1-206-m2-r8871720.html"
     },
@@ -12498,7 +12638,7 @@
     "7330e514129c4d8b3581acff36578c435e0492fd": {
       "first_seen": "2026-10-24",
       "id": "topreality:sha1:4f6becaf1f87ec854cc051e9d3d7438cae7b4a17",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "price_eur": 190,
       "url": "https://www.topreality.sk/occam-viac-priestoru-pre-rodinny-zivot-5i-dom-so-zahradou-v-miloslavove-r9443051.html"
     },
@@ -12855,7 +12995,7 @@
     "7783721e0bdddf26f12d032208e5425555ab2d5c": {
       "first_seen": "2026-07-06",
       "id": "topreality:sha1:f39325452ef32e60e04267ff8ab5a60175ab5174",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "price_eur": 210,
       "url": "https://www.topreality.sk/predaj-stavebne-pozemky-novy-svet-senec-r9241271.html"
     },
@@ -13489,6 +13629,13 @@
       "price_eur": 188,
       "url": "https://www.topreality.sk/investicny-byt-3kk-s-perfektnym-podorysom-aj-na-prenajom-r9424955.html"
     },
+    "7c45022c591dbdd6634df9972e0042c9104c50b4": {
+      "first_seen": "2026-12-23",
+      "id": "nehnutelnosti:JuWfGcwsbFj",
+      "last_seen": "2026-12-23",
+      "price_eur": 425000,
+      "url": "https://www.nehnutelnosti.sk/detail/JuWfGcwsbFj/arvin-and-benet-moderny-velkometrazny-apartman-ticho-a-zelen"
+    },
     "7c48fc1b13563dc2d1c3b7323c3a38a915e81071": {
       "first_seen": "2026-10-24",
       "id": "topreality:sha1:f18e3574c7a19a5a12cc07f93a341832750d9d25",
@@ -13590,7 +13737,7 @@
     "7d17dabe1f9c180385e4b31e52c5191b8f4811b5": {
       "first_seen": "2026-12-17",
       "id": "bazos:198614649",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-23",
       "price_eur": 229990,
       "url": "https://reality.bazos.sk/inzerat/198614649/3-izbovy-byt-s-lodziou-a-pivnicou-72-m2-ba-karlova-ves.php"
     },
@@ -13653,7 +13800,7 @@
     "7d96684863e070dbd8c81643bdba5a3719cee53a": {
       "first_seen": "2026-10-26",
       "id": "topreality:sha1:074675699ea0712bb4a45077ce3690cc25652e73",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "price_eur": 125000,
       "url": "https://www.topreality.sk/novy-byt-priamo-od-developera-za-bezkonkurencne-vyhodnu-cenu-tomasikovo-r9200935.html"
     },
@@ -14143,7 +14290,7 @@
     "813ae075490488f0edaf6c7132a99dd2f9b43b84": {
       "first_seen": "2026-12-22",
       "id": "nehnutelnosti:JuOI-EphCxD",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "price_eur": 299000,
       "url": "https://www.nehnutelnosti.sk/detail/JuOI-EphCxD/krasny-velkometrazny-2i-byt-57m2-tichy-dvor-top-lokalita-medena-ul"
     },
@@ -15445,7 +15592,7 @@
     "8d8ee07ee254adb900ac9c5e2a29fc6a90441ec8": {
       "first_seen": "2026-11-19",
       "id": "bazos:197689389",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "price_eur": 194990,
       "url": "https://reality.bazos.sk/inzerat/197689389/zrekonstruovany-2-izbovy-byt-v-ba-dubravka-47m2.php"
     },
@@ -16394,6 +16541,13 @@
       "price_eur": 249000,
       "url": "https://www.topreality.sk/rodinny-dom-stvorizbovy-s-velkorysym-zazemim-190-m2-r9402207.html"
     },
+    "95a21034cdedf89e697e88859c7a92dc338b8c26": {
+      "first_seen": "2026-12-23",
+      "id": "nehnutelnosti:Ju-0zrGa9FZ",
+      "last_seen": "2026-12-23",
+      "price_eur": 435900,
+      "url": "https://www.nehnutelnosti.sk/detail/Ju-0zrGa9FZ/4-izb-byt-s-lodziou-b201-or-zelene-zaluhy"
+    },
     "95c066f6083bf0134f927fa14bce436fd415606a": {
       "first_seen": "2026-08-20",
       "id": "topreality:sha1:301ba930135d4de0d9202b48953ab426e3a28f54",
@@ -16484,6 +16638,13 @@
       "last_seen": "2026-10-25",
       "price_eur": 215000,
       "url": "https://www.reality.sk/byty/prikopova-1-i-byt-42-m2-kompletna-rekonstrukcia-elektricka-vytah-tehla-park-jama/JurK9xoPLf-/"
+    },
+    "9671e73625eeb4022c791a7ddfaf5f1a3b363f2f": {
+      "first_seen": "2026-12-23",
+      "id": "topreality:sha1:f6046a23788c56b975a7f35ca04022dbb0350496",
+      "last_seen": "2026-12-23",
+      "price_eur": 211990,
+      "url": "https://www.topreality.sk/prijemna-dvojgarsonka-37-m2-s-priestrannou-loggiou-vo-vyhladavanej-casti-bratislava-petrzalka-namestie-hraniciarov-r9489298.html"
     },
     "9672d7433e9c59d5d1f84523568b3f9d6c5bf61d": {
       "first_seen": "2026-07-06",
@@ -16709,6 +16870,13 @@
       "price_eur": 780000,
       "url": "https://www.topreality.sk/exkluzivny-5-izbovy-byt-146-m2-vlastne-tepelne-cerpadlo-trencianska-ul-bratislava-ruzinov-r9370461.html"
     },
+    "978f22e0beebbb565aa9701e4ebfc55f05bd0e5d": {
+      "first_seen": "2026-12-23",
+      "id": "nehnutelnosti:Ju-LmNaxcW7",
+      "last_seen": "2026-12-23",
+      "price_eur": 299000,
+      "url": "https://www.nehnutelnosti.sk/detail/Ju-LmNaxcW7/arvin-and-benet-luxusna-novostavba-v-ziadanej-casti-ruzinova"
+    },
     "97a8cbb00d8ca0b3070da97b61b537840523b07c": {
       "first_seen": "2026-07-05",
       "id": "reality:sha1:5e0a90f386280673e7ac5d31427a5b7d0ac58dc8",
@@ -16795,10 +16963,10 @@
     },
     "98788a20504059894eaec0e08ec48e6a517770bf": {
       "first_seen": "2026-07-10",
-      "id": "reality:sha1:bad1e49697934ebfcd943a552987356b24ac8b2f",
+      "id": "reality:sha1:5c7c2a1b6259995bbf26dfeba7aec59a96d8e70a",
       "last_seen": "2026-12-23",
-      "price_eur": 269990,
-      "url": "https://www.reality.sk/byty/svetly-3-izbovy-byt-po-kompletnej-rekonstrukcii-s-loggiou-do-parcika-romanova-petrzalka/JupPwF6OnXX/"
+      "price_eur": 299990,
+      "url": "https://www.reality.sk/byty/zlava-5-000-ba-petrzalka-rovniankova-krasny-zrekonstruovany-a-zariadeny-3i-byt-s-klimatizaciou-72m2-loggia/Juj5lbv8rem/"
     },
     "9892e94c3013722894d1e5bce31edb15ad0a28f9": {
       "first_seen": "2026-08-30",
@@ -17184,6 +17352,13 @@
       "last_seen": "2026-09-23",
       "price_eur": 280000,
       "url": "https://reality.bazos.sk/inzerat/195808357/2-izbovy-byt-v-slnecniciach-bratislava-petrzalka.php"
+    },
+    "9cafcdbe838399a5f162c462e6527f61ba21a74a": {
+      "first_seen": "2026-12-23",
+      "id": "nehnutelnosti:JuOYemo01uB",
+      "last_seen": "2026-12-23",
+      "price_eur": 225000,
+      "url": "https://www.nehnutelnosti.sk/detail/JuOYemo01uB/2-izbovy-byt-odborarska-ba-nove-mesto"
     },
     "9cbea24aaeffda1c0f1513b1e1f54ef19040aa93": {
       "first_seen": "2026-09-07",
@@ -18984,6 +19159,13 @@
       "price_eur": 185,
       "url": "https://www.topreality.sk/prenajom-luxusny-2-izbovy-byt-57-m2-terasa-30-m2-s-vyhladom-na-dunaj-garaz-zuckermandel-stare-mesto-r9473360.html"
     },
+    "abbd9c1bc906974949496730385da530d9395eb2": {
+      "first_seen": "2026-12-23",
+      "id": "nehnutelnosti:JuW_UlbnaGS",
+      "last_seen": "2026-12-23",
+      "price_eur": 289000,
+      "url": "https://www.nehnutelnosti.sk/detail/JuW_UlbnaGS/arvin-and-benet-dizajnovy-byt-v-oblubenom-projekte-uniq"
+    },
     "abdf3d25b12e206e27f5ce93b1e9742aa659a623": {
       "first_seen": "2026-07-29",
       "id": "bazos:198520595",
@@ -19252,10 +19434,10 @@
     },
     "ae2852d18764e0868add78846a75c5fec8d37669": {
       "first_seen": "2026-12-11",
-      "id": "bazos:198391714",
-      "last_seen": "2026-12-11",
+      "id": "bazos:198779951",
+      "last_seen": "2026-12-23",
       "price_eur": 230000,
-      "url": "https://reality.bazos.sk/inzerat/198391714/rado-investicny-2i-byt-s-najomcom-petrzalka.php"
+      "url": "https://reality.bazos.sk/inzerat/198779951/rado-investicny-2i-byt-s-najomcom-petrzalka.php"
     },
     "ae292cffff1e109ed0175e61d3de97df326b7369": {
       "first_seen": "2026-09-12",
@@ -19620,6 +19802,13 @@
       "last_seen": "2026-11-02",
       "price_eur": 339900,
       "url": "https://www.topreality.sk/3-izbovy-domcek-v-novostavbe-58-5-m2-pozemok-250-m2-terasa-2-parkovanie-bernolakovo-r9454969.html"
+    },
+    "b15643465f3607a261a80c69e1cda1e682f7b622": {
+      "first_seen": "2026-12-23",
+      "id": "nehnutelnosti:JuFxx6T0xSF",
+      "last_seen": "2026-12-23",
+      "price_eur": 499000,
+      "url": "https://www.nehnutelnosti.sk/detail/JuFxx6T0xSF/arvin-and-benet-vynimocny-byt-po-kompletnej-rekonstrukcii-v-centre-mesta-s-carovnym-vyhladom-na-dunaj"
     },
     "b1595d97d7dccc02800f7539338e2acce08cdd82": {
       "first_seen": "2026-10-27",
@@ -20289,7 +20478,7 @@
     "b831433a712d442ebf945dbba8d3ff1efb3f15a0": {
       "first_seen": "2026-12-17",
       "id": "topreality:sha1:337c60208d63e02b39b3de0903479b5af4a1be44",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "price_eur": 225000,
       "url": "https://www.topreality.sk/2-izbovy-byt-odborarska-ba-nove-mesto-r9409550.html"
     },
@@ -20355,6 +20544,13 @@
       "last_seen": "2026-08-27",
       "price_eur": 260000,
       "url": "https://reality.bazos.sk/inzerat/194942214/4-izbovy-byt-na-sekurisovej-ulici.php"
+    },
+    "b899dff3d5527a75d7f976c619fecff5067402af": {
+      "first_seen": "2026-12-23",
+      "id": "nehnutelnosti:JupvUCNw97T",
+      "last_seen": "2026-12-23",
+      "price_eur": 362000,
+      "url": "https://www.nehnutelnosti.sk/detail/JupvUCNw97T/3-izb-byt-s-lodziou-a201-or-zelene-zaluhy"
     },
     "b8a6e701ced3c483e04a9a6aa169bba971fa2017": {
       "first_seen": "2026-09-29",
@@ -20498,10 +20694,10 @@
     },
     "b99572c4d5e9b4f888e6475023eabc9e3ddb48f8": {
       "first_seen": "2026-10-12",
-      "id": "reality:sha1:018faf7cb69b3e7430f8e5a9328b10a3ac192ae7",
-      "last_seen": "2026-10-21",
-      "price_eur": 659900,
-      "url": "https://www.reality.sk/byty/nadcasovy-3-izbovy-byt-s-premiovym-standardom-vydrica/JugJAFWNobq/"
+      "id": "reality:sha1:376db542a28a8ceade0048029f16f745571c0de8",
+      "last_seen": "2026-12-23",
+      "price_eur": 639900,
+      "url": "https://www.reality.sk/byty/3-izbovy-byt-v-projekte-vydrica-s-okamzitym-nastahovanim/JugJAFWNobq/"
     },
     "b9abd131c16fc50b3040898f6dee026fdfb678b5": {
       "first_seen": "2026-11-07",
@@ -21241,7 +21437,7 @@
     "c08d6ad4bd0fdcb06953bf65c002c0eb5cce8aca": {
       "first_seen": "2026-11-19",
       "id": "reality:sha1:7869f70448c9ffb73a7bd263374414f97adbe658",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-23",
       "price_eur": 169859,
       "url": "https://www.reality.sk/byty/ceresne-etapa-up-predaj-1i-apartmanu-dokoncenie-2027/JuO4OkWO66G/"
     },
@@ -21472,7 +21668,7 @@
     "c2aafca0f7e327d434eb57f38edd04818a69b874": {
       "first_seen": "2026-07-14",
       "id": "reality:sha1:2302025ed0ab752d8cb93a02d4ab539f7b468b80",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-23",
       "price_eur": 169859,
       "url": "https://www.reality.sk/byty/slnecny-1-izbovy-apartman-s610-s-vyhladom-na-lesopark-sitina/JupetH3uSJj/"
     },
@@ -22228,7 +22424,7 @@
     "c9c673128ad7bf8f4a5d5f209556a377e0827469": {
       "first_seen": "2026-08-14",
       "id": "topreality:sha1:916ccddd1d0dee7e07bb5862a41cfc005952293c",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-23",
       "price_eur": 149000,
       "url": "https://www.topreality.sk/pozemok-702-m2-v-zelenej-atraktivnej-lokalite-nad-racou-r9400267.html"
     },
@@ -22297,10 +22493,10 @@
     },
     "ca44419cbdde55713d2c69f6687da52e4036d811": {
       "first_seen": "2026-09-25",
-      "id": "bazos:198050586",
-      "last_seen": "2026-12-01",
+      "id": "bazos:198780038",
+      "last_seen": "2026-12-23",
       "price_eur": 334100,
-      "url": "https://reality.bazos.sk/inzerat/198050586/rado-2-izbovy-byt-65-m-greencorner-bratislava-nove-m.php"
+      "url": "https://reality.bazos.sk/inzerat/198780038/rado-2-izbovy-byt-65-m-greencorner-bratislava-nove-m.php"
     },
     "ca549ee2add4cc49d60bb72a2538a8b40366ef1f": {
       "first_seen": "2026-12-07",
@@ -22939,6 +23135,13 @@
       "price_eur": 239000,
       "url": "https://www.byty.sk/6205757/na-predaj-2-izbovy-byt-v-petrzalke-na-ulici-a-gwerkovej"
     },
+    "d1367a70991a063f02e7a8960dc5a325d7ca47e4": {
+      "first_seen": "2026-12-23",
+      "id": "nehnutelnosti:JuUwjX3_Xpj",
+      "last_seen": "2026-12-23",
+      "price_eur": 261050,
+      "url": "https://www.nehnutelnosti.sk/detail/JuUwjX3_Xpj/arvin-and-benet-priestranny-byt-s-balkonom-a-garazovym-statim-v-novom-meste"
+    },
     "d1558f3dc8f5b9c3c19828df1759433fdcb60aaa": {
       "first_seen": "2026-10-08",
       "id": "reality:sha1:01d35d522f2df7960882aa724bf48bd70af0f128",
@@ -23054,7 +23257,7 @@
     "d1f95c5df9ee640d8eac78c29b9ac34fa705d841": {
       "first_seen": "2026-12-22",
       "id": "nehnutelnosti:Jue-LC_kpYs",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "price_eur": 580000,
       "url": "https://www.nehnutelnosti.sk/detail/Jue-LC_kpYs/nadstandardny-3-izbovy-byt-s-terasou-v-premiovej-novostavbe-rezidencia-blumental-v-starom-meste"
     },
@@ -23338,6 +23541,13 @@
       "price_eur": 700000,
       "url": "https://www.topreality.sk/byvanie-nad-mestom-stavebny-pozemok-s-panoramatickym-vyhladom-lukrativna-adresa-v-karlovej-vsi-so-sietami-na-pozemku-bratislava-r9441568.html"
     },
+    "d4bcc5895034eb5b05a4f24d088d18581e506062": {
+      "first_seen": "2026-12-23",
+      "id": "nehnutelnosti:JuROZ7w2-xA",
+      "last_seen": "2026-12-23",
+      "price_eur": 309900,
+      "url": "https://www.nehnutelnosti.sk/detail/JuROZ7w2-xA/bosen-moderny-3-izbovy-zariadeny-byt-v-novostavbe-dubravka"
+    },
     "d51267c0ecc125347420e1410f5ab35ad9c38297": {
       "first_seen": "2026-07-10",
       "id": "reality:sha1:4b0e7bd63bfec0b6f9e6183a98f807a6e7b5a890",
@@ -23400,6 +23610,13 @@
       "last_seen": "2026-09-27",
       "price_eur": 170000,
       "url": "https://www.topreality.sk/predaj-4-izbovy-rodinny-dom-1-929-m2-pozemok-drahovce-r9404746.html"
+    },
+    "d62244970173cfd4008053821b66cda280b844ad": {
+      "first_seen": "2026-12-23",
+      "id": "nehnutelnosti:Juy2dampCpt",
+      "last_seen": "2026-12-23",
+      "price_eur": 269000,
+      "url": "https://www.nehnutelnosti.sk/detail/Juy2dampCpt/arvin-and-benet-moderny-kompletne-obnoveny-byt-s-vyhladom-do-zeleneho-v-oblubenej-casti-noveho-mesta"
     },
     "d6231bba685658085737ae5cefced77b904f86ed": {
       "first_seen": "2026-12-22",
@@ -23648,10 +23865,10 @@
     },
     "d87648095140e615d305c22f2021e57eea8390ef": {
       "first_seen": "2026-07-20",
-      "id": "reality:sha1:c5cdfdd049670c261bb7d4b468ee5af6f6d442fa",
+      "id": "reality:sha1:dc3d93d38d0dbca7b3cc1281d7ff712151c33492",
       "last_seen": "2026-12-23",
       "price_eur": 262900,
-      "url": "https://www.reality.sk/byty/atraktivny-novo-zrekonstruovany-4-izbovy-byt-zitavska-82-m2/Ju6nOYql0K3/"
+      "url": "https://www.reality.sk/byty/atraktivny-novo-zrekonstruovany-4-izb-byt-zitavska-82-m2/Juy_u-Rxivw/"
     },
     "d87ad964db01847922333e7d35295e96a5295e31": {
       "first_seen": "2026-07-29",
@@ -23739,10 +23956,10 @@
     },
     "d91cff65c85c20d0cef40020d2fb832553676745": {
       "first_seen": "2026-07-09",
-      "id": "reality:sha1:414360a83846a02724113baa7ad22a8e83ec9cf1",
+      "id": "reality:sha1:efa85647ac4c36d79f05de6b15b0c97e817e2425",
       "last_seen": "2026-12-23",
-      "price_eur": 299000,
-      "url": "https://www.reality.sk/byty/nadherny-priestranny-2i-byt-57m2-tichy-dvor-top-lokalita-medena-ul/JuOI-EphCxD/"
+      "price_eur": 239000,
+      "url": "https://www.reality.sk/byty/2-izbovy-byt-57m2-s-predzahradkou-90m2-v-pokojnej-casti-devinskej-novej-vsi-lubovnikova-ul/Juz4XRqEelG/"
     },
     "d92299d47153a1c07477885a333f639f3b8fcba2": {
       "first_seen": "2026-12-22",
@@ -23817,7 +24034,7 @@
     "d993dd77e3af22fcce110562e8f72e49a25173c7": {
       "first_seen": "2026-12-04",
       "id": "reality:sha1:ee0ce6d1831f89f5cd0c3ffd321395322aa0ba43",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-23",
       "price_eur": 262984,
       "url": "https://www.reality.sk/byty/ceresne-etapa-up-predaj-2i-apartmanu-dokoncenie-2027/Juz-nCed12Y/"
     },
@@ -24037,6 +24254,13 @@
       "last_seen": "2026-11-23",
       "price_eur": 535000,
       "url": "https://www.reality.sk/byty/herrys-na-predaj-3-izbovy-byt-na-hradnom-kopci-v-projekte-aura-slavicie-udolie/JuaNcreW8Lk/"
+    },
+    "db606c93880f86223dfb2961405a5ce0cd388937": {
+      "first_seen": "2026-12-23",
+      "id": "nehnutelnosti:JuH2I3VQMf9",
+      "last_seen": "2026-12-23",
+      "price_eur": null,
+      "url": "https://www.nehnutelnosti.sk/detail/JuH2I3VQMf9/arvin-and-benet-exkluzivny-byt-s-tromi-garazovymi-statiami-pre-velmi-narocneho-klienta"
     },
     "db6a01edf3073b130967117f1c9d4807794db0c6": {
       "first_seen": "2026-07-22",
@@ -24412,8 +24636,8 @@
     "de27fd7aa36480f1feccd434eae7f90368b41e74": {
       "first_seen": "2026-11-23",
       "id": "reality:sha1:df9b39af4f29d1e48f34f8c93e1f8db1525f5403",
-      "last_seen": "2026-12-18",
-      "price_eur": 549000,
+      "last_seen": "2026-12-23",
+      "price_eur": 539000,
       "url": "https://www.reality.sk/byty/exkluzivny-dizajnovo-zariadeny-3-izb-byt-sky-park-veza-i/JuauzIYlYWz/"
     },
     "de582285c56d6c9e542446860e26ec42be105d70": {
@@ -24426,7 +24650,7 @@
     "de8684772ee99ebe12896b0344abd2b348ae4b6a": {
       "first_seen": "2026-09-15",
       "id": "reality:sha1:dda4a863a8e684d056b514aa27493da31e71f4f7",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-23",
       "price_eur": 435900,
       "url": "https://www.reality.sk/byty/4-izb-byt-s-lodziou-b201-zelene-zaluhy-2-vo-vystavbe/Ju-0zrGa9FZ/"
     },
@@ -24499,6 +24723,13 @@
       "last_seen": "2026-12-07",
       "price_eur": 279900,
       "url": "https://reality.bazos.sk/inzerat/198236469/predaj-priestranny-4-izbovy-byt-s-2-kupelnami-hlavacikova.php"
+    },
+    "df3bc45bfbda177abf7bd5bde50675526be8f077": {
+      "first_seen": "2026-12-23",
+      "id": "nehnutelnosti:JuwLR6MUpLK",
+      "last_seen": "2026-12-23",
+      "price_eur": 239000,
+      "url": "https://www.nehnutelnosti.sk/detail/JuwLR6MUpLK/krasny-2-izbovy-byt-v-novostavbe-s-loggiou-a-s-parkovacim-miestom-v-dnv"
     },
     "df60ae5637df10521b4489a0d7e236dd4b152e84": {
       "first_seen": "2026-12-16",
@@ -24660,6 +24891,13 @@
       "last_seen": "2026-10-13",
       "price_eur": 4138,
       "url": "https://www.reality.sk/byty/predaj-utulny-3-izbovy-byt-po-kompletnej-prerabke-studenohorska-ulica/Ju0Obxe6Qbd/"
+    },
+    "e0f1ad64f7a5e9a81d6dc11b4f6b0f1ffe066c07": {
+      "first_seen": "2026-12-23",
+      "id": "nehnutelnosti:Ju3eGxmuzTQ",
+      "last_seen": "2026-12-23",
+      "price_eur": 251000,
+      "url": "https://www.nehnutelnosti.sk/detail/Ju3eGxmuzTQ/2-izb-byt-s-lodziou-a302-or-zelene-zaluhy"
     },
     "e0f95c68f411e6139ebaf9be4039e2eded7a8a9a": {
       "first_seen": "2026-10-23",
@@ -25697,6 +25935,13 @@
       "price_eur": 200,
       "url": "https://www.topreality.sk/priestranny-3-izbovy-byt-na-prenajom-kollarovo-nam-bratislava-r9400139.html"
     },
+    "ea6757e1057d8f6d6d0ff40bf9923489112a0a8c": {
+      "first_seen": "2026-12-23",
+      "id": "nehnutelnosti:JucLu9_KV1T",
+      "last_seen": "2026-12-23",
+      "price_eur": 585000,
+      "url": "https://www.nehnutelnosti.sk/detail/JucLu9_KV1T/arvin-and-benet-nadstandardny-velkometrazny-byt-v-srdci-stareho-mesta"
+    },
     "ea67f9681d26b03c9df399092a43379099262c99": {
       "first_seen": "2026-10-06",
       "id": "byty:6153279",
@@ -26222,6 +26467,13 @@
       "price_eur": 183000,
       "url": "https://www.byty.sk/6211394/utulny-byt-v-zateplenom-dome-v-srdci-lamaca"
     },
+    "ef623c04cb29377f01c44c701e8427486f7dd593": {
+      "first_seen": "2026-12-23",
+      "id": "nehnutelnosti:JuiuBG3vsuL",
+      "last_seen": "2026-12-23",
+      "price_eur": 599000,
+      "url": "https://www.nehnutelnosti.sk/detail/JuiuBG3vsuL/4-izbovy-byt-v-ligete-na-predaj-bratislava-petrzalka"
+    },
     "ef63bb83f546ba992519eceae914527a80ca372f": {
       "first_seen": "2026-07-05",
       "id": "bazos:195545132",
@@ -26512,7 +26764,7 @@
     "f143bec749a5dbb806784abfc81512242d892dcc": {
       "first_seen": "2026-09-15",
       "id": "reality:sha1:787560d61c3d5dc0592a5c8011c53b07eb373301",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-23",
       "price_eur": 362000,
       "url": "https://www.reality.sk/byty/3-izb-byt-s-lodziou-a301-zelene-zaluhy-2-vo-vystavbe/JupvUCNw97T/"
     },
@@ -27975,7 +28227,7 @@
     "fe650fd154b3e9fbad4c2abf363f708c72976cd9": {
       "first_seen": "2026-11-21",
       "id": "topreality:sha1:575f7aea1b96c798eeb0d27faa2be917ad9d8ca2",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "price_eur": 749000,
       "url": "https://www.topreality.sk/horsky-chalet-na-kohutke-donovaly-privatny-wellness-garaz-nizke-tatry-investicna-nehnutelnost-znizena-cena-r9466402.html"
     },
@@ -28083,6 +28335,13 @@
       "last_seen": "2026-12-09",
       "price_eur": 189000,
       "url": "https://www.topreality.sk/zrekonstruovany-1-5-izbovy-byt-s-klimatizaciou-petrzalka-osuskeho-r9453471.html"
+    },
+    "ff7e0c8a0e9d6afb272dd530cfb38320c16b5078": {
+      "first_seen": "2026-12-23",
+      "id": "nehnutelnosti:Ju1z7A6OLQx",
+      "last_seen": "2026-12-23",
+      "price_eur": 535800,
+      "url": "https://www.nehnutelnosti.sk/detail/Ju1z7A6OLQx/arvin-and-benet-mestsky-byt-idealny-ako-rodinne-byvanie-na-prestiznej-adrese"
     },
     "ff864a5c0ad723e217bbcd1f52da7bbea96d060a": {
       "first_seen": "2026-09-16",
@@ -44003,7 +44262,7 @@
     "bazos:197689389": {
       "first_seen": "2026-11-19",
       "hash": "054a188aaa75a9cf21fd033f5f6a93d4a9ce0646",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "price_eur": 194990,
       "url": "https://reality.bazos.sk/inzerat/197689389/zrekonstruovany-2-izbovy-byt-v-ba-dubravka-47m2.php"
     },
@@ -49927,7 +50186,7 @@
     "bazos:198614649": {
       "first_seen": "2026-12-17",
       "hash": "d24539e68f2667214e60dce555861bcce1cd6523",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-23",
       "price_eur": 229990,
       "url": "https://reality.bazos.sk/inzerat/198614649/3-izbovy-byt-s-lodziou-a-pivnicou-72-m2-ba-karlova-ves.php"
     },
@@ -50749,6 +51008,55 @@
       "last_seen": "2026-12-23",
       "price_eur": 199000,
       "url": "https://reality.bazos.sk/inzerat/198764537/na-predaj-byt-2-izbovy-byt-s-loggiou-pri-chorvatskom-ramene.php"
+    },
+    "bazos:198773865": {
+      "first_seen": "2026-12-23",
+      "hash": "b1d9984c9a10a393e1f8e8cbab373b17de41ee9d",
+      "last_seen": "2026-12-23",
+      "price_eur": 152500,
+      "url": "https://reality.bazos.sk/inzerat/198773865/krasny-priestranny-2-izbovy-tehlovy-byt-s-balkonom-pod-so.php"
+    },
+    "bazos:198777825": {
+      "first_seen": "2026-12-23",
+      "hash": "feae89f29e2713ed45bae760bf8155fd9911cd6c",
+      "last_seen": "2026-12-23",
+      "price_eur": 230000,
+      "url": "https://reality.bazos.sk/inzerat/198777825/all-inclusive-na-predaj-3-izb-byt-s-balkonom-ba-dev-n.php"
+    },
+    "bazos:198778578": {
+      "first_seen": "2026-12-23",
+      "hash": "2618bed0fa50d87b031fbad2b2f76c3206b1490f",
+      "last_seen": "2026-12-23",
+      "price_eur": 320000,
+      "url": "https://reality.bazos.sk/inzerat/198778578/hladame-na-kupu-2-izbovy-byt-stein-bazova-ulica.php"
+    },
+    "bazos:198779951": {
+      "first_seen": "2026-12-11",
+      "hash": "23f4a71f7e9336601d2e3c52b982a3029787b70e",
+      "last_seen": "2026-12-23",
+      "price_eur": 230000,
+      "url": "https://reality.bazos.sk/inzerat/198779951/rado-investicny-2i-byt-s-najomcom-petrzalka.php"
+    },
+    "bazos:198779960": {
+      "first_seen": "2026-12-11",
+      "hash": "77b1d472de597a5c1e55727a769b5e7b8213879d",
+      "last_seen": "2026-12-23",
+      "price_eur": 232000,
+      "url": "https://reality.bazos.sk/inzerat/198779960/rado-2i-byt-s-balkonom-45-m-septimo-petrzalka.php"
+    },
+    "bazos:198780038": {
+      "first_seen": "2026-09-25",
+      "hash": "ff62fea16dddf30ba6d1ec9638105601c347f0bc",
+      "last_seen": "2026-12-23",
+      "price_eur": 334100,
+      "url": "https://reality.bazos.sk/inzerat/198780038/rado-2-izbovy-byt-65-m-greencorner-bratislava-nove-m.php"
+    },
+    "bazos:198780094": {
+      "first_seen": "2026-08-26",
+      "hash": "85f6b096ead3c7369093da890b41dadc2f264fba",
+      "last_seen": "2026-12-23",
+      "price_eur": 244900,
+      "url": "https://reality.bazos.sk/inzerat/198780094/rado-4-izb-byt-78-m2-vytah-bodrocka-ul-podunajske-bi.php"
     },
     "byty:5026872": {
       "first_seen": "2026-09-29",
@@ -55819,6 +56127,20 @@
       "reported_price": null,
       "url": "https://www.byty.sk/6245234/az-property-ponukame-na-predaj-pekny-priestranny-4-izbovy-byt-s-lodziou-na-belinskeho-ulici-na-zaci"
     },
+    "nehnutelnosti:Ju-0zrGa9FZ": {
+      "first_seen": "2026-12-23",
+      "hash": "438db4b747ab70a38068731d393c093f227921fe",
+      "last_seen": "2026-12-23",
+      "price_eur": 435900,
+      "url": "https://www.nehnutelnosti.sk/detail/Ju-0zrGa9FZ/4-izb-byt-s-lodziou-b201-or-zelene-zaluhy"
+    },
+    "nehnutelnosti:Ju-LmNaxcW7": {
+      "first_seen": "2026-12-23",
+      "hash": "08565c524a8321b6e4cd235685c2b71cfa2f411a",
+      "last_seen": "2026-12-23",
+      "price_eur": 299000,
+      "url": "https://www.nehnutelnosti.sk/detail/Ju-LmNaxcW7/arvin-and-benet-luxusna-novostavba-v-ziadanej-casti-ruzinova"
+    },
     "nehnutelnosti:Ju-oniipsae": {
       "first_seen": "2026-12-22",
       "hash": "5a94ed2d733f6be3d1e86c2f8e53d39614643941",
@@ -55903,6 +56225,14 @@
       "price_eur": 680000,
       "url": "https://www.nehnutelnosti.sk/detail/Ju1_I_mb_QV/rivers-na-predaj-4-izbovy-byt-s-vyhladom-na-hrad-panorama-city"
     },
+    "nehnutelnosti:Ju1z7A6OLQx": {
+      "first_seen": "2026-12-23",
+      "hash": "1b27e1cf04a192b6ee6a9f3e1b4b5a4b3ffcd60c",
+      "last_seen": "2026-12-23",
+      "price_eur": 535800,
+      "reported_price": 535800,
+      "url": "https://www.nehnutelnosti.sk/detail/Ju1z7A6OLQx/arvin-and-benet-mestsky-byt-idealny-ako-rodinne-byvanie-na-prestiznej-adrese"
+    },
     "nehnutelnosti:Ju27Juf7v1s": {
       "first_seen": "2026-12-22",
       "hash": "cc84f67c4c27030ba8eed35ed84615a5c85c5465",
@@ -55944,6 +56274,13 @@
       "last_seen": "2026-12-22",
       "price_eur": 479990,
       "url": "https://www.nehnutelnosti.sk/detail/Ju3aarFflrh/bosen-zariadeny-4-izbovy-byt-vila-sandberg-dnv"
+    },
+    "nehnutelnosti:Ju3eGxmuzTQ": {
+      "first_seen": "2026-12-23",
+      "hash": "c47515b83944b7f9a66d50ffc99381d1015c146c",
+      "last_seen": "2026-12-23",
+      "price_eur": 251000,
+      "url": "https://www.nehnutelnosti.sk/detail/Ju3eGxmuzTQ/2-izb-byt-s-lodziou-a302-or-zelene-zaluhy"
     },
     "nehnutelnosti:Ju3zlHMK_K5": {
       "first_seen": "2026-12-22",
@@ -56001,6 +56338,13 @@
       "price_eur": 174676,
       "url": "https://www.nehnutelnosti.sk/detail/Ju5B6d8o5hM/saratovska-22"
     },
+    "nehnutelnosti:Ju5S9csxFn_": {
+      "first_seen": "2026-12-23",
+      "hash": "4edb8d4ecc4a813e0bb67c31ba9d8f9382ac9146",
+      "last_seen": "2026-12-23",
+      "price_eur": 554000,
+      "url": "https://www.nehnutelnosti.sk/detail/Ju5S9csxFn_/arvin-and-benet-premiovy-dvojpodlazny-byt-na-lukrativnej-adrese-v-starom-meste"
+    },
     "nehnutelnosti:Ju7-mw3tQ7Y": {
       "first_seen": "2026-12-22",
       "hash": "a8bcc1eb49fddc4a2221dbe2323264a8ad8ac6ab",
@@ -56036,6 +56380,13 @@
       "last_seen": "2026-12-23",
       "price_eur": 434990,
       "url": "https://www.nehnutelnosti.sk/detail/Ju7rnjdCPmU/ba-dubravka-villa-rustica-luxusny-4i-byt-v-novostavbe-2x-balkon-loggia-2x-garazove-statie"
+    },
+    "nehnutelnosti:Ju8bukYupMq": {
+      "first_seen": "2026-12-23",
+      "hash": "d7b977a9bfb89e27cfd66df5c00abc064c364097",
+      "last_seen": "2026-12-23",
+      "price_eur": 249000,
+      "url": "https://www.nehnutelnosti.sk/detail/Ju8bukYupMq/todati-2-izbovy-byt-s-velkorysou-vymerou-a-predzahradkou"
     },
     "nehnutelnosti:Ju9H9F_2MYe": {
       "first_seen": "2026-12-22",
@@ -56079,12 +56430,26 @@
       "price_eur": 294000,
       "url": "https://www.nehnutelnosti.sk/detail/JuB4pVpZ4mD/klimatizovany-2-izbovy-byt-so-zahradou-87-m2-terasou-a-parkovanim-ruzinov"
     },
+    "nehnutelnosti:JuBTflFZ3AT": {
+      "first_seen": "2026-12-23",
+      "hash": "d63250262bc06821f7da1c1c549ed1b85c4dd007",
+      "last_seen": "2026-12-23",
+      "price_eur": 229000,
+      "url": "https://www.nehnutelnosti.sk/detail/JuBTflFZ3AT/arvin-and-benet-svetly-byt-v-povodnom-stave-v-oblubenej-casti-petrzalky"
+    },
     "nehnutelnosti:JuBzuQWphyk": {
       "first_seen": "2026-12-22",
       "hash": "b76ee625d4e0923934008d0470a478cccfa28a83",
       "last_seen": "2026-12-22",
       "price_eur": 279900,
       "url": "https://www.nehnutelnosti.sk/detail/JuBzuQWphyk/novozrekonstruovany-3-izbovy-byt-na-zaciatku-petrzalky"
+    },
+    "nehnutelnosti:JuC8qtIrNxB": {
+      "first_seen": "2026-12-23",
+      "hash": "fac9ed2230a9ac4fd0393441541dcf09627e8a91",
+      "last_seen": "2026-12-23",
+      "price_eur": 179900,
+      "url": "https://www.nehnutelnosti.sk/detail/JuC8qtIrNxB/arvin-and-benet-sarmantny-byt-na-hradnom-kopci-v-blizkosti-horskeho-parku"
     },
     "nehnutelnosti:JuCpsuOFdiq": {
       "first_seen": "2026-12-22",
@@ -56135,6 +56500,13 @@
       "price_eur": 399000,
       "url": "https://www.nehnutelnosti.sk/detail/JuDmiJSrljOQ/pod-vinicami-3izbove-byty-v-nadstandardnej-boutique-rezidencii"
     },
+    "nehnutelnosti:JuE4_UrX_kH": {
+      "first_seen": "2026-12-23",
+      "hash": "41afca282b1fe58efe8cd0ca0b90cc2c571b2b01",
+      "last_seen": "2026-12-23",
+      "price_eur": 363000,
+      "url": "https://www.nehnutelnosti.sk/detail/JuE4_UrX_kH/arvin-and-benet-velkorysy-byt-s-krbom-a-parkovanim-v-sukromnom-dvore"
+    },
     "nehnutelnosti:JuED-pJlr_-": {
       "first_seen": "2026-12-22",
       "hash": "ad77a9229c78b04b5b236ec6b3710516ab3b5a02",
@@ -56170,6 +56542,20 @@
       "price_eur": 258900,
       "url": "https://www.nehnutelnosti.sk/detail/JuFm43s2u-T/3-izbovy-byt-s-loggiou-jungmannova-ulica-zaciatok-petrzalky"
     },
+    "nehnutelnosti:JuFnGP2h0gZ": {
+      "first_seen": "2026-12-23",
+      "hash": "aace809c466a3462f925d1424301452623a81ddc",
+      "last_seen": "2026-12-23",
+      "price_eur": 259400,
+      "url": "https://www.nehnutelnosti.sk/detail/JuFnGP2h0gZ/2-izb-byt-s-lodziou-b302-or-zelene-zaluhy"
+    },
+    "nehnutelnosti:JuFxx6T0xSF": {
+      "first_seen": "2026-12-23",
+      "hash": "52b7476957d1b5cc9db76a646af1c065d01d0b41",
+      "last_seen": "2026-12-23",
+      "price_eur": 499000,
+      "url": "https://www.nehnutelnosti.sk/detail/JuFxx6T0xSF/arvin-and-benet-vynimocny-byt-po-kompletnej-rekonstrukcii-v-centre-mesta-s-carovnym-vyhladom-na-dunaj"
+    },
     "nehnutelnosti:JuGAZCOCVxi": {
       "first_seen": "2026-12-22",
       "hash": "3accc6243b1a7b291e7496d8b426d5489ca4a91d",
@@ -56199,12 +56585,34 @@
       "price_eur": 480389,
       "url": "https://www.nehnutelnosti.sk/detail/JuGk8y6jUZH/herrys-na-predaj-3-izbovy-byt-v-novom-projekte-nox-residenceandliving"
     },
+    "nehnutelnosti:JuH2I3VQMf9": {
+      "first_seen": "2026-12-23",
+      "hash": "283bfca4dfed8feda47da4f2c8b1dbe7befa856a",
+      "last_seen": "2026-12-23",
+      "price_eur": null,
+      "reported_price": null,
+      "url": "https://www.nehnutelnosti.sk/detail/JuH2I3VQMf9/arvin-and-benet-exkluzivny-byt-s-tromi-garazovymi-statiami-pre-velmi-narocneho-klienta"
+    },
     "nehnutelnosti:JuHWWyq7VBr": {
       "first_seen": "2026-12-22",
       "hash": "b26a349a2f312ac52a0c0db5d6090b8f16115028",
       "last_seen": "2026-12-23",
       "price_eur": 389000,
       "url": "https://www.nehnutelnosti.sk/detail/JuHWWyq7VBr/uplne-novy-3-izbovy-byt-od-immocap-zahradnicka-91"
+    },
+    "nehnutelnosti:JuHzRb4dV-p": {
+      "first_seen": "2026-12-23",
+      "hash": "241e4d48d8cb97459eed1ecf9176c95c569a93ee",
+      "last_seen": "2026-12-23",
+      "price_eur": 790000,
+      "url": "https://www.nehnutelnosti.sk/detail/JuHzRb4dV-p/exkluzivny-5-izb-byt-s-rooftop-terasou-a801-or-zelene-zaluhy"
+    },
+    "nehnutelnosti:JuI3ypLBjNI": {
+      "first_seen": "2026-12-23",
+      "hash": "0eddeff752094798c997137f47a139bf8b13357d",
+      "last_seen": "2026-12-23",
+      "price_eur": 308700,
+      "url": "https://www.nehnutelnosti.sk/detail/JuI3ypLBjNI/kompletne-zrekonstruovany-3i-byt-s-loggiou-na-ostredkoch"
     },
     "nehnutelnosti:JuI6BDQEGx3": {
       "first_seen": "2026-12-22",
@@ -56373,9 +56781,16 @@
     "nehnutelnosti:JuOI-EphCxD": {
       "first_seen": "2026-12-22",
       "hash": "935845c9cf4c2c36276c1c66057372cd2f5fd1ba",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "price_eur": 299000,
       "url": "https://www.nehnutelnosti.sk/detail/JuOI-EphCxD/krasny-velkometrazny-2i-byt-57m2-tichy-dvor-top-lokalita-medena-ul"
+    },
+    "nehnutelnosti:JuOLAAMwehz": {
+      "first_seen": "2026-12-23",
+      "hash": "e469ad2c27afde18198ef26620df1c5e572b0938",
+      "last_seen": "2026-12-23",
+      "price_eur": 284900,
+      "url": "https://www.nehnutelnosti.sk/detail/JuOLAAMwehz/arvin-and-benet-prijemny-25i-byt-v-oblubenom-projekte-jegeho-alej"
     },
     "nehnutelnosti:JuOSleWmYr7": {
       "first_seen": "2026-12-22",
@@ -56384,6 +56799,13 @@
       "price_eur": null,
       "reported_price": null,
       "url": "https://www.nehnutelnosti.sk/detail/JuOSleWmYr7/velkometrazny-4-izbovy-byt-v-tichom-prostredi-s-krasnym-vyhladom"
+    },
+    "nehnutelnosti:JuOYemo01uB": {
+      "first_seen": "2026-12-23",
+      "hash": "49e36a6540c4c4066546c06603c2796175a92ddc",
+      "last_seen": "2026-12-23",
+      "price_eur": 225000,
+      "url": "https://www.nehnutelnosti.sk/detail/JuOYemo01uB/2-izbovy-byt-odborarska-ba-nove-mesto"
     },
     "nehnutelnosti:JuP0Pf5PX9p": {
       "first_seen": "2026-12-22",
@@ -56449,6 +56871,13 @@
       "price_eur": 249900,
       "url": "https://www.nehnutelnosti.sk/detail/JuRKG6ahD8n/2-izbovy-byt-s-balkonom-ba-ruzinov-astrova-ulica-17-posch-57m2-ciastocna-rekonstrukcia-zariadeny"
     },
+    "nehnutelnosti:JuROZ7w2-xA": {
+      "first_seen": "2026-12-23",
+      "hash": "4917ec49d4ce72af916545162442f1d991658e07",
+      "last_seen": "2026-12-23",
+      "price_eur": 309900,
+      "url": "https://www.nehnutelnosti.sk/detail/JuROZ7w2-xA/bosen-moderny-3-izbovy-zariadeny-byt-v-novostavbe-dubravka"
+    },
     "nehnutelnosti:JuRSFKn4I7o": {
       "first_seen": "2026-12-22",
       "hash": "103be18a279ce0064e2f5724fc5b27a11204a4bc",
@@ -56491,6 +56920,13 @@
       "price_eur": null,
       "url": "https://www.nehnutelnosti.sk/detail/JuU9FV1wLOK/dizajnovy-penthouse-s-vlastnym-horizontom-a-charakterom-rodinneho-domu"
     },
+    "nehnutelnosti:JuUwjX3_Xpj": {
+      "first_seen": "2026-12-23",
+      "hash": "f80c228e346e83921bb38a6afb111e3b0d1847bd",
+      "last_seen": "2026-12-23",
+      "price_eur": 261050,
+      "url": "https://www.nehnutelnosti.sk/detail/JuUwjX3_Xpj/arvin-and-benet-priestranny-byt-s-balkonom-a-garazovym-statim-v-novom-meste"
+    },
     "nehnutelnosti:JuVFLGLKwEQ": {
       "first_seen": "2026-12-22",
       "hash": "3d776981610b58a929bb69c13f25adf5cd450ec1",
@@ -56505,12 +56941,34 @@
       "price_eur": 499000,
       "url": "https://www.nehnutelnosti.sk/detail/JuVWqzF5w0Z/art-byt-historicke-centrum-vyhlad-na-hrad"
     },
+    "nehnutelnosti:JuW_UlbnaGS": {
+      "first_seen": "2026-12-23",
+      "hash": "3ee7e0ea259b7b63995082c798f28e1beb4e4e37",
+      "last_seen": "2026-12-23",
+      "price_eur": 289000,
+      "url": "https://www.nehnutelnosti.sk/detail/JuW_UlbnaGS/arvin-and-benet-dizajnovy-byt-v-oblubenom-projekte-uniq"
+    },
     "nehnutelnosti:JuWcP6UZnpr": {
       "first_seen": "2026-12-22",
       "hash": "b2b71fcbb4b305b3e421e3155925b5baf462cb35",
       "last_seen": "2026-12-23",
       "price_eur": 265000,
       "url": "https://www.nehnutelnosti.sk/detail/JuWcP6UZnpr/predaj-2-izbovy-byt-v-projekte-einpark-v-petrzalke"
+    },
+    "nehnutelnosti:JuWfGcwsbFj": {
+      "first_seen": "2026-12-23",
+      "hash": "b9e7e5c1ce557128eba1acac9d5968786bb1e6e9",
+      "last_seen": "2026-12-23",
+      "price_eur": 425000,
+      "url": "https://www.nehnutelnosti.sk/detail/JuWfGcwsbFj/arvin-and-benet-moderny-velkometrazny-apartman-ticho-a-zelen"
+    },
+    "nehnutelnosti:JuY2l3g6A2l": {
+      "first_seen": "2026-12-22",
+      "hash": "8648e94de1898bdc3c9ceebccac16f05e4f0e6fe",
+      "last_seen": "2026-12-23",
+      "price_eur": 599000,
+      "reported_price": 599000,
+      "url": "https://www.nehnutelnosti.sk/detail/JuY2l3g6A2l/arvin-and-benet-charizmaticky-staromestsky-byt-v-srdci-palisad"
     },
     "nehnutelnosti:Jua0SfI0Cmf": {
       "first_seen": "2026-12-23",
@@ -56540,6 +56998,13 @@
       "price_eur": 599000,
       "url": "https://www.nehnutelnosti.sk/detail/JubBNSDFcCX/priestranny-4-izbovy-byt-s-terasou-60-m2-a-garazovym-statim"
     },
+    "nehnutelnosti:JubLOCULVgy": {
+      "first_seen": "2026-12-23",
+      "hash": "924261ba134d3bf9ebdeeb9e19222a50c952410e",
+      "last_seen": "2026-12-23",
+      "price_eur": 468000,
+      "url": "https://www.nehnutelnosti.sk/detail/JubLOCULVgy/arvin-and-benet-staromestsky-3-izbovy-byt-na-palisadach-v-novom-dizajne-od-architekta"
+    },
     "nehnutelnosti:JubNMKpJsUS": {
       "first_seen": "2026-12-22",
       "hash": "2d1c1d1c29b3c0b8f2f760d2dadc28bb698184b5",
@@ -56553,6 +57018,20 @@
       "last_seen": "2026-12-23",
       "price_eur": 279000,
       "url": "https://www.nehnutelnosti.sk/detail/JubNUjSthDE/posledny-volny-pod-vinicami-2izbovy-byt-v-nadstandardnej-boutique-rezidencii"
+    },
+    "nehnutelnosti:JucABxVtCsH": {
+      "first_seen": "2026-12-23",
+      "hash": "36521c832bdf95bc11a865a376fa5d9f708623fd",
+      "last_seen": "2026-12-23",
+      "price_eur": 315000,
+      "url": "https://www.nehnutelnosti.sk/detail/JucABxVtCsH/arvin-and-benet-velkorysy-staromestsky-byt-s-vynimocnym-potencialom-na-zochovej"
+    },
+    "nehnutelnosti:JucLu9_KV1T": {
+      "first_seen": "2026-12-23",
+      "hash": "bab116491cb39473d9df2c343a87e8be50c30277",
+      "last_seen": "2026-12-23",
+      "price_eur": 585000,
+      "url": "https://www.nehnutelnosti.sk/detail/JucLu9_KV1T/arvin-and-benet-nadstandardny-velkometrazny-byt-v-srdci-stareho-mesta"
     },
     "nehnutelnosti:JucbydzoyaT": {
       "first_seen": "2026-12-22",
@@ -56599,7 +57078,7 @@
     "nehnutelnosti:Jue-LC_kpYs": {
       "first_seen": "2026-12-22",
       "hash": "18f67de6d1c3eabcfecdb4d84565f7891015e880",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "price_eur": 580000,
       "url": "https://www.nehnutelnosti.sk/detail/Jue-LC_kpYs/nadstandardny-3-izbovy-byt-s-terasou-v-premiovej-novostavbe-rezidencia-blumental-v-starom-meste"
     },
@@ -56616,6 +57095,13 @@
       "last_seen": "2026-12-23",
       "price_eur": 539000,
       "url": "https://www.nehnutelnosti.sk/detail/JufdUcVttJg/arvin-and-benet-moderny-velkometrazny-byt-s-terasou-ticho-a-zelen"
+    },
+    "nehnutelnosti:Jufrf80be-z": {
+      "first_seen": "2026-12-23",
+      "hash": "18c2e7eba379909cf98be3e4184e13bd3302694a",
+      "last_seen": "2026-12-23",
+      "price_eur": 159900,
+      "url": "https://www.nehnutelnosti.sk/detail/Jufrf80be-z/2-izbovy-byt-35-m2-s-vyhladom-zariadeny-2-sklady-na-poschodi-podunajske-biskupice"
     },
     "nehnutelnosti:Jugh9sYnh7w": {
       "first_seen": "2026-12-22",
@@ -56644,6 +57130,13 @@
       "last_seen": "2026-12-22",
       "price_eur": null,
       "url": "https://www.nehnutelnosti.sk/detail/JuiqSxW9a2F/priestranny-3i-byt-95-m2-s-ac-lodziou-a-parkovanim-eurovea"
+    },
+    "nehnutelnosti:JuiuBG3vsuL": {
+      "first_seen": "2026-12-23",
+      "hash": "5641a253f0d4e8fff06e4777a5e65aee7a17e00c",
+      "last_seen": "2026-12-23",
+      "price_eur": 599000,
+      "url": "https://www.nehnutelnosti.sk/detail/JuiuBG3vsuL/4-izbovy-byt-v-ligete-na-predaj-bratislava-petrzalka"
     },
     "nehnutelnosti:Juix8c5XYQx": {
       "first_seen": "2026-12-22",
@@ -56767,7 +57260,7 @@
     "nehnutelnosti:JunElBsi-Ry": {
       "first_seen": "2026-12-22",
       "hash": "8b560fe6d359f5ed2f36018105c362d32fe66484",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "price_eur": 319000,
       "url": "https://www.nehnutelnosti.sk/detail/JunElBsi-Ry/nadstandardny-3-izbovy-byt-s-bazenom-v-novostavbe-agaty-83-m2-dubravka"
     },
@@ -56798,6 +57291,13 @@
       "last_seen": "2026-12-23",
       "price_eur": 264900,
       "url": "https://www.nehnutelnosti.sk/detail/JuoIiRvrU2j/lemonpie-na-predaj-3i-byt-s-velkou-obyvackou-a-dvoma-lodziami-na-osuskeho-ba-petrzalka"
+    },
+    "nehnutelnosti:JuoLB5ZOoih": {
+      "first_seen": "2026-12-23",
+      "hash": "40f78d590ecb2b5b449c657c85407f1a61fe959f",
+      "last_seen": "2026-12-23",
+      "price_eur": 319900,
+      "url": "https://www.nehnutelnosti.sk/detail/JuoLB5ZOoih/bosen-nadstandardny-35-izb-byt-s-potencialom-4-izieb-na-predaj-vrutocka-trnavka-100m2"
     },
     "nehnutelnosti:JuohkK84_F2": {
       "first_seen": "2026-12-22",
@@ -56841,12 +57341,26 @@
       "price_eur": 215000,
       "url": "https://www.nehnutelnosti.sk/detail/JupXGXSwDLG/pekny-1-izbovy-byt-so-samostatnou-kuchynou-37m2-v-premiovej-lokalite-pri-horskom-parku-stare-mesto"
     },
+    "nehnutelnosti:JupvUCNw97T": {
+      "first_seen": "2026-12-23",
+      "hash": "ddcf62003c3d2fd76ebc7f7c6b309c6f112e73ce",
+      "last_seen": "2026-12-23",
+      "price_eur": 362000,
+      "url": "https://www.nehnutelnosti.sk/detail/JupvUCNw97T/3-izb-byt-s-lodziou-a201-or-zelene-zaluhy"
+    },
     "nehnutelnosti:JuqU_W6RivI": {
       "first_seen": "2026-12-22",
       "hash": "8ba7adf60dc4c3be1f36aefac8cfdeb0921b27d2",
       "last_seen": "2026-12-23",
       "price_eur": 252000,
       "url": "https://www.nehnutelnosti.sk/detail/JuqU_W6RivI/prijemny-3-izbovy-byt-s-priestrannou-loggiou-v-podunajskych-biskupiciach"
+    },
+    "nehnutelnosti:JuqXx0gTMkB": {
+      "first_seen": "2026-12-23",
+      "hash": "44b0a18beb6891b5b9a9caf3cc5b5cce969391ab",
+      "last_seen": "2026-12-23",
+      "price_eur": 249000,
+      "url": "https://www.nehnutelnosti.sk/detail/JuqXx0gTMkB/arvin-and-benet-svetla-vkusne-zariadena-novostavba-s-pivnicou"
     },
     "nehnutelnosti:JursX3On1GK": {
       "first_seen": "2026-12-22",
@@ -56898,12 +57412,33 @@
       "price_eur": 374000,
       "url": "https://www.nehnutelnosti.sk/detail/JutJa0kSXp5/nidal-predaj-exkluzivny-2-izbovy-byt-v-ikonickom-sky-parku-s-vyhladom-na-bratislavsky-hrad-tovarenska-12-veza-2"
     },
+    "nehnutelnosti:JutPYB7Q5xA": {
+      "first_seen": "2026-12-23",
+      "hash": "0255c7c06927e7201ad236e1fe98104c5a275fc7",
+      "last_seen": "2026-12-23",
+      "price_eur": 387000,
+      "url": "https://www.nehnutelnosti.sk/detail/JutPYB7Q5xA/elegantny-3-izbovy-byt-88m2-v-nadstandardnej-novostavbe-luzna-14-petrzalka"
+    },
+    "nehnutelnosti:JutRUK5PMji": {
+      "first_seen": "2026-12-23",
+      "hash": "7a114fac38e3965b859804a6dff26b42d759a395",
+      "last_seen": "2026-12-23",
+      "price_eur": 749000,
+      "url": "https://www.nehnutelnosti.sk/detail/JutRUK5PMji/neibrs-zwirn-1-vynimocny-4-izb-byt-s-dvomi-terasami-kobka-2x-parking-v-garazi"
+    },
     "nehnutelnosti:JutZs6ebn0t": {
       "first_seen": "2026-12-22",
       "hash": "90038f148aad4158ff36b19d3560d1b2139db80a",
       "last_seen": "2026-12-22",
       "price_eur": 894000,
       "url": "https://www.nehnutelnosti.sk/detail/JutZs6ebn0t/panomarticky-4-izbovy-apartman-s-terasou-jacuzzi-a-letnou-kuchynou"
+    },
+    "nehnutelnosti:JutxgmJVmDR": {
+      "first_seen": "2026-12-23",
+      "hash": "db3d904c950ebbae551e1d9f7275ba00bba87f9b",
+      "last_seen": "2026-12-23",
+      "price_eur": 209000,
+      "url": "https://www.nehnutelnosti.sk/detail/JutxgmJVmDR/15-izbovy-byt-po-rekonstrukcii-so-samostatnou-spalnou-a-balkonom-nove-mesto"
     },
     "nehnutelnosti:JuuRkm2Zxth": {
       "first_seen": "2026-12-22",
@@ -56947,6 +57482,13 @@
       "price_eur": 590000,
       "url": "https://www.nehnutelnosti.sk/detail/JuwGTUl8Q7A/bosen-3-izbovy-byt-v-bratislave-v-projkete-panorama-city-stare-mesto"
     },
+    "nehnutelnosti:JuwLR6MUpLK": {
+      "first_seen": "2026-12-23",
+      "hash": "d0307e98e47999a689b4e4bf8e4827666c3de09a",
+      "last_seen": "2026-12-23",
+      "price_eur": 239000,
+      "url": "https://www.nehnutelnosti.sk/detail/JuwLR6MUpLK/krasny-2-izbovy-byt-v-novostavbe-s-loggiou-a-s-parkovacim-miestom-v-dnv"
+    },
     "nehnutelnosti:JuwomgfGw8G": {
       "first_seen": "2026-12-22",
       "hash": "a5be5b32b0091f95553faf413e87d2c06e6313e3",
@@ -56983,6 +57525,13 @@
       "price_eur": 269000,
       "url": "https://www.nehnutelnosti.sk/detail/Juxu2ORDwFF/stylovy-1-izbovy-byt-s-vysokym-stropom-v-novostavbe-pristavna-v-blizkosti-downtownu-nivy-4940-m2"
     },
+    "nehnutelnosti:Juy2dampCpt": {
+      "first_seen": "2026-12-23",
+      "hash": "d5d00896dcbb927a31d667c62d86685a82fed009",
+      "last_seen": "2026-12-23",
+      "price_eur": 269000,
+      "url": "https://www.nehnutelnosti.sk/detail/Juy2dampCpt/arvin-and-benet-moderny-kompletne-obnoveny-byt-s-vyhladom-do-zeleneho-v-oblubenej-casti-noveho-mesta"
+    },
     "nehnutelnosti:JuyUD4Ih48-": {
       "first_seen": "2026-12-22",
       "hash": "7c939d5ebd9bb98652f16510f0c434255ba94406",
@@ -57010,6 +57559,13 @@
       "last_seen": "2026-12-23",
       "price_eur": 279900,
       "url": "https://www.nehnutelnosti.sk/detail/JuyljefKsf2/novozrekonstruovany-3-izbovy-byt-na-zaciatku-petrzalky-vilova"
+    },
+    "nehnutelnosti:JuyqYDhyAvc": {
+      "first_seen": "2026-12-23",
+      "hash": "f40eb8e178272d9d6c12273f8c3d99461f96564a",
+      "last_seen": "2026-12-23",
+      "price_eur": 439000,
+      "url": "https://www.nehnutelnosti.sk/detail/JuyqYDhyAvc/4-izb-byt-s-lodziou-a205-or-zelene-zaluhy"
     },
     "nehnutelnosti:Juz1CWfyfBp": {
       "first_seen": "2026-12-23",
@@ -58687,7 +59243,7 @@
     "reality:sha1:2302025ed0ab752d8cb93a02d4ab539f7b468b80": {
       "first_seen": "2026-07-14",
       "hash": "2302025ed0ab752d8cb93a02d4ab539f7b468b80",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-23",
       "price_eur": 169859,
       "url": "https://www.reality.sk/byty/slnecny-1-izbovy-apartman-s610-s-vyhladom-na-lesopark-sitina/JupetH3uSJj/"
     },
@@ -59703,6 +60259,13 @@
       "last_seen": "2026-09-21",
       "price_eur": 2372,
       "url": "https://www.reality.sk/byty/rivers-nebytovy-priestor-vhodny-na-rozne-ucely/Ju_6528l26u/"
+    },
+    "reality:sha1:376db542a28a8ceade0048029f16f745571c0de8": {
+      "first_seen": "2026-10-12",
+      "hash": "376db542a28a8ceade0048029f16f745571c0de8",
+      "last_seen": "2026-12-23",
+      "price_eur": 639900,
+      "url": "https://www.reality.sk/byty/3-izbovy-byt-v-projekte-vydrica-s-okamzitym-nastahovanim/JugJAFWNobq/"
     },
     "reality:sha1:378450bcfa5ce0eaa36623b2abeee2e4a14944ee": {
       "first_seen": "2026-09-07",
@@ -63082,14 +63645,14 @@
     "reality:sha1:7869f70448c9ffb73a7bd263374414f97adbe658": {
       "first_seen": "2026-11-19",
       "hash": "7869f70448c9ffb73a7bd263374414f97adbe658",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-23",
       "price_eur": 169859,
       "url": "https://www.reality.sk/byty/ceresne-etapa-up-predaj-1i-apartmanu-dokoncenie-2027/JuO4OkWO66G/"
     },
     "reality:sha1:787560d61c3d5dc0592a5c8011c53b07eb373301": {
       "first_seen": "2026-09-15",
       "hash": "787560d61c3d5dc0592a5c8011c53b07eb373301",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-23",
       "price_eur": 362000,
       "url": "https://www.reality.sk/byty/3-izb-byt-s-lodziou-a301-zelene-zaluhy-2-vo-vystavbe/JupvUCNw97T/"
     },
@@ -63499,7 +64062,7 @@
     "reality:sha1:7f444648523feff1be70cf1bf09ef99ac36578af": {
       "first_seen": "2026-09-15",
       "hash": "7f444648523feff1be70cf1bf09ef99ac36578af",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-23",
       "price_eur": 251000,
       "url": "https://www.reality.sk/byty/2-izb-byt-s-lodziou-a302-zelene-zaluhy-2-vo-vystavbe/Ju3eGxmuzTQ/"
     },
@@ -63674,7 +64237,7 @@
     "reality:sha1:8187966f562f772d0cdbadd42913520072d8bdc0": {
       "first_seen": "2026-09-15",
       "hash": "8187966f562f772d0cdbadd42913520072d8bdc0",
-      "last_seen": "2026-12-04",
+      "last_seen": "2026-12-23",
       "price_eur": 259400,
       "url": "https://www.reality.sk/byty/2-izb-byt-s-lodziou-b302-zelene-zaluhy-2-vo-vystavbe/JuFnGP2h0gZ/"
     },
@@ -65357,7 +65920,7 @@
     "reality:sha1:a842e88e7fdec53977dc2f348587da34ded621ec": {
       "first_seen": "2026-11-03",
       "hash": "a842e88e7fdec53977dc2f348587da34ded621ec",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-23",
       "price_eur": 219458,
       "url": "https://www.reality.sk/byty/ceresne-etapa-residence-predaj-1-5i-apartmanu-s-predzahradkou-skolaudovane/JuFoSpC2BsW/"
     },
@@ -67093,7 +67656,7 @@
     "reality:sha1:ce8fc0ef7700880245cbe702ef458f41746af76a": {
       "first_seen": "2026-08-17",
       "hash": "ce8fc0ef7700880245cbe702ef458f41746af76a",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-23",
       "price_eur": 187449,
       "url": "https://www.reality.sk/byty/ceresne-nova-etapa-plaza-predaj-1i-bytu-dokoncenie-2029/Ju1vQi-EMCT/"
     },
@@ -67831,7 +68394,7 @@
     "reality:sha1:dda4a863a8e684d056b514aa27493da31e71f4f7": {
       "first_seen": "2026-09-15",
       "hash": "dda4a863a8e684d056b514aa27493da31e71f4f7",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-23",
       "price_eur": 435900,
       "url": "https://www.reality.sk/byty/4-izb-byt-s-lodziou-b201-zelene-zaluhy-2-vo-vystavbe/Ju-0zrGa9FZ/"
     },
@@ -67901,8 +68464,8 @@
     "reality:sha1:df9b39af4f29d1e48f34f8c93e1f8db1525f5403": {
       "first_seen": "2026-11-23",
       "hash": "df9b39af4f29d1e48f34f8c93e1f8db1525f5403",
-      "last_seen": "2026-12-18",
-      "price_eur": 549000,
+      "last_seen": "2026-12-23",
+      "price_eur": 539000,
       "url": "https://www.reality.sk/byty/exkluzivny-dizajnovo-zariadeny-3-izb-byt-sky-park-veza-i/JuauzIYlYWz/"
     },
     "reality:sha1:dff3baca9628cd6591440315545377b385fbe1b9": {
@@ -68498,6 +69061,13 @@
       "price_eur": 359000,
       "url": "https://www.reality.sk/byty/frank-zicher-predavame-moderny-2-izb-byt-v-3-vezi-projektu-sky-park-s-garazovym-statim/JuqW-x_N9us/"
     },
+    "reality:sha1:ea95e359ff262979a9e26570ab5c14090606b2de": {
+      "first_seen": "2026-12-23",
+      "hash": "ea95e359ff262979a9e26570ab5c14090606b2de",
+      "last_seen": "2026-12-23",
+      "price_eur": 234900,
+      "url": "https://www.reality.sk/byty/velkorysy-svetly-2-izbovy-byt-loggiou-v-ruzinove-cmelikova/JulE2h9q62R/"
+    },
     "reality:sha1:ea9cd10d19018fa26e2a89807e442e6f294b3280": {
       "first_seen": "2026-11-20",
       "hash": "ea9cd10d19018fa26e2a89807e442e6f294b3280",
@@ -68580,7 +69150,7 @@
     "reality:sha1:ecb270be58a11d1dfd55a107733546edc614bb4e": {
       "first_seen": "2026-09-15",
       "hash": "ecb270be58a11d1dfd55a107733546edc614bb4e",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-23",
       "price_eur": 790000,
       "url": "https://www.reality.sk/byty/exkluzivny-5-izb-byt-s-rooftop-terasou-a801-zelene-zaluhy-2-vo-vystavbe/JuHzRb4dV-p/"
     },
@@ -68651,7 +69221,7 @@
     "reality:sha1:ee0ce6d1831f89f5cd0c3ffd321395322aa0ba43": {
       "first_seen": "2026-12-04",
       "hash": "ee0ce6d1831f89f5cd0c3ffd321395322aa0ba43",
-      "last_seen": "2026-12-09",
+      "last_seen": "2026-12-23",
       "price_eur": 262984,
       "url": "https://www.reality.sk/byty/ceresne-etapa-up-predaj-2i-apartmanu-dokoncenie-2027/Juz-nCed12Y/"
     },
@@ -69085,7 +69655,7 @@
     "reality:sha1:f69993fbd01c047bfad231d4409b6e924167d7e3": {
       "first_seen": "2026-09-15",
       "hash": "f69993fbd01c047bfad231d4409b6e924167d7e3",
-      "last_seen": "2026-12-10",
+      "last_seen": "2026-12-23",
       "price_eur": 439000,
       "url": "https://www.reality.sk/byty/4-izb-byt-s-lodziou-a205-zelene-zaluhy-2-vo-vystavbe/JuyqYDhyAvc/"
     },
@@ -69632,7 +70202,7 @@
     "topreality:sha1:02d2a1254300acfa2fee2117643ac78f5fc77e74": {
       "first_seen": "2026-12-10",
       "hash": "02d2a1254300acfa2fee2117643ac78f5fc77e74",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "price_eur": 250,
       "url": "https://www.topreality.sk/4-izb-rodinny-dom-s-prijemnou-atmosferou-na-prenajom-v-senci-r9471520.html"
     },
@@ -69802,7 +70372,7 @@
     "topreality:sha1:074675699ea0712bb4a45077ce3690cc25652e73": {
       "first_seen": "2026-10-26",
       "hash": "074675699ea0712bb4a45077ce3690cc25652e73",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "price_eur": 125000,
       "url": "https://www.topreality.sk/novy-byt-priamo-od-developera-za-bezkonkurencne-vyhodnu-cenu-tomasikovo-r9200935.html"
     },
@@ -70057,7 +70627,7 @@
     "topreality:sha1:0ff5c9f0a7dd8ca7b489a416547ee9b7bf7ec097": {
       "first_seen": "2026-11-19",
       "hash": "0ff5c9f0a7dd8ca7b489a416547ee9b7bf7ec097",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "price_eur": 145000,
       "url": "https://www.topreality.sk/vyhodna-cena-priamo-od-developera-najdite-svoj-novy-domov-v-tomasikove-r9200928.html"
     },
@@ -70667,7 +71237,7 @@
     "topreality:sha1:2315ede636e0b289d70e65be9eebeae0e0220063": {
       "first_seen": "2026-12-10",
       "hash": "2315ede636e0b289d70e65be9eebeae0e0220063",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "price_eur": 1750,
       "url": "https://www.topreality.sk/krasny-5-izb-byt-novostavba-ba-ii-kopernikova-ul-r9487945.html"
     },
@@ -71285,7 +71855,7 @@
     "topreality:sha1:337c60208d63e02b39b3de0903479b5af4a1be44": {
       "first_seen": "2026-12-17",
       "hash": "337c60208d63e02b39b3de0903479b5af4a1be44",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "price_eur": 225000,
       "url": "https://www.topreality.sk/2-izbovy-byt-odborarska-ba-nove-mesto-r9409550.html"
     },
@@ -71610,7 +72180,7 @@
     "topreality:sha1:3ffb59e897a69dafc470da6fd4a70b11f18835be": {
       "first_seen": "2026-12-16",
       "hash": "3ffb59e897a69dafc470da6fd4a70b11f18835be",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "price_eur": 1560000,
       "url": "https://www.topreality.sk/jedinecny-penthouse-s-panoramatickou-terasou-v-srdci-bratislavy-r9459445.html"
     },
@@ -71820,7 +72390,7 @@
     "topreality:sha1:452aeeec8c0b04cdf13f4a676090e741f125bfb7": {
       "first_seen": "2026-11-22",
       "hash": "452aeeec8c0b04cdf13f4a676090e741f125bfb7",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "price_eur": 498000,
       "url": "https://www.topreality.sk/predaj-vynimocne-priestrany-3-izbovy-byt-na-kalinciakovej-ulici-v-bratislave-v-atraktivnej-lokalite-na-rozhrani-stareho-a-noveho-mesta-r9473650.html"
     },
@@ -72250,7 +72820,7 @@
     "topreality:sha1:4f6becaf1f87ec854cc051e9d3d7438cae7b4a17": {
       "first_seen": "2026-10-24",
       "hash": "4f6becaf1f87ec854cc051e9d3d7438cae7b4a17",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "price_eur": 190,
       "url": "https://www.topreality.sk/occam-viac-priestoru-pre-rodinny-zivot-5i-dom-so-zahradou-v-miloslavove-r9443051.html"
     },
@@ -72407,7 +72977,7 @@
     "topreality:sha1:54303e986e73cc2465a37555437f22c4aec6389f": {
       "first_seen": "2026-12-10",
       "hash": "54303e986e73cc2465a37555437f22c4aec6389f",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "price_eur": 374000,
       "url": "https://www.topreality.sk/nidal-predaj-exkluzivny-2-izbovy-byt-v-ikonickom-sky-parku-s-vyhladom-na-bratislavsky-hrad-tovarenska-12-veza-2-r9481036.html"
     },
@@ -72498,7 +73068,7 @@
     "topreality:sha1:56b32808b51285ae1a9cf948ab126e6fea85d5e1": {
       "first_seen": "2026-12-10",
       "hash": "56b32808b51285ae1a9cf948ab126e6fea85d5e1",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "price_eur": 695000,
       "url": "https://www.topreality.sk/agaty-novy-5-izbovy-rodinny-dom-s-velkou-zahradou-bratislava-dubravka-r9450170.html"
     },
@@ -72519,7 +73089,7 @@
     "topreality:sha1:575f7aea1b96c798eeb0d27faa2be917ad9d8ca2": {
       "first_seen": "2026-11-21",
       "hash": "575f7aea1b96c798eeb0d27faa2be917ad9d8ca2",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "price_eur": 749000,
       "url": "https://www.topreality.sk/horsky-chalet-na-kohutke-donovaly-privatny-wellness-garaz-nizke-tatry-investicna-nehnutelnost-znizena-cena-r9466402.html"
     },
@@ -72844,7 +73414,7 @@
     "topreality:sha1:5ebf508e4010d20b140ac3efc54d0e25a4d0c3dd": {
       "first_seen": "2026-11-23",
       "hash": "5ebf508e4010d20b140ac3efc54d0e25a4d0c3dd",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "price_eur": 955000,
       "url": "https://www.topreality.sk/gravitas-posledna-ponuka-predaj-vily-v-projekte-racianska-perla-1-r9474107.html"
     },
@@ -72999,7 +73569,7 @@
     "topreality:sha1:63083ba0a431205dd2e624ef01a01e55a12f76e4": {
       "first_seen": "2026-12-03",
       "hash": "63083ba0a431205dd2e624ef01a01e55a12f76e4",
-      "last_seen": "2026-12-03",
+      "last_seen": "2026-12-23",
       "price_eur": 143000,
       "url": "https://www.topreality.sk/predaj-1-izbovy-byt-bratislava-iv-devinska-nova-ves-r9481886.html"
     },
@@ -73380,7 +73950,7 @@
     "topreality:sha1:6eed4412dbc3be7e21c0291752ebb9fa8343cac0": {
       "first_seen": "2026-10-12",
       "hash": "6eed4412dbc3be7e21c0291752ebb9fa8343cac0",
-      "last_seen": "2026-12-20",
+      "last_seen": "2026-12-23",
       "price_eur": 287000,
       "url": "https://www.topreality.sk/occam-3-izbovy-byt-po-kompletnej-rekonstrukcii-s-vyhladom-na-kamzik-bratislava-nobelova-r9439187.html"
     },
@@ -74072,6 +74642,13 @@
       "price_eur": 200,
       "url": "https://www.topreality.sk/prenajom-2-izboveho-bytu-v-novostavbe-ceresne-residence-bratislava-r9468037.html"
     },
+    "topreality:sha1:861d3c2ce3964e76661ae77ce77ddb1fcfea0be7": {
+      "first_seen": "2026-12-23",
+      "hash": "861d3c2ce3964e76661ae77ce77ddb1fcfea0be7",
+      "last_seen": "2026-12-23",
+      "price_eur": 234900,
+      "url": "https://www.topreality.sk/vianocna-akcia-zariadeny-2-izbovy-byt-s-loggiou-a-pivnicou-murgasova-ulica-bratislava-stare-mesto-r9465764.html"
+    },
     "topreality:sha1:864e2c935b9c4b57b3a6f533fb5657aea1874c8e": {
       "first_seen": "2026-12-10",
       "hash": "864e2c935b9c4b57b3a6f533fb5657aea1874c8e",
@@ -74244,7 +74821,7 @@
     "topreality:sha1:892f7581b3b20562bafb489b228dbbe989ec674b": {
       "first_seen": "2026-12-22",
       "hash": "892f7581b3b20562bafb489b228dbbe989ec674b",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "price_eur": 190000,
       "url": "https://www.topreality.sk/predmetom-predaja-je-2-izbovy-byt-dispozicne-zmeneny-na-2-5-izbovy-na-ulici-karola-adlera-bratislava-4-dubravka-r9486607.html"
     },
@@ -74517,7 +75094,7 @@
     "topreality:sha1:916ccddd1d0dee7e07bb5862a41cfc005952293c": {
       "first_seen": "2026-08-14",
       "hash": "916ccddd1d0dee7e07bb5862a41cfc005952293c",
-      "last_seen": "2026-12-16",
+      "last_seen": "2026-12-23",
       "price_eur": 149000,
       "url": "https://www.topreality.sk/pozemok-702-m2-v-zelenej-atraktivnej-lokalite-nad-racou-r9400267.html"
     },
@@ -74748,7 +75325,7 @@
     "topreality:sha1:9995dd73b4261561c621c68e08b25b5d6b1952bb": {
       "first_seen": "2026-12-17",
       "hash": "9995dd73b4261561c621c68e08b25b5d6b1952bb",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "price_eur": 975,
       "url": "https://www.topreality.sk/obchodny-kancelarsky-priestor-107-m2-na-prizemi-namestie-biely-kriz-bratislava-nove-mesto-r9491683.html"
     },
@@ -75240,7 +75817,7 @@
     "topreality:sha1:a915a18828f2418644a0d04f8cceade894f8a7a5": {
       "first_seen": "2026-10-24",
       "hash": "a915a18828f2418644a0d04f8cceade894f8a7a5",
-      "last_seen": "2026-12-13",
+      "last_seen": "2026-12-23",
       "price_eur": 1,
       "url": "https://www.topreality.sk/prenajom-skladovych-a-vyrobnych-priestorov-s-rozlohou-od-565-m2-do-1-206-m2-r8871720.html"
     },
@@ -77265,8 +77842,9 @@
     "topreality:sha1:e637a2ec64c78b9a92107383a6f2b877cb90c1e3": {
       "first_seen": "2026-11-21",
       "hash": "e637a2ec64c78b9a92107383a6f2b877cb90c1e3",
-      "last_seen": "2026-11-21",
-      "price_eur": 699990,
+      "last_seen": "2026-12-23",
+      "price_eur": 679990,
+      "reported_price": 679990,
       "url": "https://www.topreality.sk/zaujimavy-5-izbovy-rodinny-dom-gt-dve-bytove-jednotky-alebo-5-izbovy-dom-so-zahradou-ba-nove-mesto-169-m2-r9457339.html"
     },
     "topreality:sha1:e67272cc56b880b4fb832eda0ec90e64faef3e5b": {
@@ -77420,7 +77998,7 @@
     "topreality:sha1:ea103530268b63d7adbbbe45156e2b375dff47f1": {
       "first_seen": "2026-12-10",
       "hash": "ea103530268b63d7adbbbe45156e2b375dff47f1",
-      "last_seen": "2026-12-14",
+      "last_seen": "2026-12-23",
       "price_eur": 530000,
       "url": "https://www.topreality.sk/nidal-predaj-4-izbovy-rodinny-dom-v-zahorskej-bystrici-r9420058.html"
     },
@@ -77710,7 +78288,7 @@
     "topreality:sha1:f39325452ef32e60e04267ff8ab5a60175ab5174": {
       "first_seen": "2026-07-06",
       "hash": "f39325452ef32e60e04267ff8ab5a60175ab5174",
-      "last_seen": "2026-12-22",
+      "last_seen": "2026-12-23",
       "price_eur": 210,
       "url": "https://www.topreality.sk/predaj-stavebne-pozemky-novy-svet-senec-r9241271.html"
     },
@@ -77797,6 +78375,13 @@
       "last_seen": "2026-10-14",
       "price_eur": 4,
       "url": "https://www.topreality.sk/administrativne-priestory-310-m2-sukromna-terasa-32-m2-garazove-statia-rajska-ulica-bratislava-stare-mesto-na-prenajom-r8637217.html"
+    },
+    "topreality:sha1:f6046a23788c56b975a7f35ca04022dbb0350496": {
+      "first_seen": "2026-12-23",
+      "hash": "f6046a23788c56b975a7f35ca04022dbb0350496",
+      "last_seen": "2026-12-23",
+      "price_eur": 211990,
+      "url": "https://www.topreality.sk/prijemna-dvojgarsonka-37-m2-s-priestrannou-loggiou-vo-vyhladavanej-casti-bratislava-petrzalka-namestie-hraniciarov-r9489298.html"
     },
     "topreality:sha1:f63bb2d3ddd9a908af5ce7d41c5234f49ef3a96f": {
       "first_seen": "2026-09-28",
@@ -78090,25 +78675,25 @@
     "bazos": {
       "last_count": 80,
       "last_error": null,
-      "last_run": "2026-12-23T05:22:05+00:00",
+      "last_run": "2026-12-23T16:24:05+00:00",
       "zero_streak": 0
     },
     "nehnutelnosti": {
-      "last_count": 89,
+      "last_count": 86,
       "last_error": null,
-      "last_run": "2026-12-23T05:20:13+00:00",
+      "last_run": "2026-12-23T16:20:53+00:00",
       "zero_streak": 0
     },
     "reality": {
       "last_count": 72,
       "last_error": null,
-      "last_run": "2026-12-23T05:21:40+00:00",
+      "last_run": "2026-12-23T16:23:48+00:00",
       "zero_streak": 0
     },
     "topreality": {
       "last_count": 48,
       "last_error": null,
-      "last_run": "2026-12-23T05:21:06+00:00",
+      "last_run": "2026-12-23T16:23:18+00:00",
       "zero_streak": 0
     }
   },
